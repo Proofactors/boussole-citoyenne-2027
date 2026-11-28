@@ -23670,5 +23670,422 @@
     "review": null,
     "detectedAt": "2026-11-27T17:28:06.356531+00:00",
     "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "3cfe2b005d78075137850404": {
+    "id": "3cfe2b005d78075137850404",
+    "status": "a_examiner",
+    "feed": "senat-textes",
+    "title": "Maintenir les pharmacies existantes dans les communes rurales - texte N° 200",
+    "url": "http://www.senat.fr/leg/ppl26-200.html",
+    "sourcePublishedAt": "Sat,28 Nov 2026 02:03:37 GMT",
+    "excerpt": "Proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales : texte N° 200 transmis au Sénat le 26 novembre 2026",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:31.044468+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "5493270b63a525d910b3bed1": {
+    "id": "5493270b63a525d910b3bed1",
+    "status": "a_examiner",
+    "feed": "senat-textes",
+    "title": "Diverses dispositions d'adaptation au droit de l'Union européenne - texte N° 192",
+    "url": "http://www.senat.fr/leg/pjl26-192.html",
+    "sourcePublishedAt": "Sat,28 Nov 2026 02:03:37 GMT",
+    "excerpt": "Projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, énergétique, de consommation, de santé et de travail : texte N° 192 de M. Roland LESCURE, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, déposé au Sénat le 25 novembre 2026",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "frexit",
+      "extension-travail-01",
+      "extension-europe-06",
+      "extension-europe-05",
+      "extension-europe-04"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:31.046996+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "3a8423474b9b081bbe791042": {
+    "id": "3a8423474b9b081bbe791042",
+    "status": "a_examiner",
+    "feed": "senat-rapports",
+    "title": "Budget 2027 : Outre-mer - rapport spécial n° 156 annexe 21 tome III",
+    "url": "http://www.senat.fr/rap/l26-156-321/l26-156-321.html",
+    "sourcePublishedAt": "Sat,28 Nov 2026 14:44:12 GMT",
+    "excerpt": "Rapport spécial n° 156 annexe 21 tome III de MM. Daniel GIBBS et Stéphane FOUASSIN, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Outre-mer (19 novembre 2026)",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:33.347019+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "6d0432e74cc5d21856a1237f": {
+    "id": "6d0432e74cc5d21856a1237f",
+    "status": "a_examiner",
+    "feed": "senat-rapports",
+    "title": "Budget 2027 : Immigration, asile et intégration - rapport spécial n° 156 annexe 16 tome III",
+    "url": "http://www.senat.fr/rap/l26-156-316/l26-156-316.html",
+    "sourcePublishedAt": "Sat,28 Nov 2026 10:50:26 GMT",
+    "excerpt": "Rapport spécial n° 156 annexe 16 tome III de Mme Marie-Carole CIUNTU, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Immigration, asile et intégration (19 novembre 2026)",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:33.348904+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "db1281831ba5d7fce7c1d9fc": {
+    "id": "db1281831ba5d7fce7c1d9fc",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Le Sénat vote en faveur d'une contribution journalière de cinq euros pour les détenus",
+    "url": "https://www.franceinfo.fr/societe/prisons/le-senat-vote-en-faveur-d-une-contribution-journaliere-de-cinq-euros-pour-les-detenus_8304762.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 16:47:54 +0100",
+    "excerpt": "Cette contribution journalière concernerait à la fois ceux qui travaillent en détention mais aussi les autres, à condition qu'ils disposent de ressources suffisantes.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.698012+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a9f26f8b9de651f52ff7dfb5": {
+    "id": "a9f26f8b9de651f52ff7dfb5",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
+    "url": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 15:34:56 +0100",
+    "excerpt": "L'ancien directeur de cabinet de Marine Le Pen a été chargé de coordonner le programme présidentiel du parti d'extrême droite pour 2027. Il est suspecté d'avoir été le destinataire d'informations confidentielles via le ministère de l'Intérieur.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [
+      "extension-securite-06"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.700419+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "d9baae5242dd9fc9309d28d9": {
+    "id": "d9baae5242dd9fc9309d28d9",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Ces choses sont fragiles\" : le Planning familial célèbre ses 70 ans sur fond de menaces du Rassemblement national",
+    "url": "https://www.franceinfo.fr/societe/droits-des-femmes/ces-choses-sont-fragiles-le-planning-familial-celebre-ses-70-ans-sur-fond-de-menaces-du-rassemblement-national_8304648.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 14:46:35 +0100",
+    "excerpt": "Créé en 1956, le Planning familial fête ses 70 ans à Paris. Médecin et militante historique de l'association, Danielle Gaudry n'est pas surprise par les menaces de Marine Le Pen de couper ses subventions en cas de victoire à la présidentielle.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.702498+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "ef64f9f9c307f7b10fa14ec1": {
+    "id": "ef64f9f9c307f7b10fa14ec1",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "DIRECT. Présidentielle 2027 : Marine Le Pen s'apprête à lancer le mouvement jeune de sa campagne",
+    "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 17:07:41 +0100",
+    "excerpt": "L'objectif de cette première convention nationale des jeunes est de présenter à ses plus jeunes adhérents sa stratégie de campagne pour la présidentielle.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.704337+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "432cd5028c200b6d2f766921": {
+    "id": "432cd5028c200b6d2f766921",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Tous les signaux sont au rouge\" : l'agence Standard & Poors pourrait baisser la note française",
+    "url": "https://www.franceinfo.fr/politique/tous-les-signaux-sont-au-rouge-l-agence-standard-poors-pourrait-baisser-la-note-francaise_8304579.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 12:33:27 +0100",
+    "excerpt": "\"Tous les signaux sont au rouge\", affirme Bruno Le Maire, après que l'agence de notation S&P Global a maintenu, vendredi 27 novembre, la note de la France à A+, tout en abaissant sa perspective de stable à négative, faisant ainsi planer la menace d'une dégradation.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.706612+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a2ab5f6eea9cf9d8b283718b": {
+    "id": "a2ab5f6eea9cf9d8b283718b",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Fuites\" au profit du RN : Aleksandar Nikolic redoute \"un moyen de pression pour empêcher des préfets et des hauts fonctionnaires d'échanger\" avec le parti",
+    "url": "https://www.franceinfo.fr/politique/front-national/fuites-au-profit-du-rn-aleksandar-nikolic-redoute-un-moyen-de-pression-pour-empecher-des-prefets-et-des-hauts-fonctionnaires-d-echanger-avec-le-parti_8304543.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 12:00:50 +0100",
+    "excerpt": "Aleksandar Nikolic, député européen, porte-parole du Rassemblement national",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.708312+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "65d592ae228ce57aca7a4a38": {
+    "id": "65d592ae228ce57aca7a4a38",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
+    "url": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 11:59:01 +0100",
+    "excerpt": "Devant une salle comble, majoritairement composée de jeunes Français, le chef de file de La France insoumise est venu présenter son livre \"Faites mieux ! Vers une révolution citoyenne\", traduit en allemand, à quelques mois de la présidentielle.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "troupes-ukraine",
+      "asile-hors-france"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.710498+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "354eb9a580d6076c92154533": {
+    "id": "354eb9a580d6076c92154533",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Soupçons de fuites au profit du RN, respect du secret de l'instruction, propos antisémites attribués à Jordan Bardella... Le \"8h30 franceinfo\" d'Aleksandar Nikolic",
+    "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/soupcons-de-fuites-au-profit-du-rn-respect-du-secret-de-l-instruction-propos-antisemites-attribues-a-jordan-bardella-le-8h30-franceinfo-d-aleksandar-nikolic_8281907.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 10:11:46 +0100",
+    "excerpt": "Le député européen et porte-parole du Rassemblement national était l'invité de franceinfo samedi.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.712312+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "66d4977bcad0c10ec54936c8": {
+    "id": "66d4977bcad0c10ec54936c8",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Ecrits antisémites : Jordan Bardella maintient sa défense",
+    "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/ecrits-antisemites-jordan-bardella-maintient-sa-defense_8304354.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 09:16:28 +0100",
+    "excerpt": "Alors que de nouveaux éléments concernant les écrits antisémites attribués à Jordan Bardella viennent d'être révélés par le journal Le Monde et Mediapart, Marine Le Pen, candidate du Rassemblement national à l'élection présidentielle a redit son soutien au président de son parti.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.714422+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "10882d2faa70fdca005a7991": {
+    "id": "10882d2faa70fdca005a7991",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Les outre-mer, passage obligé à quelques mois du premier tour de la présidentielle",
+    "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/les-outre-mer-passage-oblige-a-quelques-mois-du-premier-tour-de-la-presidentielle_8281889.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 09:08:07 +0100",
+    "excerpt": "Jordan Bardella puis Marine Le Pen, Jean-Luc Mélenchon, Raphaël Glucksmann... Plusieurs candidats à l'élection de 2027 sont annoncés dans les outre-mer ces prochaines semaines.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.716212+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "97115cd985eaa35c18a2f9a5": {
+    "id": "97115cd985eaa35c18a2f9a5",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Tout est politique, même nos coupes de cheveux ?",
+    "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/tout-est-politique-meme-nos-coupes-de-cheveux_8281871.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 08:57:33 +0100",
+    "excerpt": "Vous avez prévu de vous faire une frange cet hiver ? Attention, avant de prendre rendez-vous chez le coiffeur, il va peut-être falloir vérifier vos convictions politiques. Sur les réseaux sociaux, on parle désormais de \"franges de gauche\", de \"franges de droite\" et même de \"franges fascistes\".",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "reseaux-15-ans"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.718309+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a408f594c10682ae6bc436ea": {
+    "id": "a408f594c10682ae6bc436ea",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Roland Lescure voit un \"avertissement\" dans la décision de S&P et maintient l'objectif d'un déficit public à 5% en 2027",
+    "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 08:47:25 +0100",
+    "excerpt": "L'agence de notation a maintenu vendredi la note de la France à A+, mais a abaissé la perspective de stable à négative, la menaçant donc d'une dégradation, en raison des difficultés du pays à réduire son déficit.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "palestine",
+      "extension-ecologie-03",
+      "ecole-privee",
+      "contribution-ue"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.720327+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "61079c99ee148e3330e47402": {
+    "id": "61079c99ee148e3330e47402",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Bruno Le Maire : \"On aurait dû accélérer, on a fait machine arrière\"",
+    "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/bruno-le-maire-on-aurait-du-accelerer-on-a-fait-machine-arriere_8304327.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 08:30:57 +0100",
+    "excerpt": "L'ancien ministre de l'Économie (2017-2024) d'Emmanuel Macron souhaite revenir dans le débat public pour soutenir des propositions pour la France. Jusqu'ici \"pas candidat\", Bruno Le Maire, invité du 7.40 de franceinfo, se dit inquiet de la situation économique du pays.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.722453+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "4d695e77059f9078ef7cec9d": {
+    "id": "4d695e77059f9078ef7cec9d",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Est-il possible d'obliger les journalistes à \"respecter le secret de l'instruction\", comme le souhaite Marine Le Pen ?",
+    "url": "https://www.franceinfo.fr/politique/marine-le-pen/est-il-possible-d-obliger-les-journalistes-a-respecter-le-secret-de-l-instruction-comme-le-souhaite-marine-le-pen_8303805.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 07:38:37 +0100",
+    "excerpt": "La présidente du Rassemblement national souhaite limiter le partage d'informations pendant une enquête. Toutefois, les journalistes ne sont pas soumis à cette obligation légale et peuvent s'abriter derrière la protection de leurs sources.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.724603+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "8a742c9414ee029ec4afd495": {
+    "id": "8a742c9414ee029ec4afd495",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Dans l'affaire des fuites au profit du RN, le bureau et le domicile d'Ambroise de Rancourt, coordinateur du programme présidentiel du parti, ont été perquisitionnés",
+    "url": "https://www.franceinfo.fr/politique/front-national/dans-l-affaire-des-fuites-au-profit-du-rn-le-bureau-et-le-domicile-d-ambroise-de-rancourt-coordinateur-du-programme-presidentiel-du-parti-ont-ete-perquisitionnes_8304285.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 07:29:53 +0100",
+    "excerpt": "Ce proche de Marine Le Pen est soupçonné d'avoir été le destinataire d'informations confidentielles transmises au Rassemblement national via le ministère de l'Intérieur.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [
+      "extension-securite-06"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.726618+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "2743c7cee3e7116daa0ec715": {
+    "id": "2743c7cee3e7116daa0ec715",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
+    "url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 06:58:24 +0100",
+    "excerpt": "Les révélations de Mediapart n'ont pas altéré le soutien de l'électorat du Rassemblement national au président du parti, selon plusieurs enquêtes d'opinion réalisées en octobre. Mais ces accusations pourraient compliquer la stratégie de normalisation de Marine Le Pen.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.728852+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a064379f0eb3219838f4775c": {
+    "id": "a064379f0eb3219838f4775c",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Mathilde Panot saisit la justice après des menaces de mort contre plusieurs députés de la France insoumise",
+    "url": "https://www.franceinfo.fr/politique/la-france-insoumise/mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-contre-plusieurs-deputes-de-la-france-insoumise_8303808.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Fri, 27 Nov 2026 22:36:10 +0100",
+    "excerpt": "La présidente du groupe des députés Insoumis évoque des mails reçus dans la nuit de jeudi à vendredi entre 3 heures et 4 heures du matin, provenant d'une adresse mail empruntant le nom du suspect de l'attentat raciste dans les Yvelines.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.731008+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "b9b7103a004e2fb81b651c51": {
+    "id": "b9b7103a004e2fb81b651c51",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "La préfecture de l'Isère interdit un concert organisé par \"une mouvance identitaire nationaliste, voire néonazie\" samedi",
+    "url": "https://www.franceinfo.fr/faits-divers/la-prefecture-de-l-isere-interdit-un-concert-organise-par-une-mouvance-identitaire-nationaliste-voire-neonazie-samedi_8303742.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Fri, 27 Nov 2026 20:48:01 +0100",
+    "excerpt": "L'organisateur de ce concert de Rock présenté comme \"antiwokisme\" serait \"une figure structurante de l'ultra-droite régionale\", a précisé la préfecture de l'Isère dans son communiqué.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.732941+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "cf07d8d47b31ab1db2551075": {
+    "id": "cf07d8d47b31ab1db2551075",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "David Lisnard, c'est Zemmour 2022 ou Macron 2017 ?",
+    "url": "https://www.franceinfo.fr/elections/david-lisnard-c-est-zemmour-2022-ou-macron-2017_8303160.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Fri, 27 Nov 2026 20:00:02 +0100",
+    "excerpt": "David Lisnard, c'est Zemmour 2022 ou Macron 2017 ? Dans ce 11e épisode du podcast \"On/Off\", on parle de la campagne du maire de Cannes, fraîchement réélu à la tête de l'Association des maires de France et candidat à l'Élysée.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:34.734817+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "0a4023dafd113e6a47a2fe04": {
+    "id": "0a4023dafd113e6a47a2fe04",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
+    "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 15:21:54 GMT",
+    "excerpt": "L'ancien directeur de cabinet de Marine Le Pen, Ambroise de Rancourt, est soupçonné d'être le destinataire d'informations confidentielles en provenance du ministère de l'Intérieur. Son bureau au siège du Rassemblement national ainsi que son domicile ont été perquisitionnés, a affirmé vendredi 27 novembre une source proche du dossier.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [
+      "extension-securite-06"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:35.512758+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "df9d8abc9e2e8f4cb0a23655": {
+    "id": "df9d8abc9e2e8f4cb0a23655",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Partout en France, des rassemblements contre les violences faites aux femmes",
+    "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
+    "sourcePublishedAt": "Sat, 28 Nov 2026 08:37:06 GMT",
+    "excerpt": "Des mobilisations sont attendues samedi dans toute la France avec plusieurs revendications. À Paris, deux cortèges se sont élancés, appelant notamment à lutter contre les violences sexistes et sexuelles, dans le sillage de la journée internationale de lutte contre les violences faites aux femmes du 25 novembre.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-11-28T16:11:35.515148+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
   }
 }
