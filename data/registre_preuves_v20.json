@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-11-28T16:11:40.309460+00:00",
+  "generatedAt": "2026-11-29T16:16:20.958166+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -6628,6 +6628,378 @@
       "nombreCaracteres": 10303,
       "tentatives": 1,
       "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "8e3d55bb745c4bab98f5aba0",
+      "titre": "Une enquête ouverte après un signalement pour détournement de fonds publics à l'agglomération du Havre présidée par Edouard Philippe",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/une-enquete-ouverte-apres-un-signalement-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe_8297676.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/edouard-philippe/une-enquete-ouverte-apres-un-signalement-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe_8297676.html",
+      "publication": "Tue, 24 Nov 2026 16:32:51 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8880,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "a41853a8f9b1278eaa1cf3aa",
+      "titre": "\"Il n'y aura plus d'étrangers\" chante une exposante devant E. Zemmour",
+      "url": "https://www.franceinfo.fr/elections/il-n-y-aura-plus-d-etrangers-chante-une-exposante-devant-e-zemmour_8297877.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/il-n-y-aura-plus-d-etrangers-chante-une-exposante-devant-e-zemmour_8297877.html",
+      "publication": "Tue, 24 Nov 2026 15:30:32 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6409,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "service-national",
+          "theme": "europe",
+          "passageSource": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
+          "motsCommuns": [
+            "jeunes",
+            "national"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "958ded5d9db287abf99f5bcf",
+      "titre": "Boxe : la championne olympique Imane Khelif de retour sur le ring",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261124-boxe-la-championne-olympique-imane-khelif-de-retour-sur-le-ring",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261124-boxe-la-championne-olympique-imane-khelif-de-retour-sur-le-ring",
+      "publication": "Tue, 24 Nov 2026 15:18:06 GMT",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2509,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "796b7bec3195105122f425b1",
+      "titre": "Fausse rétractation de Takieddine : renvoi en procès de Nicolas Sarkozy et Carla Bruni",
+      "url": "https://www.france24.com/fr/france/20261124-fausse-r%C3%A9tractation-takieddine-renvoi-proc%C3%A8s-nicolas-sarkozy-carla-bruni",
+      "urlEffective": "https://www.france24.com/fr/france/20261124-fausse-r%C3%A9tractation-takieddine-renvoi-proc%C3%A8s-nicolas-sarkozy-carla-bruni",
+      "publication": "Tue, 24 Nov 2026 14:53:55 GMT",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6020,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "006707c29fa82f774d9afcbc",
+      "titre": "La maire de Fontenay-aux-Roses souhaite la \"mise en retrait\" de David Lisnard de la présidence de l'Association des maires de France",
+      "url": "https://www.franceinfo.fr/politique/la-maire-de-fontenay-aux-roses-souhaite-la-mise-en-retrait-de-david-lisnard-de-la-presidence-de-l-association-des-maires-de-france_8297787.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/la-maire-de-fontenay-aux-roses-souhaite-la-mise-en-retrait-de-david-lisnard-de-la-presidence-de-l-association-des-maires-de-france_8297787.html",
+      "publication": "Tue, 24 Nov 2026 14:48:05 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8519,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "dabfaa6772a854c5e21d2d06",
+      "titre": "Détournement de fonds de publics : une enquête vise l'agglomération du Havre d'Édouard Philippe",
+      "url": "https://www.france24.com/fr/france/20261124-edouard-philippe-vis%C3%A9-par-une-enqu%C3%AAte-pour-d%C3%A9tournement-de-fonds-publics-au-havre",
+      "urlEffective": "https://www.france24.com/fr/france/20261124-edouard-philippe-vis%C3%A9-par-une-enqu%C3%AAte-pour-d%C3%A9tournement-de-fonds-publics-au-havre",
+      "publication": "Tue, 24 Nov 2026 14:47:28 GMT",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6869,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe"
+          ],
+          "questionId": "extension-societe-05",
+          "theme": "societe",
+          "passageSource": "En cause, la prise en charge de plus de 28 000 euros d'honoraires d'avocats par la communauté urbaine \"dans un certain nombre de procédures qui concernent Édouard Philippe \" et les coûts de déplacements d'agents ou anciens agents entendus à Paris dans l'une de ces procédures, qui est entre les mains du parquet national financier (PNF), selon l'avocat de la plaignante Jérôme Karsenti.",
+          "motsCommuns": [
+            "charge",
+            "prise"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "db43a4d33a41cba43746ca97",
+      "titre": "ÉDITO. David Lisnard propose-t-il du neuf aux Français ?",
+      "url": "https://www.franceinfo.fr/elections/edito-david-lisnard-propose-t-il-du-neuf-aux-francais_8297697.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/edito-david-lisnard-propose-t-il-du-neuf-aux-francais_8297697.html",
+      "publication": "Tue, 24 Nov 2026 13:27:40 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6494,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "service-national",
+          "theme": "europe",
+          "passageSource": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
+          "motsCommuns": [
+            "jeunes",
+            "national"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "156b2e518f1b6052a175fef8",
+      "titre": "La grande mosquée de Paris a-t-elle sauvé \"1 500 enfants juifs\" sous l'Occupation ?",
+      "url": "https://www.france24.com/fr/france/20261124-grande-mosqu%C3%A9e-paris-sauvetage-1-500-enfants-juifs-sous-occupation-seconde-guerre-mondiale",
+      "urlEffective": "https://www.france24.com/fr/france/20261124-grande-mosqu%C3%A9e-paris-sauvetage-1-500-enfants-juifs-sous-occupation-seconde-guerre-mondiale",
+      "publication": "Tue, 24 Nov 2026 13:05:57 GMT",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12960,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "a3d5bcba00b5a2ad0a647fe2",
+      "titre": "Yaël Braun-Pivet condamne une vidéo contre les violences policières tournée à l’Assemblée",
+      "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/yael-braun-pivet-condamne-une-video-contre-les-violences-policieres-tournee-a-l-assemblee_8297637.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/yael-braun-pivet-condamne-une-video-contre-les-violences-policieres-tournee-a-l-assemblee_8297637.html",
+      "publication": "Tue, 24 Nov 2026 12:47:29 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6630,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "0d76428dad10f33d686d6d76",
+      "titre": "Thomas Pesquet raconte l'espace aux enfants",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261124-thomas-pesquet-raconte-l-espace-aux-enfants",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261124-thomas-pesquet-raconte-l-espace-aux-enfants",
+      "publication": "Tue, 24 Nov 2026 12:25:46 GMT",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2484,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "7e3d81700298c781b31cdcfb",
+      "titre": "Congrès des maires : \"Il faut réfléchir à l'anonymat des parrainages, pour inciter les maires non cartés, ruraux, à parrainer des candidats\", estime le politologue Brice Soccol",
+      "url": "https://www.franceinfo.fr/politique/congres-des-maires-il-faut-reflechir-a-l-anonymat-des-parrainages-pour-inciter-les-maires-non-cartes-ruraux-a-parrainer-des-candidats-estime-le-politologue-brice-soccol_8297511.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/congres-des-maires-il-faut-reflechir-a-l-anonymat-des-parrainages-pour-inciter-les-maires-non-cartes-ruraux-a-parrainer-des-candidats-estime-le-politologue-brice-soccol_8297511.html",
+      "publication": "Tue, 24 Nov 2026 12:09:50 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11658,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "91a0c25aef0fecdc0966ff2c",
+      "titre": "Orphelins de féminicides, les victimes oubliées",
+      "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261124-orphelins-feminicides-meurtres-violences-faites-aux-femmes",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261124-orphelins-feminicides-meurtres-violences-faites-aux-femmes",
+      "publication": "Tue, 24 Nov 2026 11:43:57 GMT",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7958,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "4c67379e9c6d61a08c7c4962",
+      "titre": "Budget 2027 : \"Tout le monde fait des efforts. Il n'y a pas un ciblage des retraités\", assure Serge Papin, ministre du Commerce et du Pouvoir d'achat",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/budget-2027-tout-le-monde-fait-des-efforts-il-n-y-a-pas-un-ciblage-des-retraites-assure-serge-papin-ministre-du-commerce-et-du-pouvoir-d-achat_8291498.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/budget-2027-tout-le-monde-fait-des-efforts-il-n-y-a-pas-un-ciblage-des-retraites-assure-serge-papin-ministre-du-commerce-et-du-pouvoir-d-achat_8291498.html",
+      "publication": "Tue, 24 Nov 2026 11:37:21 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10696,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "e2880a4daaa88d54bcd278fe",
+      "titre": "On vous résume la polémique autour de la députée RN Laure Lavalette, accusée d'avoir cautionné des écrits antisémites",
+      "url": "https://www.franceinfo.fr/societe/antisemitisme/on-vous-resume-la-polemique-autour-de-la-deputee-rn-laure-lavalette-accusee-d-avoir-cautionne-des-ecrits-antisemites_8297214.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/antisemitisme/on-vous-resume-la-polemique-autour-de-la-deputee-rn-laure-lavalette-accusee-d-avoir-cautionne-des-ecrits-antisemites_8297214.html",
+      "publication": "Tue, 24 Nov 2026 10:59:49 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11501,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3313d898e76d75b58713ead8",
+      "titre": "Polémique après une vidéo sur les violences policières tournée dans l'Hémicycle : que dit le règlement de l'Assemblée nationale ?",
+      "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/polemique-apres-une-video-sur-les-violences-policieres-tournee-dans-l-hemicycle-que-dit-le-reglement-de-l-assemblee-nationale_8297412.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/polemique-apres-une-video-sur-les-violences-policieres-tournee-dans-l-hemicycle-que-dit-le-reglement-de-l-assemblee-nationale_8297412.html",
+      "publication": "Tue, 24 Nov 2026 10:58:21 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9369,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "2cb827c687e055d1d8b121a6",
+      "titre": "Quel est le calendrier de l'élection présidentielle ?",
+      "url": "https://www.franceinfo.fr/elections/quel-est-le-calendrier-de-l-election-presidentielle_8297400.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/quel-est-le-calendrier-de-l-election-presidentielle_8297400.html",
+      "publication": "Tue, 24 Nov 2026 10:45:30 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6657,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "cf2951affa9bcfffba0434a6",
+      "titre": "La France veut son stock de terres rares",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-veut-sont-stock-de-terres-rares_8297328.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-veut-sont-stock-de-terres-rares_8297328.html",
+      "publication": "Tue, 24 Nov 2026 10:00:05 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6737,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "b368f905fc44fce7c198514a",
+      "titre": "François Bayrou opte pour le \"ni ni\" en cas de second tour Le Pen-Mélenchon \"qui serait mortel pour notre pays\"",
+      "url": "https://www.franceinfo.fr/elections/francois-bayrou-opte-pour-le-ni-ni-en-cas-de-second-tour-le-pen-melenchon-qui-serait-mortel-pour-notre-pays_8297313.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/francois-bayrou-opte-pour-le-ni-ni-en-cas-de-second-tour-le-pen-melenchon-qui-serait-mortel-pour-notre-pays_8297313.html",
+      "publication": "Tue, 24 Nov 2026 09:53:47 +0100",
+      "analyseLe": "2026-11-29T16:16:20.958166+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9212,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "service-national",
+          "theme": "europe",
+          "passageSource": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
+          "motsCommuns": [
+            "jeunes",
+            "national"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
       "modificationPositions": false
     },
     {
@@ -17055,10 +17427,10 @@
     }
   ],
   "statistiques": {
-    "documents": 803,
-    "textesLus": 797,
+    "documents": 821,
+    "textesLus": 815,
     "pdfLus": 0,
-    "passagesCandidats": 203,
+    "passagesCandidats": 207,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,
