@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-11-29T16:16:51+00:00",
+  "generatedAt": "2026-11-30T20:16:07+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "b4a67cd3c531a5ec56a30fbd4a622f39bec8c831a4b8bc89a1c75e1b4899f602",
+  "votesArchiveSha256": "7e5f03362c8c9d9946794c0c7f95cb57c62a53dde4aba4dcaedb9c6d0c4cc44b",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -81,13 +81,48 @@
         "PA722190"
       ],
       "decompte": {
-        "pour": 3,
-        "contre": 1,
+        "pour": 6,
+        "contre": 3,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-11-30",
+          "numero": "10181",
+          "titre": "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10180",
+          "titre": "l'amendement n° 2 de Mme Legrain après l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10179",
+          "titre": "l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10178",
+          "titre": "l'amendement n° 5 de Mme Yadan à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10177",
+          "titre": "l'amendement n° 1 de Mme Hamdane à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
         {
           "date": "2026-11-24",
           "numero": "10102",
@@ -1943,13 +1978,55 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 281,
+        "pour": 284,
         "contre": 253,
         "abstention": 55,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-11-30",
+          "numero": "10181",
+          "titre": "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10180",
+          "titre": "l'amendement n° 2 de Mme Legrain après l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10179",
+          "titre": "l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10178",
+          "titre": "l'amendement n° 5 de Mme Yadan à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10177",
+          "titre": "l'amendement n° 1 de Mme Hamdane à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10176",
+          "titre": "l'amendement n° 3 de Mme Yadan et l'amendement identique suivant à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
         {
           "date": "2026-11-26",
           "numero": "10175",
@@ -6051,27 +6128,6 @@
           "titre": "l'amendement n° 1284 de M. Maudet à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8981",
-          "titre": "l'amendement n° 468 de M. Monnet et les amendements identiques suivants à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8980",
-          "titre": "l'amendement n° 469 de M. Bénard et l'amendement identique suivant à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8976",
-          "titre": "l'amendement n° 350 de M. Wauquiez et les amendements identiques suivants à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
         }
       ]
     },
@@ -6642,5 +6698,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "3d2fa65f3575b69db73325042f70b72b77d63a06017cc3b09318e644befc6a80"
+  "actorsArchiveSha256": "f3e6272e9153ad8ca991baca212444a331b7fe7c5bac65bb71770e52e59a7aef"
 }

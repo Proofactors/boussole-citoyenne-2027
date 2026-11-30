@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T16:16:19.512939+00:00",
-  "total": 1497,
+  "generatedAt": "2026-11-30T20:15:22.485811+00:00",
+  "total": 1533,
   "statistiques": {
-    "a_examiner_en_priorite": 45,
-    "a_qualifier": 565,
-    "signal_non_qualifie": 887
+    "a_examiner_en_priorite": 47,
+    "a_qualifier": 576,
+    "signal_non_qualifie": 910
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -15582,6 +15582,23 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "81c847a944c63c0731a71665",
+      "title": "Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+      "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
+      "sourcePublishedAt": "Sun, 29 Nov 2026 23:25:26 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rima Hassan a été condamnée lundi à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme.",
+        "L'eurodéputée de La France insoumise (LFI) avait été jugée en octobre pour un tweet, supprimé depuis, où elle citait l'un des auteurs de l'attentat meurtrier à l'aéroport de Tel-Aviv en 1972."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "a3eceb5de20ccb22853d5a6e",
       "title": "En Allemagne, un parti populiste issu de la gauche approuve une collaboration ponctuelle avec l'extrême droite",
       "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -20934,6 +20951,155 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "441f658186baa99df4be8d93",
+      "title": "Budget 2027 : Économie - rapport spécial n° 156 annexe 12 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-312/l26-156-312.html",
+      "sourcePublishedAt": "Mon,30 Nov 2026 18:08:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 12 tome III de M.",
+        "Thomas DOSSUS et Mme Frédérique ESPAGNAC, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Économie (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f22b3a601af308d04502f142",
+      "title": "Budget 2027 : Culture - rapport spécial n° 156 annexe 8 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-38/l26-156-38.html",
+      "sourcePublishedAt": "Mon,30 Nov 2026 17:55:37 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 8 tome III de M.",
+        "Jean-Baptiste LEMOYNE et Mme Karine DANIEL, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Culture (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fc249248843433755bb8c3a2",
+      "title": "Budget 2027 : Investir pour la France de 2030 - rapport spécial n° 156 annexe 17 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-317/l26-156-317.html",
+      "sourcePublishedAt": "Mon,30 Nov 2026 17:35:37 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 17 tome III de Mme Nathalie GOULET et M.",
+        "Alexandre OUIZILLE, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Investir pour la France de 2030 (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "76e640edf5b53dd7c61db696",
+      "title": "Budget 2027 : Défense - rapport spécial n° 156 annexe 9 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-39/l26-156-39.html",
+      "sourcePublishedAt": "Mon,30 Nov 2026 17:29:11 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 9 tome III de MM.",
+        "Jean-Raymond HUGONET et Emmanuel CAPUS, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Défense (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "aeb768599faa61d35aadd97b",
+      "title": "Budget 2027 : Sport, jeunesse et vie associative - rapport spécial n° 156 annexe 31 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-331/l26-156-331.html",
+      "sourcePublishedAt": "Mon,30 Nov 2026 17:04:36 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 31 tome III de M.",
+        "Jacques GROSPERRIN, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Sport, jeunesse et vie associative (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "00424a4e7645df5ccddba376",
+      "title": "Budget 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde - avis n° 158 tome IX",
+      "url": "http://www.senat.fr/rap/a26-158-9/a26-158-9.html",
+      "sourcePublishedAt": "Mon,30 Nov 2026 10:37:56 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Avis n° 158 tome IX de MM.",
+        "Roger KAROUTCHI et Philippe GROSVALET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5ef6b9cf8601318a9a1ebb9b",
+      "title": "Budget 2027 : Direction de l'action du Gouvernement : Coordination du travail gouvernemental - avis n° 158 tome VIII",
+      "url": "http://www.senat.fr/rap/a26-158-8/a26-158-8.html",
+      "sourcePublishedAt": "Mon,30 Nov 2026 10:30:36 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Avis n° 158 tome VIII de MM.",
+        "Olivier CADIC et Frédéric BUVAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Direction de l'action du Gouvernement : Coordination du travail gouvernemental (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "4985b20c48f40bf962d87fa0",
       "title": "Budget 2027 : Cohésion des territoires - Logement et ville - rapport spécial n° 156 annexe 5 tome III",
       "url": "http://www.senat.fr/rap/l26-156-35-1/l26-156-35-1.html",
@@ -21306,6 +21472,661 @@
       "extraitsRSS": [
         "Proposition de loi constitutionnelle visant à refonder le statut constitutionnel des outre-mer en substituant aux articles 73 et 74 un article 73 unique instituant un régime « à la carte », fondé sur la libre administration et la différenciation : texte N° 2 de M.",
         "Dominique THÉOPHILE, déposé au Sénat le 1er octobre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6833ea52f2e83216a2394d1c",
+      "title": "DIRECT. Présidentielle 2027 : Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 21:15:19 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "troupes-ukraine",
+          "theme": "europe",
+          "keywords": [
+            "accord",
+            "prete"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le 18 novembre, la secrétaire nationale des Ecologistes Marine Tondelier s’est dite prête à travailler à une coalition autour de Jean-Luc Mélenchon."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ad0ce2585db38d2fb3243d8d",
+      "title": "\"Nicolas Sarkozy est le seul bénéficiaire\" : comment la cour d'appel de Paris justifie sa condamnation à cinq ans de prison ferme pour association de malfaiteurs",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 21:10:24 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'ancien président de la République ne sera pas incarcéré dans l'attente de l'examen de son pourvoi en cassation.",
+        "Il a été condamné pour association de malfaiteurs, mais relaxé de trois autres délits, dans le cadre de l'affaire du financement libyen de sa campagne de 2007."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6000545741dfaf10b4b8d995",
+      "title": "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme : ira-t-il en prison ?",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-ira-t-il-en-prison_8307534.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 21:09:29 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "expulsion-condamnes",
+          "theme": "immigration",
+          "keywords": [
+            "condamne",
+            "peine"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-securite-04",
+          "theme": "securite",
+          "keywords": [
+            "justice",
+            "prison"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Nicolas Sarkozy est ressorti libre du palais de justice.",
+        "Après sa première condamnation, il avait pourtant passé 21 jours à la prison de la Santé.",
+        "Les juges ont prononcé la même peine, lundi 30 novembre, sans délivrer de mandat de dépôt."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b65a068da219cb3ab55cc418",
+      "title": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme : quelles affaires guettent encore l'ancien président ? Les informés du lundi 30 novembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-quelles-affaires-guettent-encore-l-ancien-president-les-informes-du-lundi-30-novembre-2026_8296551.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 20:35:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Tous les soirs, un débat d'experts pour éclairer les enjeux de l'actualité."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e8121e3d200116595339ecfd",
+      "title": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme_8307489.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 20:32:38 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La cour d’appel de Paris a confirmé, lundi 30 novembre, la condamnation de Nicolas Sarkozy a cinq ans de prison ferme pour association de malfaiteurs dans l’affaire libyenne.",
+        "Elle l’a en revanche relaxé pour le financement illégal de sa campagne de 2007.",
+        "L’ancien président a également perdu son droit de vote pour cinq ans."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "dddce5134e9436626008de81",
+      "title": "Législatives en Espagne : la droite, vainqueure des élections, se dirige-t-elle vers une alliance avec l'extrême droite ?",
+      "url": "https://www.franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-vainqueure-des-elections-se-dirige-t-elle-vers-une-alliance-avec-l-extreme-droite_8307507.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 20:31:19 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-europe-06",
+          "theme": "europe",
+          "keywords": [
+            "majorite",
+            "pouvoir"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "keywords": [
+            "elections",
+            "pouvoir"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Après huit ans au pouvoir, le socialiste Pedro Sánchez a reconnu sa défaite, dimanche 29 novembre.",
+        "Il manque au Parti populaire, arrivé en tête des législatives, une majorité pour gouverner seul, que le parti Vox peut lui donner.",
+        "L'extrême droite pourrait ainsi entrer au gouvernement espagnol pour la première fois depuis la fin de la dictature franquiste."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "846cdd4298805562374ff5b8",
+      "title": "Le \"Canon français\" est-il un banquet politique, comme l'affirme La France insoumise ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/le-canon-francais-est-il-un-banquet-politique-comme-l-affirme-la-france-insoumise_8307474.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 20:30:25 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Des scènes d’affrontements ont eu lieu en marge d’un banquet organisé par le \"Canon français\" à Biarritz, samedi 28 novembre.",
+        "Des manifestants sont venus s’opposer à l’organisation de ce grand repas accusé par certains de véhiculer des idées d’extrême droite."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9a71f3290b2cbcc486b46e51",
+      "title": "François Hollande va-t-il être candidat ?",
+      "url": "https://www.franceinfo.fr/elections/francois-hollande-va-t-il-etre-candidat_8307237.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 20:00:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "François Hollande est-il déjà en course pour la présidentielle sans l’avoir déclaré?",
+        "Ou attend-il juste que la campagne de Raphaël Glucksmann cale ?",
+        "À Verdun, l’ancien président déclare qu’il fera connaitre sa décision en janvier ou en février."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2ddcf1635e51de165ce646e3",
+      "title": "Le député Eric Bothorel proposé par Emmanuel Macron pour être président de l'Arcep, gendarme des télécoms",
+      "url": "https://www.franceinfo.fr/politique/le-depute-eric-bothorel-propose-par-emmanuel-macron-pour-etre-president-de-l-arcep-gendarme-des-telecoms_8307348.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 19:52:46 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-08",
+          "theme": "societe",
+          "keywords": [
+            "entreprises",
+            "obligations"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Membre de Renaissance, Eric Bothorel est connu pour ses prises de position sur le numérique.",
+        "Le député est notamment l'un des rapporteurs du projet de loi renforçant les obligations de milliers d'entreprises en matière de cybersécurité, adopté le 17 novembre par l'Assemblée nationale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3f5ed247caf54956b89f4258",
+      "title": "Pour l'avocat des familles du DC-10, \"la justice a dit aujourd'hui que Nicolas Sarkozy avait des comptes à rendre aux citoyens\" au sujet du financement libyen",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pour-l-avocat-des-familles-du-dc-10-la-justice-a-dit-aujourd-hui-que-nicolas-sarkozy-avait-des-comptes-a-rendre-aux-citoyens-au-sujet-du-financement-libyen_8307378.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 18:53:19 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Au cœur de ce vaste dossier du financement libyen figurait notamment un projet de réhabilitation judiciaire d'Abdallah Senoussi, condamné en France pour l'attentat du DC-10 d'UTA, le 19 septembre 1989."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b8ac08ec45583cc82c9b49b8",
+      "title": "Nicolas Sarkozy, Claude Guéant, Brice Hortefeux, Eric Woerth… Découvrez toutes les condamnations en appel dans l'affaire des soupçons de financement libyen",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 18:17:54 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La cour d'appel de Paris a rendu son arrêt lundi après-midi, confirmant notamment la condamnation prononcée en première instance contre l'ancien président de la République."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3e879d5ae11f8df5251a4339",
+      "title": "INTERVIEW. \"C'est une tendance de fond\" : après sa victoire aux législatives espagnoles, l'extrême droite de plus en plus présente en Europe",
+      "url": "https://www.franceinfo.fr/politique/interview-c-est-une-tendance-de-fond-apres-sa-victoire-aux-legislatives-espagnoles-l-extreme-droite-de-plus-en-plus-presente-en-europe_8306715.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 18:12:35 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "adhesion-ukraine",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "union"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "contribution-ue",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "union"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-europe-01",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "union"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-europe-03",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "union"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-europe-04",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "union"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-europe-05",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "union"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-europe-06",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "union"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-institutions-02",
+          "theme": "institutions",
+          "keywords": [
+            "devenir",
+            "elections"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Au lendemain des élections législatives anticipées, l'Espagne s'apprête à devenir le cinquième pays de l'Union européenne où l'extrême droite est au gouvernement, avec la Finlande, la République tchèque, la Slovaquie et l'Italie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e19424906d903ca6bd8adcb8",
+      "title": "Le responsable des parrainages en faveur de la candidature de Teddy Riner quitte la campagne présidentielle du judoka",
+      "url": "https://www.franceinfo.fr/elections/le-responsable-des-parrainages-en-faveur-de-la-candidature-de-teddy-riner-quitte-la-campagne-presidentielle-du-judoka_8307162.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 17:50:52 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le consultant en affaires publiques Cédric Viot, chargé de récolter les parrainages en faveur de la candidature de Teddy Riner, se retire de la campagne, a appris franceinfo, confirmant une information de TF1."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "99514661f0b914d908501d55",
+      "title": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 17:43:07 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "keywords": [
+            "droit",
+            "voter"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "L'ancien président a également été condamné à une amende de 100 000 euros et à une interdiction d'exercer toute fonction publique pendant cinq ans."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c684eb315d5f0364d30021a9",
+      "title": "N.Sarkozy : un verdict historique ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261130-n-sarkozy-un-verdict-historique",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 17:30:40 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-securite-04",
+          "theme": "securite",
+          "keywords": [
+            "justice",
+            "prison"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Nicolas Sarkozy a été condamné en appel à cinq ans de prison ferme dans l’affaire du financement libyen de sa campagne présidentielle de 2007.",
+        "La cour a reconnu l’existence d’un pacte de corruption, mais l’ancien président échappe à une nouvelle incarcération à ce stade.",
+        "Quelles sont les implications de cette décision pour la justice et la démocratie françaises ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "55e3180977360eec1c1ad3fa",
+      "title": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-dans-l-affaire-des-soupcons-de-financement-libyen_8306859.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 17:23:41 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La cour d'appel de Paris a rendu sa décision très attendue lundi après-midi.",
+        "Dans cette affaire, Nicolas Sarkozy avait écopé de cinq ans de prison ferme en première instance et passé vingt jours incarcéré, une première pour un ex-président de la République."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ee1be83e818b04f8e5dc7374",
+      "title": "Nicolas Sarkozy, figure tutélaire de la droite, malgré ses condamnations",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/nicolas-sarkozy-figure-tutelaire-de-la-droite-malgre-ses-condamnations_8307150.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 17:09:09 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'ancien président garde un rôle de conseiller pour sa famille de droite, et au-delà.",
+        "Venir le consulter est même une étape quasi-obligatoire pour les candidats de son camp.",
+        "Même s'il a perdu un peu de son aura."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "84a9ac79b24c058e23c59647",
+      "title": "Nicolas Sarkozy, figure tutélaire de la droite, malgré ses condamnations",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/nicolas-sarkozy-figure-tutelaire-de-la-droite-malgre-ses-condamnations_8307150.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 17:09:09 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'ancien président garde un rôle de conseiller pour sa famille de droite, et au-delà.",
+        "Venir le consulter est même une étape quasi-obligatoire pour les candidats de son camp.",
+        "Même s'il a perdu un peu de son aura."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "49cf014b32b00c5d6038593b",
+      "title": "Vers une autorisation du DPIA-A en France ?",
+      "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vers-une-autorisation-du-dpia-a-en-france_8307183.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 16:56:07 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le DPI-A (diagnostic génétique préimplantatoire des aneuploïdies) est un examen génétique consistant à vérifier que l’embryon issu d’une FIV n’a pas un nombre anormal de chromosomes, avant de l’implanter dans l’utérus, pour éviter les fausses couches.",
+        "Une proposition de loi sera examinée début décembre à l’Assemblée nationale concernant son autorisation."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "06b8ce565784250320735750",
+      "title": "Un dîner autour de Gérard Larcher pourra-t-il départager les candidats de la droite ?",
+      "url": "https://www.franceinfo.fr/elections/un-diner-autour-de-gerard-larcher-pourra-t-il-departager-les-candidats-de-la-droite_8307063.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 16:50:35 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard se retrouvent lundi soir autour du président du Sénat pour s'accorder et faire émerger un candidat commun.",
+        "Mais entre le refus d'une primaire et les divergences sur les modalités, l'issue des discussions est incertaine."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f1cae54e2647ef37cbaf16c8",
+      "title": "Financement libyen, rétractation de Ziad Takieddine, Coupe du monde au Qatar… On vous résume les affaires judiciaires impliquant Nicolas Sarkozy",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/financement-libyen-retractation-de-ziad-takieddine-coupe-du-monde-au-qatar-on-vous-resume-les-affaires-judiciaires-impliquant-nicolas-sarkozy_8306733.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 16:15:13 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'ancien président de la République, déjà reconnu définitivement coupable dans deux autres dossiers ces dernières années, a été condamné lundi en appel à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne électorale de 2007."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d306d7b4d7482c3d00aaead8",
+      "title": "Le frère de Brigitte Macron, Jean-Michel Trogneux, est décédé",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/brigitte-macron/le-frere-de-brigitte-macron-jean-michel-trogneux-est-decede_8307090.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 16:08:04 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Cet Amiénois discret avait été propulsé malgré lui sur le devant de la scène médiatique par des rumeurs transphobes visant la première dame, une affaire qui a conduit à la condamnation de dix personnes pour cyberharcèlement en janvier 2026."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8e79dad6e12608413fbf3b62",
+      "title": "REPORTAGE. \"Vox, c'est juste un Parti populaire avec un peu plus de poigne !\" : l'extrême droite séduit une partie de la jeunesse espagnole",
+      "url": "https://www.franceinfo.fr/monde/espagne/reportage-vox-c-est-juste-un-parti-populaire-avec-un-peu-plus-de-poigne-l-extreme-droite-seduit-une-partie-de-la-jeunesse-espagnole_8306982.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 15:31:23 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Avec 16% des voix, le parti d'extrême droite Vox double son score aux élections législatives.",
+        "Une progression qui s'appuie notamment sur le vote des jeunes hommes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0ac5e2b1fcec548ac2378cb2",
+      "title": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 15:00:21 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "keywords": [
+            "reforme",
+            "retraites"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "keywords": [
+            "retraites",
+            "travail"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "D'après ce document de 14 pages analysé par l'entourage du ministre du Travail, la réforme du RN durcirait la prise en compte des jobs étudiants et du chômage tout en générant un coût estimé à 23 milliards d'euros d'ici 2032, des conclusions qualifiées de \"n'importe quoi\" par le parti."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c4f260522ea69e45583946bc",
+      "title": "Nicolas Sarkozy condamné à cinq ans de prison ferme pour association de malfaiteurs en appel",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-nicolas-sarkozy-condamn%C3%A9-%C3%A0-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-en-appel",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 14:27:36 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La cour d'appel de ⁠Paris a reconnu lundi ​Nicolas Sarkozy coupable d'\"association de malfaiteurs\" pour le financement présumé par la Libye de sa campagne présidentielle de 2007, et l'a relaxé ​du chef de \"corruption passive\" tout en reconnaissant \"un pacte corruptif\" avec le régime de Mouammar Kadhafi.",
+        "L'ancien président dispose de dix jours pour se pourvoir en cassation."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "dba02c585a8e6339f788af43",
+      "title": "Affaire du financement libyen en direct : condamné en appel, Sarkozy va se pourvoir en cassation",
+      "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 09:48:16 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'ancien président ⁠français Nicolas Sarkozy a été reconnu coupable, lundi, d'association de malfaiteurs par la cour d'appel de Paris et condamné à cinq ans de prison ferme dans ​l'affaire du financement de sa campagne présidentielle de 2007 par des fonds libyens.",
+        "Ses avocats ont annoncé un pourvoi en cassation.",
+        "Suivez en direct toutes les réactions."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0d9bfec2cdda8a85de0cf1bd",
+      "title": "Des centaines de scientifiques et d'associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\"",
+      "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 08:21:52 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Au programme, notamment, \"l'encadrement des marges des distributeurs et des industriels\" et l'obligation de proposer \"100 produits sains à prix coûtant dans l'ensemble des supermarchés en France\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7778e4a5917ebfab9e0ac967",
+      "title": "Financement libyen : Sarkozy, Hortefeux et Guéant coupables d’association de malfaiteurs",
+      "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 00:09:04 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La cour d'appel de Paris a reconnu Nicolas Sarkozy, tout comme les anciens ministres Claude Guéant et Brice Hortefeux, coupables d'\"association de malfaiteurs\" dans le dossier du financement libyen de la campagne présidentielle de 2007.",
+        "L'ancien chef de l'État est condamné à cinq ans de prison ferme, sans mandat de dépôt.",
+        "Ses avocats ont annoncé se pourvoir en cassation."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",

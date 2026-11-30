@@ -1,11 +1,2127 @@
 {
   "schemaVersion": "24.0",
   "source": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "archiveSha256": "b4a67cd3c531a5ec56a30fbd4a622f39bec8c831a4b8bc89a1c75e1b4899f602",
-  "generatedAt": "2026-11-29T16:16:47+00:00",
-  "totalParsed": 10175,
+  "archiveSha256": "7e5f03362c8c9d9946794c0c7f95cb57c62a53dde4aba4dcaedb9c6d0c4cc44b",
+  "generatedAt": "2026-11-30T20:16:05+00:00",
+  "totalParsed": 10181,
   "invalid": 0,
   "scrutins": [
+    {
+      "uid": "VTANR5L17V10181",
+      "numero": "10181",
+      "date": "2026-11-30",
+      "titre": "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+      "votes": [
+        {
+          "acteurRef": "PA1567",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA267200",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA267318",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA2940",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA345722",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA608264",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA642695",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA642847",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA643184",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA712014",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719286",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719404",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719512",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719550",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719640",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719798",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719822",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720022",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720146",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720390",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720446",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720468",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA720668",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720720",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721158",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721182",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721270",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA721584",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721750",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721852",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721908",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA722102",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722190",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722284",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722366",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA736201",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA791824",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793166",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793174",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA793270",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793298",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793354",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793382",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793592",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793608",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793672",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793696",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793744",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793924",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794138",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794154",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794206",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794330",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794434",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794486",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794810",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794982",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795010",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795046",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795076",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795084",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795258",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795350",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795374",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795390",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795402",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795466",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795786",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795864",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795920",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795954",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795962",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795998",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA796070",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA796106",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA817203",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840135",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840195",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840801",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840857",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840979",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841059",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841079",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841091",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841107",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841295",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841613",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841657",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841701",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841709",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841717",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841769",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841801",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841845",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841927",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841947",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842147",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842187",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842211",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842311",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA879389",
+          "vote": "pour"
+        }
+      ]
+    },
+    {
+      "uid": "VTANR5L17V10180",
+      "numero": "10180",
+      "date": "2026-11-30",
+      "titre": "l'amendement n° 2 de Mme Legrain après l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+      "votes": [
+        {
+          "acteurRef": "PA1567",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA267200",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA267318",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA2940",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA345722",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA608264",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA642695",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA642847",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA643184",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA712014",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719404",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719512",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719550",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719632",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719640",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719798",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719822",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720022",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720146",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720390",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720446",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720468",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA720668",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720720",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721158",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721182",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721270",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721584",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721632",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721750",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721852",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721908",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA722102",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA722190",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA722284",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA722366",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA736201",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA791824",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793166",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793298",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793334",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793382",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793592",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793608",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793672",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793696",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA793744",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793924",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794138",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794154",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794206",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794330",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794434",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794486",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794810",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794982",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795010",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795046",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795076",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795084",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795258",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795334",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795374",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795390",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795402",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795466",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795786",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795864",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795920",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795954",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795962",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795998",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA796070",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA817203",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA840135",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA840195",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA840757",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA840801",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA840857",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA840979",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841059",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841079",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841107",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841295",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841613",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841657",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841701",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841709",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841717",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841801",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841845",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841893",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841927",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841947",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842037",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842147",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA842187",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842311",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA879389",
+          "vote": "contre"
+        }
+      ]
+    },
+    {
+      "uid": "VTANR5L17V10179",
+      "numero": "10179",
+      "date": "2026-11-30",
+      "titre": "l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+      "votes": [
+        {
+          "acteurRef": "PA1567",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA267200",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA2940",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA345722",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA608264",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA642695",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA643184",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA712014",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719404",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719512",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719550",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719640",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719822",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720146",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720390",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720446",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720468",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA720668",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720720",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721158",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721182",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721270",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA721584",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721750",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721852",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721908",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA722190",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722284",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722366",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA736201",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA791824",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793166",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793382",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793592",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793608",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793744",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793924",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794154",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794206",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794330",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794810",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794982",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795010",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795046",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795084",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795258",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795374",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795390",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795402",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795466",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795786",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795864",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795920",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795954",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795962",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795998",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA817203",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840195",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840757",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840801",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840857",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840979",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841059",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841079",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841107",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841613",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841701",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841709",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841717",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841801",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841845",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841893",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841947",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842037",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842187",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842311",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA879389",
+          "vote": "pour"
+        }
+      ]
+    },
+    {
+      "uid": "VTANR5L17V10178",
+      "numero": "10178",
+      "date": "2026-11-30",
+      "titre": "l'amendement n° 5 de Mme Yadan à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+      "votes": [
+        {
+          "acteurRef": "PA1567",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA267200",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA2940",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA345722",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA608264",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA642695",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA643184",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA712014",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719404",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719512",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719550",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719640",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719822",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720146",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720390",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720446",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720468",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA720668",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720720",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721158",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721182",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721270",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721584",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721750",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721852",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721908",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA722190",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722284",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722366",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA736201",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA791824",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793166",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793382",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793592",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793608",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793744",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793924",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794154",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794206",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794330",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794810",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794982",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795010",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795046",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795084",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795258",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795374",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795390",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795402",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795466",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795786",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795864",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795920",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795954",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795962",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795998",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA817203",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840195",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840757",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840801",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840857",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840979",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841059",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841079",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841107",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841613",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841701",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841709",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841717",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841801",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841845",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841893",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841947",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842037",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842187",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842311",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA879389",
+          "vote": "pour"
+        }
+      ]
+    },
+    {
+      "uid": "VTANR5L17V10177",
+      "numero": "10177",
+      "date": "2026-11-30",
+      "titre": "l'amendement n° 1 de Mme Hamdane à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+      "votes": [
+        {
+          "acteurRef": "PA1567",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA267200",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA2940",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA345722",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA608264",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA642695",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA643184",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA712014",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719404",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719512",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719550",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719632",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719640",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA719822",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720146",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720390",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720446",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA720468",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA720668",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA720720",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721158",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721182",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721270",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA721584",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721632",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721750",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721852",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA721908",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA722190",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA722284",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA722366",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA791824",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793166",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA793334",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA793382",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA793592",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA793608",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA793744",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793924",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794154",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794206",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794330",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794810",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA794982",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795010",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795046",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795084",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795258",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795334",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795374",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795390",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795402",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795466",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795786",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA795864",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795920",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795954",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795962",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA795998",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA817203",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA840195",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA840757",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA840801",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA840857",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA840979",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841059",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA841079",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA841107",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841613",
+          "vote": "abstention"
+        },
+        {
+          "acteurRef": "PA841701",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841709",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841717",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841801",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841845",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841893",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA841947",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842037",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842187",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842311",
+          "vote": "contre"
+        },
+        {
+          "acteurRef": "PA879389",
+          "vote": "contre"
+        }
+      ]
+    },
+    {
+      "uid": "VTANR5L17V10176",
+      "numero": "10176",
+      "date": "2026-11-30",
+      "titre": "l'amendement n° 3 de Mme Yadan et l'amendement identique suivant à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+      "votes": [
+        {
+          "acteurRef": "PA1567",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA267200",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA2940",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA345722",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA608264",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA642695",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719404",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719512",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719798",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA719822",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720446",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720468",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA720668",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA720720",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721158",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721182",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721270",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721410",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721584",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721632",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721750",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA721908",
+          "vote": "non-votant"
+        },
+        {
+          "acteurRef": "PA722284",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA722366",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA736201",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA791824",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793166",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793382",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793592",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA793608",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794154",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794206",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794330",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794810",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA794982",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795010",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795046",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795084",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795258",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795334",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795374",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795390",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795402",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795466",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795722",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795786",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795864",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795920",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795954",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA795998",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA817203",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840195",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840757",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA840857",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841059",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841079",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841107",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841613",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841701",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841709",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841717",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841801",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841845",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841893",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA841947",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842037",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842187",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA842311",
+          "vote": "pour"
+        },
+        {
+          "acteurRef": "PA879389",
+          "vote": "pour"
+        }
+      ]
+    },
     {
       "uid": "VTANR5L17V10175",
       "numero": "10175",
@@ -34474,7 +36590,7 @@
       "uid": "VTANR5L17V10116",
       "numero": "10116",
       "date": "2026-11-25",
-      "titre": "l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+      "titre": "l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
       "votes": [
         {
           "acteurRef": "PA2940",
@@ -34642,7 +36758,7 @@
       "uid": "VTANR5L17V10115",
       "numero": "10115",
       "date": "2026-11-25",
-      "titre": "l'amendement n° 8 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+      "titre": "l'amendement n° 8 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
       "votes": [
         {
           "acteurRef": "PA2940",
@@ -34810,7 +36926,7 @@
       "uid": "VTANR5L17V10114",
       "numero": "10114",
       "date": "2026-11-25",
-      "titre": "l'amendement n° 7 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+      "titre": "l'amendement n° 7 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
       "votes": [
         {
           "acteurRef": "PA2940",
@@ -34966,7 +37082,7 @@
       "uid": "VTANR5L17V10113",
       "numero": "10113",
       "date": "2026-11-25",
-      "titre": "l'amendement n° 4 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+      "titre": "l'amendement n° 4 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
       "votes": [
         {
           "acteurRef": "PA2940",
@@ -35130,7 +37246,7 @@
       "uid": "VTANR5L17V10112",
       "numero": "10112",
       "date": "2026-11-25",
-      "titre": "l'amendement n° 3 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+      "titre": "l'amendement n° 3 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
       "votes": [
         {
           "acteurRef": "PA2940",
@@ -35290,7 +37406,7 @@
       "uid": "VTANR5L17V10111",
       "numero": "10111",
       "date": "2026-11-25",
-      "titre": "l'amendement n° 2 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+      "titre": "l'amendement n° 2 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
       "votes": [
         {
           "acteurRef": "PA2940",
@@ -35450,7 +37566,7 @@
       "uid": "VTANR5L17V10110",
       "numero": "10110",
       "date": "2026-11-25",
-      "titre": "l'amendement n° 1 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+      "titre": "l'amendement n° 1 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
       "votes": [
         {
           "acteurRef": "PA2940",
@@ -653911,3110 +656027,6 @@
         {
           "acteurRef": "PA879389",
           "vote": "contre"
-        }
-      ]
-    },
-    {
-      "uid": "VTANR5L17V8981",
-      "numero": "8981",
-      "date": "2026-10-22",
-      "titre": "l'amendement n° 468 de M. Monnet et les amendements identiques suivants à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-      "votes": [
-        {
-          "acteurRef": "PA1567",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA266808",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA605782",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA642847",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA712014",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719032",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719550",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719756",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719822",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719914",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719968",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720022",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720154",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720362",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720390",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720846",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA721182",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721764",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721908",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA722102",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722162",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722284",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722374",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA759832",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793158",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793174",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793218",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793230",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793254",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793262",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793270",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793290",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793298",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793322",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793354",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793452",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793532",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793556",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793592",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793616",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793632",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793656",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793672",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793696",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793708",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793796",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793872",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793912",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794008",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794058",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794138",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794234",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794322",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794330",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794434",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794442",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794518",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794530",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794598",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794678",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794762",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794770",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794798",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794810",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794870",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794894",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794910",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794982",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795108",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795270",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA795318",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795402",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795410",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795844",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795868",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795900",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795920",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795962",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795966",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796018",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA796026",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796050",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796118",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA822617",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840067",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840075",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840143",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840195",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840673",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840745",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840773",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840781",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840837",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840967",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841047",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841079",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841091",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841107",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841199",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841243",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841295",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841339",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841395",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841431",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841439",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841479",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841507",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841563",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841587",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841645",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841657",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841717",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841761",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841825",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841837",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841919",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841927",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841947",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841981",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842037",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842045",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842073",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842085",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842125",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842147",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842227",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842279",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA879389",
-          "vote": "contre"
-        }
-      ]
-    },
-    {
-      "uid": "VTANR5L17V8980",
-      "numero": "8980",
-      "date": "2026-10-22",
-      "titre": "l'amendement n° 469 de M. Bénard et l'amendement identique suivant à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-      "votes": [
-        {
-          "acteurRef": "PA1567",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA266808",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA267318",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA605782",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA642847",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA712014",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719032",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719550",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719756",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719822",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719914",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719938",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719968",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720022",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720154",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720362",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720390",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720846",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA721182",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721764",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721908",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA722102",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722162",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722284",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722374",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA759832",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793158",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793218",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793230",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793254",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793262",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793270",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793290",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793298",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793334",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793354",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793452",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793532",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793556",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793592",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793616",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793632",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793656",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793672",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793696",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793708",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793796",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793872",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793912",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794008",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794058",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794138",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794234",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794322",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794330",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794434",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794442",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794518",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794530",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794598",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794678",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794762",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794770",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794798",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794810",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794870",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794894",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794910",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794982",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795108",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795270",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA795318",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795350",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795402",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795410",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795844",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795868",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795900",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795912",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795920",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795962",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795966",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796018",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA796026",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796050",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796118",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA822617",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840067",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840075",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840143",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840195",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840673",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840745",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840781",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840837",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840967",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841047",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841079",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841091",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841107",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841199",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841243",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841295",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841339",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841395",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841431",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841439",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841479",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841507",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841563",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841587",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841645",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841657",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841717",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841761",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841825",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841837",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841919",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841927",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841947",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841981",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842037",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842045",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842073",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842085",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842125",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842147",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842227",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA879389",
-          "vote": "contre"
-        }
-      ]
-    },
-    {
-      "uid": "VTANR5L17V8979",
-      "numero": "8979",
-      "date": "2026-10-22",
-      "titre": "l'amendement n° 1293 de Mme Hamdane à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-      "votes": [
-        {
-          "acteurRef": "PA266808",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA267318",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA605782",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA642847",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA712014",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719550",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719756",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719822",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719914",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719938",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720022",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720154",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720362",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720846",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA721182",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721764",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721908",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA722102",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722162",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722284",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722374",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722390",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793158",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793174",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793218",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793230",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793262",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793270",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793290",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793298",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793334",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793354",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793452",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793556",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793592",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793616",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793632",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793656",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793672",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793696",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793708",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793872",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793912",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794008",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794138",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794322",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794330",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794434",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794442",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794518",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794530",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794598",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794678",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794762",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794770",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794798",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794810",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794870",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794894",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794910",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795108",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795270",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA795402",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795410",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795422",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795844",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795868",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795900",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795912",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795962",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795966",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796026",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796050",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796118",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA822617",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840067",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840075",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840195",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840745",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840781",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840837",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841047",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841079",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841091",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841107",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841199",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841243",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841295",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841339",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841439",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841479",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841507",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841563",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841587",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841657",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841717",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841761",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841825",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841947",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841981",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842073",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842085",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842147",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842227",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842279",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA879389",
-          "vote": "contre"
-        }
-      ]
-    },
-    {
-      "uid": "VTANR5L17V8978",
-      "numero": "8978",
-      "date": "2026-10-22",
-      "titre": "l'amendement n° 1288 de M. Maudet à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-      "votes": [
-        {
-          "acteurRef": "PA266808",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA267318",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA605782",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA642847",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA712014",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719550",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719756",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719822",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719914",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719938",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720022",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720154",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720362",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720846",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA721182",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721764",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721908",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA722102",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722162",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722284",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722374",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722390",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793158",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793174",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793218",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793230",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793262",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793270",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793290",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793298",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793334",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793354",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793452",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793556",
-          "vote": "abstention"
-        },
-        {
-          "acteurRef": "PA793592",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793616",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793632",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793656",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793672",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793696",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793708",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793872",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793912",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794008",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794138",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794322",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794330",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794434",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794442",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794518",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794530",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794598",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794678",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794762",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794770",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794798",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794810",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794870",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794894",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794910",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795108",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795270",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA795402",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795410",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795422",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795844",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795868",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795900",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795912",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795962",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795966",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796026",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796050",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796118",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA822617",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840067",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840075",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840195",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840745",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840781",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840837",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841047",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841079",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841091",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841107",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841199",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841243",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841295",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841339",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841439",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841479",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841507",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841563",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841587",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841657",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841665",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841717",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841761",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841825",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841947",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841981",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842073",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842085",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842147",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842227",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842279",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA879389",
-          "vote": "contre"
-        }
-      ]
-    },
-    {
-      "uid": "VTANR5L17V8977",
-      "numero": "8977",
-      "date": "2026-10-22",
-      "titre": "l'amendement n° 2079 de M. Davi à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-      "votes": [
-        {
-          "acteurRef": "PA266808",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA267318",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA605782",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA642847",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA712014",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719550",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719756",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719822",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719914",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719938",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720022",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720154",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720846",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA721182",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721764",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721908",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA722102",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722162",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722284",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722374",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722390",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793158",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793174",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793218",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793230",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793262",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793270",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793290",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793298",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793334",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793354",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793452",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793556",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793592",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793616",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793632",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793656",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793672",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793696",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793708",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793852",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793872",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793912",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794008",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794138",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794322",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794330",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794434",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794442",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794518",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794530",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794598",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794678",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794762",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794770",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794810",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794870",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794894",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794910",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795270",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA795350",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795402",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795410",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795422",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795844",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795868",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795900",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795912",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795962",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795966",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796026",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796050",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796118",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA822617",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840067",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840075",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840195",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840745",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840781",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840837",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841047",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841079",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841091",
-          "vote": "abstention"
-        },
-        {
-          "acteurRef": "PA841107",
-          "vote": "abstention"
-        },
-        {
-          "acteurRef": "PA841199",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841243",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841339",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841439",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841479",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841507",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841563",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841587",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841657",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841665",
-          "vote": "abstention"
-        },
-        {
-          "acteurRef": "PA841717",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841761",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841825",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841947",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841981",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842073",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842085",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842147",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842227",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842279",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA879389",
-          "vote": "contre"
-        }
-      ]
-    },
-    {
-      "uid": "VTANR5L17V8976",
-      "numero": "8976",
-      "date": "2026-10-22",
-      "titre": "l'amendement n° 350 de M. Wauquiez et les amendements identiques suivants à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-      "votes": [
-        {
-          "acteurRef": "PA1567",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA266797",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA266808",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA267200",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA267318",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA342384",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA605782",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA642847",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA712014",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719032",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA719118",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA719338",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA719372",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA719512",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA719550",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA719914",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719922",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719938",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA719968",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720022",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720146",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720154",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720190",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720362",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720390",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA720846",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA720952",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721062",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721158",
-          "vote": "abstention"
-        },
-        {
-          "acteurRef": "PA721182",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721210",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA721764",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA721852",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA721908",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA722102",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA722162",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722284",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA722390",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA759832",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793158",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793174",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793218",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793246",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793262",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793270",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793290",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793298",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793322",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793334",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793354",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793444",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793452",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793548",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793556",
-          "vote": "abstention"
-        },
-        {
-          "acteurRef": "PA793592",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793616",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793632",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793656",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793672",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793696",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793708",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793736",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793756",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793780",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793852",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA793872",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793912",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA793980",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794022",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794058",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794138",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794154",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794322",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794330",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794430",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794434",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794442",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794518",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794598",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794678",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794702",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794762",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794770",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794798",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794810",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794870",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794894",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794910",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA794946",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA794982",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795010",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795076",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795108",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795136",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795270",
-          "vote": "non-votant"
-        },
-        {
-          "acteurRef": "PA795318",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795350",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795402",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795410",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795422",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795454",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795596",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795778",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795786",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795844",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795864",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795900",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795920",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA795962",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA795974",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA796018",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796026",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA796050",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA796070",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796106",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA796118",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA817203",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA822617",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840067",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840075",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840195",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840665",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840673",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840745",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840773",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840837",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840869",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840939",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA840947",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA840967",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841059",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841079",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841091",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841107",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841199",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841243",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841295",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841339",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841431",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841439",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841479",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841507",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841531",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841563",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841587",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841613",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841657",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841665",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841717",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841761",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841825",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841837",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841873",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841885",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841919",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841927",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841947",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA841955",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841973",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA841981",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842013",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842037",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842045",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842073",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842085",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842097",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842125",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842147",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA842227",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842255",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA842311",
-          "vote": "pour"
-        },
-        {
-          "acteurRef": "PA857021",
-          "vote": "contre"
-        },
-        {
-          "acteurRef": "PA879389",
-          "vote": "pour"
         }
       ]
     }
