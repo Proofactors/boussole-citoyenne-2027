@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-11-30T20:15:26.701212+00:00",
+  "generatedAt": "2026-12-02T04:29:33.288404+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -987,6 +987,22 @@
       "motif": "http_officiel_converti_https",
       "versionDiagnostic": 23,
       "nombreCaracteres": 582,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "96fe0a18fbf88a0f79ffe4d0",
+      "titre": "Présence de distributeurs automatiques de billets dans les communes - texte N° 207",
+      "url": "http://www.senat.fr/leg/ppl26-207.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-207.html",
+      "publication": "Wed,02 Dec 2026 02:03:42 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 619,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -5771,6 +5787,150 @@
       "modificationPositions": false
     },
     {
+      "id": "548d90db91985b419e405e16",
+      "titre": "Budget 2027 : Recherche et enseignement supérieur - rapport spécial n° 156 annexe 24 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-324/l26-156-324.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-156-324/l26-156-324.html",
+      "publication": "Tue,01 Dec 2026 16:57:39 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6263,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "24d15615ea0dcb7fbf2cb91a",
+      "titre": "Budget 2027 : Médias, livre et industries culturelles - rapport spécial n° 156 annexe 19 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-319/l26-156-319.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-156-319/l26-156-319.html",
+      "publication": "Tue,01 Dec 2026 16:49:58 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3730,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "10d0193036aa82a2bc38f990",
+      "titre": "Budget 2027 : Monde combattant, mémoire et liens avec la Nation - rapport spécial n° 156 annexe 20 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-320/l26-156-320.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-156-320/l26-156-320.html",
+      "publication": "Tue,01 Dec 2026 16:48:02 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6516,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "b6e22a409cddb96544b2d763",
+      "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - avis n° 158 tome I",
+      "url": "http://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+      "publication": "Tue,01 Dec 2026 16:48:02 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2028,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "bc458d3aa06059b5e690686e",
+      "titre": "Pension alimentaire - texte N° 204",
+      "url": "http://www.senat.fr/leg/ppl26-204.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-204.html",
+      "publication": "Tue,01 Dec 2026 16:48:01 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 490,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "612851b1841fc195f64e2d5a",
+      "titre": "Sécuriser l'action des décideurs publics - texte N° 199",
+      "url": "http://www.senat.fr/leg/ppl26-199.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-199.html",
+      "publication": "Tue,01 Dec 2026 14:41:57 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 556,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "ca1919ae9c117939fbecba7d",
+      "titre": "Pérénniser la gestion décentralisée des fonds européens pour 2028-2034 - texte N° 191",
+      "url": "http://www.senat.fr/leg/ppl26-191.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-191.html",
+      "publication": "Tue,01 Dec 2026 14:41:57 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 604,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "9bbd7d2169b89b2d466b9f36",
+      "titre": "Budget 2027 : Sécurités : Gendarmerie nationale - avis n° 158 tome X",
+      "url": "http://www.senat.fr/rap/a26-158-10/a26-158-10.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-158-10/a26-158-10.html",
+      "publication": "Tue,01 Dec 2026 14:41:57 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 1273,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "61e3501597d13f41ac1f6149",
+      "titre": "Budget 2027 : Défense : Préparation et emploi des forces - avis n° 158 tome V",
+      "url": "http://www.senat.fr/rap/a26-158-5/a26-158-5.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-158-5/a26-158-5.html",
+      "publication": "Tue,01 Dec 2026 14:41:57 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 727,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
       "id": "2eb431a5e8608b6d2965226f",
       "titre": "\"Il faut que ça s'arrête\" : Raphaël Glucksmann est-il empêché de faire campagne par des militants Insoumis ?",
       "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/il-faut-que-ca-s-arrete-raphael-glucksmann-est-il-empeche-de-faire-campagne-par-des-militants-insoumis_8256463.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -9760,6 +9920,336 @@
       "motif": null,
       "versionDiagnostic": 23,
       "nombreCaracteres": 8033,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "8d5388663223320f808a5217",
+      "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
+      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html",
+      "publication": "Tue, 01 Dec 2026 23:46:36 +0100",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8735,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+          "motsCommuns": [
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "passageSource": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+          "motsCommuns": [
+            "retraites",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
+          "motsCommuns": [
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "passageSource": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
+          "motsCommuns": [
+            "retraites",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "302f5ac38bdea8733f8aa7f4",
+      "titre": "Smic à 1502€, prime de Noël, gaz : ce qui change en décembre",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "publication": "Tue, 01 Dec 2026 22:44:02 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3157,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "d931ca237e4112e4b85e376a",
+      "titre": "Smic à 1502€, prime de Noël, gaz : ce qui change en décembre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "publication": "Tue, 01 Dec 2026 22:43:59 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2414,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6b8961be41dea3d17f93b05b",
+      "titre": "\"Ceux qui refusent la primaire de la droite et du centre sont irresponsables\", estime Jad Zahab, le porte-parole de Gabriel Attal",
+      "url": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html",
+      "publication": "Tue, 01 Dec 2026 22:10:23 +0100",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 13150,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "2821fe1cd7aa5b3f100811f6",
+      "titre": "Robert Ménard condamné pour avoir refusé de marier un étranger sous OQTF",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/robert-menard-condamne-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf_8310084.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/robert-menard-condamne-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf_8310084.html",
+      "publication": "Tue, 01 Dec 2026 21:52:15 +0100",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9783,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "ed2a2a6c2f892310591fc22f",
+      "titre": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html",
+      "publication": "Tue, 01 Dec 2026 21:07:52 +0100",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9435,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen – franceinfo",
+          "motsCommuns": [
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "passageSource": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen – franceinfo",
+          "motsCommuns": [
+            "retraites",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+          "motsCommuns": [
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "passageSource": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+          "motsCommuns": [
+            "retraites",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
+          "motsCommuns": [
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "passageSource": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
+          "motsCommuns": [
+            "retraites",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "07ce42390a1a3b0c9ed4892a",
+      "titre": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+      "url": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+      "urlEffective": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+      "publication": "Tue, 01 Dec 2026 21:02:32 GMT",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6165,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "b3a43d3be37935c31f1125e5",
+      "titre": "Barbelés et blocs de béton : pourquoi l'Estonie se barricade face à la Russie ? Les Informés du mardi 1er décembre 2026...",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/barbeles-et-blocs-de-beton-pourquoi-l-estonie-se-barricade-face-a-la-russie-les-informes-du-mardi-1er-decembre-2026_8296548.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/barbeles-et-blocs-de-beton-pourquoi-l-estonie-se-barricade-face-a-la-russie-les-informes-du-mardi-1er-decembre-2026_8296548.html",
+      "publication": "Tue, 01 Dec 2026 20:35:02 +0100",
+      "analyseLe": "2026-12-02T04:29:33.288404+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8447,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -17715,10 +18205,10 @@
     }
   ],
   "statistiques": {
-    "documents": 839,
-    "textesLus": 833,
+    "documents": 857,
+    "textesLus": 851,
     "pdfLus": 0,
-    "passagesCandidats": 207,
+    "passagesCandidats": 217,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,

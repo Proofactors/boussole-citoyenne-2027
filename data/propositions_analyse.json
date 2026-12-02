@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T20:15:22.485811+00:00",
-  "total": 1533,
+  "generatedAt": "2026-12-02T04:29:29.324148+00:00",
+  "total": 1577,
   "statistiques": {
-    "a_examiner_en_priorite": 47,
-    "a_qualifier": 576,
-    "signal_non_qualifie": 910
+    "a_examiner_en_priorite": 48,
+    "a_qualifier": 596,
+    "signal_non_qualifie": 933
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -1186,6 +1186,22 @@
       "extraitsRSS": [
         "Proposition de loi relative à la création de groupe d'élus dans les communautés de communes : texte N° 28 de M.",
         "Dany WATTEBLED et Mme Marie-Claude LERMYTTE, déposé au Sénat le 12 octobre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "96fe0a18fbf88a0f79ffe4d0",
+      "title": "Présence de distributeurs automatiques de billets dans les communes - texte N° 207",
+      "url": "http://www.senat.fr/leg/ppl26-207.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 02:03:42 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi relative à la présence de distributeurs automatiques de billets dans les communes : texte N° 207 résultat des travaux de la commission le 1er décembre 2026"
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -5736,6 +5752,187 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "548d90db91985b419e405e16",
+      "title": "Budget 2027 : Recherche et enseignement supérieur - rapport spécial n° 156 annexe 24 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-324/l26-156-324.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 16:57:39 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 24 tome III de M.",
+        "Daniel FARGEOT et Mme Vanina PAOLI-GAGIN, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Recherche et enseignement supérieur (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "24d15615ea0dcb7fbf2cb91a",
+      "title": "Budget 2027 : Médias, livre et industries culturelles - rapport spécial n° 156 annexe 19 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-319/l26-156-319.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 16:49:58 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 19 tome III de M.",
+        "Alain MARC, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Médias, livre et industries culturelles (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b6e22a409cddb96544b2d763",
+      "title": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - avis n° 158 tome I",
+      "url": "http://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 16:48:02 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Avis n° 158 tome I de MM.",
+        "Jean-Luc RUELLE et Édouard COURTIAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "10d0193036aa82a2bc38f990",
+      "title": "Budget 2027 : Monde combattant, mémoire et liens avec la Nation - rapport spécial n° 156 annexe 20 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-320/l26-156-320.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 16:48:02 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport spécial n° 156 annexe 20 tome III de Mme Edwige DIAZ, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Monde combattant, mémoire et liens avec la Nation (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bc458d3aa06059b5e690686e",
+      "title": "Pension alimentaire - texte N° 204",
+      "url": "http://www.senat.fr/leg/ppl26-204.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 16:48:01 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi relative à la charge fiscale de la pension alimentaire : texte N° 204 résultat des travaux de la commission le 1er décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ca1919ae9c117939fbecba7d",
+      "title": "Pérénniser la gestion décentralisée des fonds européens pour 2028-2034 - texte N° 191",
+      "url": "http://www.senat.fr/leg/ppl26-191.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 14:41:57 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à assurer la pérennité d'une gestion décentralisée des fonds européens pour la période de programmation 2028-2034 : texte N° 191 de M.",
+        "Renaud MUSELIER, déposé au Sénat le 24 novembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9bbd7d2169b89b2d466b9f36",
+      "title": "Budget 2027 : Sécurités : Gendarmerie nationale - avis n° 158 tome X",
+      "url": "http://www.senat.fr/rap/a26-158-10/a26-158-10.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 14:41:57 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Avis n° 158 tome X de MM.",
+        "Hugues SAURY et Vincent ÉBLÉ, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Sécurités : Gendarmerie nationale (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "61e3501597d13f41ac1f6149",
+      "title": "Budget 2027 : Défense : Préparation et emploi des forces - avis n° 158 tome V",
+      "url": "http://www.senat.fr/rap/a26-158-5/a26-158-5.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 14:41:57 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Avis n° 158 tome V de Mme Michelle GRÉAUME et M.",
+        "François BONNEAU, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Défense : Préparation et emploi des forces (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "612851b1841fc195f64e2d5a",
+      "title": "Sécuriser l'action des décideurs publics - texte N° 199",
+      "url": "http://www.senat.fr/leg/ppl26-199.html",
+      "sourcePublishedAt": "Tue,01 Dec 2026 14:41:57 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à sécuriser l'action des décideurs publics : texte N° 199 de M.",
+        "Hervé MARSEILLE, déposé au Sénat le 26 novembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "2eb431a5e8608b6d2965226f",
       "title": "\"Il faut que ça s'arrête\" : Raphaël Glucksmann est-il empêché de faire campagne par des militants Insoumis ?",
       "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/il-faut-que-ca-s-arrete-raphael-glucksmann-est-il-empeche-de-faire-campagne-par-des-militants-insoumis_8256463.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -9758,6 +9955,653 @@
       "extraitsRSS": [
         "Défiant les interdictions, plusieurs milliers d'étudiants et lycéens se sont rassemblés mardi dans plusieurs villes de France, en amont de la mobilisation interprofessionnelle nationale prévue jeudi.",
         "Quarante-huit lycées ont été bloqués selon le ministère de l'Éducation nationale, près de 500 selon l'Union syndicale lycéenne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8d5388663223320f808a5217",
+      "title": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
+      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 23:46:36 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Premier ministre évoquera lors du Conseil des ministres, mercredi, \"la perspective d'engager la responsabilité du gouvernement\" pour adopter le budget 2027."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "302f5ac38bdea8733f8aa7f4",
+      "title": "Smic à 1502€, prime de Noël, gaz : ce qui change en décembre",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 22:44:02 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-immigration-01",
+          "theme": "immigration",
+          "keywords": [
+            "annee",
+            "chaque"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le mois de décembre démarre et, comme chaque année, plusieurs nouveautés entrent en vigueur.",
+        "Si certaines vont donner un coup de pouce au budget des ménages, d’autres pèseront sur les portefeuilles des Françaises et Français."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d931ca237e4112e4b85e376a",
+      "title": "Smic à 1502€, prime de Noël, gaz : ce qui change en décembre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 22:43:59 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-immigration-01",
+          "theme": "immigration",
+          "keywords": [
+            "annee",
+            "chaque"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le mois de décembre démarre et, comme chaque année, plusieurs nouveautés entrent en vigueur.",
+        "Si certaines vont donner un coup de pouce au budget des ménages, d’autres pèseront sur les portefeuilles des Françaises et Français."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6b8961be41dea3d17f93b05b",
+      "title": "\"Ceux qui refusent la primaire de la droite et du centre sont irresponsables\", estime Jad Zahab, le porte-parole de Gabriel Attal",
+      "url": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 22:10:23 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Aujourd'hui, il n'y a aucun candidat de cet espace central, si on peut l'appeler ainsi, qui est en capacité de battre Marine Le Pen\", juge le secrétaire national de Renaissance dans le \"Duel\" d'\"Avant le 20 Heures\", tout en reconnaissant la \"dynamique\" du maire de Cannes dans les sondages.",
+        "\"David Lisnard ne nous inquiète absolument pas\", répond Philippe Ballard, député de l'Oise et porte-parole du RN."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2821fe1cd7aa5b3f100811f6",
+      "title": "Robert Ménard condamné pour avoir refusé de marier un étranger sous OQTF",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/robert-menard-condamne-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf_8310084.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 21:52:15 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "expulsion-condamnes",
+          "theme": "immigration",
+          "keywords": [
+            "condamne",
+            "etranger"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "10 000 euros d’amende et un an d’inéligibilité pour Robert Ménard.",
+        "Le maire de Béziers (Hérault) avait refusé de marier une Française et un Algérien sous le coup d’une obligation de quitter le territoire.",
+        "La loi ne permet pas à un maire de s’opposer à un mariage pour ce seul motif."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ed2a2a6c2f892310591fc22f",
+      "title": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 21:07:52 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "keywords": [
+            "reforme",
+            "retraites"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-immigration-02",
+          "theme": "immigration",
+          "keywords": [
+            "demande",
+            "travail"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "keywords": [
+            "retraites",
+            "travail"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "\"Qui a travaillé sur cette note ?",
+        "Quels services avez-vous mobilisés ?",
+        "Quels moyens publics ont été utilisés ?\", a demandé l'élu du Rassemblement national, qui a promis une saisine au titre de l'article 40 du code de procédure pénale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "07ce42390a1a3b0c9ed4892a",
+      "title": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+      "url": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 21:02:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'ancien conseiller aux affaires stratégiques de l'ex-président syrien Bachar al-Assad va être remis par les autorités libanaises à la France, a affirmé mardi une source judiciaire à l'AFP.",
+        "Arrêté la semaine dernière à Beyrouth, Bassam al-Hassan est visé par un mandat d'arrêt international depuis 2023 pour complicité de crimes contre l'humanité et de guerre, en lien avec son implication présumée dans des attaques chimiques en Syrie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b3a43d3be37935c31f1125e5",
+      "title": "Barbelés et blocs de béton : pourquoi l'Estonie se barricade face à la Russie ? Les Informés du mardi 1er décembre 2026...",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/barbeles-et-blocs-de-beton-pourquoi-l-estonie-se-barricade-face-a-la-russie-les-informes-du-mardi-1er-decembre-2026_8296548.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 20:35:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Tous les soirs, un débat d'experts pour éclairer les enjeux de l'actualité."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4ccfd8a12eaa1f5b856cd6f7",
+      "title": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+      "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 20:02:58 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L’accord annoncé lundi soir entre La France insoumise et Les Écologistes prévoit le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon pour l’élection présidentielle de 2027.",
+        "Au terme de douze jours de négociations, LFI a accepté plusieurs inflexions sur l’international.",
+        "Mais certains doutent que le candidat insoumis respecte totalement l’accord."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bdd890523e33f8c242cdb2a5",
+      "title": "C’est Benjamin... avec Papy René, quartier des Etouvies",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/c-est-benjamin-avec-papy-rene-quartier-des-etouvies_8309820.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 20:00:03 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "C’est Benjamin de franceinfo, à la rencontre des Français jusqu’au deuxième tour de la présidentielle 2027.",
+        "A Amiens (Picardie), au pied d’un immeuble menacé de démolition, Benjamin croise René, 82 ans, qui promène son chien."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1644ab5fce0bb418125d564f",
+      "title": "Emmanuel Macron appelle à réduire la dépendance de l'Europe envers Nvidia et à diversifier ses approvisionnements en semi-conducteurs",
+      "url": "https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 19:58:48 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le chef de l'Etat s'est refusé à tout commentaire sur le scandale autour du patron de Nvidia, Jensen Huang, empêtré dans un scandale mêlant adultère, contrebande et espionnage."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1f1fcb671bf444c11d2a7bd3",
+      "title": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF",
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 18:57:17 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "expulsion-condamnes",
+          "theme": "immigration",
+          "keywords": [
+            "condamne",
+            "etranger",
+            "peine"
+          ],
+          "keywordCount": 3
+        }
+      ],
+      "extraitsRSS": [
+        "L'élu a assuré qu'il allait faire appel, se disant \"sidéré\" par la décision prononcée mardi par le tribunal correctionnel.",
+        "La peine d'inéligibilité n'étant pas assortie d'une exécution provisoire, Robert Ménard peut rester maire dans l'immédiat."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a901a5c0b7cb6521c5f65c8c",
+      "title": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
+      "url": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 18:07:57 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "keywords": [
+            "quatre",
+            "travail"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Les deux thèmes les plus évoqués par les principaux candidats à la présidentielle, à quatre mois du premier tour, sont l'emploi et les inégalités."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "307e3cc121e80d17c78c22b1",
+      "title": "L'Assemblée adopte en première lecture une majoration des pensions alimentaires en cas de non-respect du droit de visite",
+      "url": "https://www.franceinfo.fr/societe/l-assemblee-adopte-en-premiere-lecture-une-majoration-des-pensions-alimentaires-en-cas-de-non-respect-du-droit-de-visite_8309763.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 17:56:17 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-travail-03",
+          "theme": "travail",
+          "keywords": [
+            "droit",
+            "lorsque"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "La logique du texte est de compenser les dépenses supplémentaires assumées par un des parents lorsque l'autre n'exerce pas son droit de visite et d'hébergement d'un enfant dans le cas de couples séparés."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0de128ea3ea0aa1ef1be8063",
+      "title": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner organisé entre les candidats du centre et de la droite à la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 17:44:43 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Malgré les efforts du président du Sénat, Edouard Philippe, Bruno Retailleau, David Lisnard et Gabriel Attal ne sont pas parvenus à trouver un accord pour adopter un système de départage afin de désigner un candidat unique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "56fe0ae448e7ef502bb0d9cd",
+      "title": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 17:08:33 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "expulsion-condamnes",
+          "theme": "immigration",
+          "keywords": [
+            "condamne",
+            "condamnes"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "keywords": [
+            "euros",
+            "millions"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\".",
+        "Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborateurs à verser 7 000 euros à chaque proche de victime de l'attentat du DC-10."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5b63dbe6de9c3286cfe78f66",
+      "title": "Le Premier ministre, Sébastien Lecornu, assure que le droit de vote à 16 ans est un \"débat noble\"",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-sebastien-lecornu-estime-que-le-droit-de-vote-a-16-ans-est-un-debat-noble_8309658.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 16:31:23 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "majorite-penale",
+          "theme": "securite",
+          "keywords": [
+            "majorite",
+            "penale"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Ce dernier estime néanmoins que ce changement entraînerait \"l'alignement de la majorité civile et pénale\" au même âge.",
+        "Et trouve \"déraisonnable\" de modifier le corps électoral juste avant la présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3880ae0bab67c0c930c8fa3c",
+      "title": "Robert Ménard condamné à un an d’inéligibilité pour avoir refusé de célébrer un mariage",
+      "url": "https://www.franceinfo.fr/politique/robert-menard/robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8309619.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 15:10:56 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire de Béziers, Robert Ménard, a été condamné à 10 000 euros d'amende et un an d'inéligibilité par le tribunal correctionnel de Montpellier, pour avoir refusé de marier un Algérien sous obligation de quitter le territoire (OQTF)."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a1187fcbb66899bc61556db3",
+      "title": "Marine Le Pen participera à un événement organisé par le parti d'extrême droite de Giorgia Meloni",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen-participera-a-un-evenement-organise-par-le-parti-d-extreme-droite-de-giorgia-meloni_8309481.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 13:29:42 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La candidate Rassemblement Nationale à la présidentielle sera dimanche à Rome."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5852e0b3c15dff16a4a52aa4",
+      "title": "Nicolas Sarkozy et François Hollande : deux ex inséparables",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/nicolas-sarkozy-et-francois-hollande-deux-ex-inseparables_8309472.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 13:05:45 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dix ans après avoir renoncé à se représenter à l'Élysée, François Hollande rêve désormais d’un retour au premier plan.",
+        "Nicolas Sarkozy, lui, aimerait plutôt se faire oublier.",
+        "Deux anciens présidents, deux trajectoires opposées, mais toujours le même duel en toile de fond."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "199c5d4903e711a0212d57d8",
+      "title": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
+      "url": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 12:58:07 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Ce projet d'accord de coalition, présenté par Marine Tondelier, doit encore être approuvé par les militants du parti écologiste.",
+        "Si tel est le cas, elle retirera sa candidature à la présidentielle au profit de Jean-Luc Mélenchon."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a131424c293d1a5fe54a296e",
+      "title": "Financement libyen : Jordan Bardella réagit à la condamnation de Nicolas Sarkozy",
+      "url": "https://www.franceinfo.fr/politique/financement-libyen-jordan-bardella-reagit_8309373.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 12:00:20 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jordan Bardella, en campagne toute cette semaine aux Antilles, réagit à la condamnation en appel de Nicolas Sarkozy à une peine de cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne présidentielle 2007."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1737a0746cde3b9471ec488f",
+      "title": "Financement libyen : Jordan Bardella réagit à la condamnation de Nicolas Sarkozy",
+      "url": "https://www.franceinfo.fr/politique/financement-libyen-jordan-bardella-reagit_8309373.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 12:00:20 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jordan Bardella, en campagne toute cette semaine aux Antilles, réagit à la condamnation en appel de Nicolas Sarkozy à une peine de cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne présidentielle 2007."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "717a94cbcb5efaf7779f0e53",
+      "title": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 11:14:19 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Gabriel Attal, Bruno Retailleau, David Lisnard et Édouard Philippe se sont retrouvés au Sénat, lundi 30 novembre, à l'invitation de Gérard Larcher.",
+        "Les quatre candidats à l'élection présidentielle de 2027 ne sont pas parvenus à s'entendre sur une méthode pour se départager."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "91fd52359cb817409d6cd57f",
+      "title": "Financement libyen : \"Nicolas Sarkozy ne présente plus aucun risque de récidive\", affirme l'avocat Carbon de Seze",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/financement-libyen-nicolas-sarkozy-ne-presente-plus-aucun-risque-de-recidive-affirme-l-avocat-carbon-de-seze_8308263.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 10:41:41 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invité de franceinfo ce mardi 1er décembre, Carbon de Seze, avocat pénaliste et civiliste au barreau de Paris, est revenu sur la condamnation en appel de Nicolas Sarkozy à cinq ans de prison ferme dans l'affaire du financement libyen de sa campagne présidentielle de 2007.",
+        "Il a notamment expliqué pourquoi l'ancien chef de l'État ne sera pas incarcéré dans l'attente de la décision de la Cour de cassation."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e37e2ec5ebad60b4f7364126",
+      "title": "Les informés du matin du mardi 01 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-mardi-01-decembre-2026_8285678.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 10:29:35 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les informés débattent de l'actualité autour d'Agathe Lambret et Renaud Dély."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d8fd8a3ef6b83e38337133f3",
+      "title": "Jean-Luc Mélenchon \"a tout faux\" en matière de politique internationale, tacle Jean-Noël Barrot",
+      "url": "https://www.franceinfo.fr/politique/jean-luc-melenchon-a-tout-faux-en-matiere-de-politique-internationale-tacle-jean-noel-barrot_8308269.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 10:23:13 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le ministre des Affaires étrangères dénonce la position du candidat à l'élection présidentielle Jean-Luc Mélenchon sur la guerre en Ukraine, la Chine mais aussi la relation franco-allemande."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6846497ce45de6c263821a12",
+      "title": "Fonctionnaires et salariés du privé à nouveau mobilisés pour de meilleurs salaires",
+      "url": "https://www.france24.com/fr/france/20261201-fonctionnaires-et-salari%C3%A9s-du-priv%C3%A9-se-mobilisent-pour-de-meilleurs-salaires",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 10:21:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les 5,8 millions d'agents publics sont appelés mardi à faire grève et à descendre dans la rue pour de meilleurs salaires, aux côtés des salariés du privé, alors que des syndicats accusent le patronat de freiner les négociations salariales.",
+        "Les cortèges semblent toutefois moins fournis que lors des dernières journées de mobilisation sur le pouvoir d'achat."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9fc2da1e56d16f306ae4f56a",
+      "title": "Procès d'Emilie König : l'ancienne jihadiste condamnée à 16 ans de réclusion",
+      "url": "https://www.france24.com/fr/france/20261201-proc%C3%A8s-d-emilie-k%C3%B6nig-l-ancienne-jihadiste-condamn%C3%A9e-%C3%A0-16-ans-de-r%C3%A9clusion",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 07:11:14 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La plus célèbre des revenantes françaises de Syrie, Emilie König, a été condamnée, lundi, par un tribunal parisien à une peine de 16 ans de réclusion criminelle assortie d’une période de sûreté des deux tiers.",
+        "Ses avocats avaient appelé la cour d'assises spéciale à \"prendre en compte ce qu'elle devenue\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "972bfad13f20e8454cb47af1",
+      "title": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
+      "url": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
+      "sourcePublishedAt": "Tue, 01 Dec 2026 00:17:26 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Lundi soir, Gérard Larcher a réuni les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution qui permettrait de présenter une candidature unique.",
+        "Mais le président du Sénat a regretté que les divergences \"demeurent\" à l'issu de leur rencontre, notamment autour de l'organisation d'une primaire."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -21479,6 +22323,76 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "9efd8f26e663e388ac8c21b5",
+      "title": "Emmanuel Macron appelle Donald Trump à ne pas \"s'ingérer\" dans la présidentielle française",
+      "url": "https://www.france24.com/fr/france/20261130-france-emmanuel-macron-appelle-donald-trump-pas-s-ingerer-presidentielle-francaise",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 23:59:11 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Interrogé par Politico lundi, le chef de l'État français Emmanuel Macron a estimé préférable que le président américain Donald Trump reste en dehors de l'élection présidentielle française."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "af31745d932c40593ada02ea",
+      "title": "Nicolas Sarkozy en appel : cinq ans ferme, mais toujours libre. Pourquoi ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 22:17:56 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "courtes-peines",
+          "theme": "securite",
+          "keywords": [
+            "peines",
+            "prison"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-securite-04",
+          "theme": "securite",
+          "keywords": [
+            "peines",
+            "prison"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "La cour d'appel de Paris a rendu ses décisions dans l'affaire libyenne.",
+        "Nicolas Sarkozy a été condamné à cinq ans de prison ferme et a été reconnu coupable \"d'association de malfaiteurs\".",
+        "Ses proches ont aussi été reconnus coupables avec des peines de prison ferme ou avec sursis."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "174a566e43fc757533bc8b08",
+      "title": "Associations de lutte contre le sida : \"On se sent ignorés et démunis de moyens\"",
+      "url": "https://www.france24.com/fr/france/20261130-associations-lutte-contre-sida-on-se-sent-ignor%C3%A9s-d%C3%A9munis-moyens-vih",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 21:36:50 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Financements en baisse, actions de prévention fragilisées, publics les plus exposés laissés de côté : les associations dénoncent un essoufflement de la mobilisation contre le VIH.",
+        "Ana Popova, co-secrétaire générale d'Act Up-Paris, revient sur les conséquences de ce recul à l'occasion de la Journée mondiale de lutte contre le sida."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "6833ea52f2e83216a2394d1c",
       "title": "DIRECT. Présidentielle 2027 : Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\"",
       "url": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
@@ -21500,6 +22414,25 @@
       ],
       "extraitsRSS": [
         "Le 18 novembre, la secrétaire nationale des Ecologistes Marine Tondelier s’est dite prête à travailler à une coalition autour de Jean-Luc Mélenchon."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d375056331cd1755cb94ff68",
+      "title": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
+      "url": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
+      "sourcePublishedAt": "Mon, 30 Nov 2026 21:13:15 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La secrétaire nationale des Écologistes Marine Tondelier s'est félicitée lundi soir d'avoir trouvé un \"accord de coalition autour de la candidature de Jean-Luc Mélenchon\".",
+        "Elle a expliqué que le texte serait soumis au vote des adhérents, qui se prononceront entre le 10 et le 13 décembre."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",

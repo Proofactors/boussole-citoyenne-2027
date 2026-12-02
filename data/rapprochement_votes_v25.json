@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-11-30T20:16:07+00:00",
+  "generatedAt": "2026-12-02T04:29:58+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "7e5f03362c8c9d9946794c0c7f95cb57c62a53dde4aba4dcaedb9c6d0c4cc44b",
+  "votesArchiveSha256": "d6b9f75fb8772429e20c74107c3575be7b5cc0e63929fde034b0f6a3224be237",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -81,13 +81,97 @@
         "PA722190"
       ],
       "decompte": {
-        "pour": 6,
-        "contre": 3,
+        "pour": 11,
+        "contre": 10,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-01",
+          "numero": "10227",
+          "titre": "l'ensemble de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10226",
+          "titre": "l'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10225",
+          "titre": "l'amendement n° 2 du Gouvernement à l'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10224",
+          "titre": "l'article 3 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10223",
+          "titre": "l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10222",
+          "titre": "l'amendement n° 1 de M. Bloch à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10221",
+          "titre": "l'amendement n° 6 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10220",
+          "titre": "l'amendement n° 7 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10219",
+          "titre": "l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10218",
+          "titre": "l'amendement n° 5 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10217",
+          "titre": "l'amendement n° 3 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10216",
+          "titre": "l'amendement n° 4 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722190"
+        },
         {
           "date": "2026-11-30",
           "numero": "10181",
@@ -1978,13 +2062,552 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 284,
-        "contre": 253,
-        "abstention": 55,
+        "pour": 287,
+        "contre": 270,
+        "abstention": 61,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-01",
+          "numero": "10258",
+          "titre": "l'ensemble de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10257",
+          "titre": "l'amendement n° 41 (rect.) de M. Blairy au titre de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10256",
+          "titre": "l'amendement n° 58 de M. Caron après l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10255",
+          "titre": "l'amendement n° 56 de M. Saint-Martin après l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10254",
+          "titre": "l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10253",
+          "titre": "l'amendement n° 28 de M. Courbon à l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10252",
+          "titre": "l'amendement n° 25 de M. Courbon à l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10251",
+          "titre": "l'amendement n° 46 de M. Courbon après l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10250",
+          "titre": "l'amendement n° 7 de M. Lam après l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10249",
+          "titre": "l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10248",
+          "titre": "l'amendement n° 60 de M. Saint-Martin à l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10247",
+          "titre": "l'amendement n° 44 de M. Pauget et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10246",
+          "titre": "l'amendement n° 9 de M. Lam et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10245",
+          "titre": "l'amendement n° 43 de M. Pauget et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10244",
+          "titre": "le sous-amendement n° 74 de M. Boucard à l'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture). ***",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10243",
+          "titre": "le sous-amendement n° 74 de M. Boucard à l'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10242",
+          "titre": "l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10241",
+          "titre": "le sous-amendement n° 83 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10240",
+          "titre": "le sous-amendement n° 81 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10239",
+          "titre": "le sous-amendement n° 82 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10238",
+          "titre": "l'amendement n° 21 de Mme Blin à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).\rle sous-amendement n° 82 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10237",
+          "titre": "l'amendement n° 67 (rect.) de M. Courbon à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10236",
+          "titre": "l'amendement n° 66 (rect.) de M. Courbon à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10235",
+          "titre": "l'amendement n° 1 (rect.) de M. Fait et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10234",
+          "titre": "l'amendement n° 53 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10233",
+          "titre": "l'amendement n° 65 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10232",
+          "titre": "l'amendement 59 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10231",
+          "titre": "l'amendement 37 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10230",
+          "titre": "l'amendement 38 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10229",
+          "titre": "l'amendement 39 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10228",
+          "titre": "l'amendement 36 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10227",
+          "titre": "l'ensemble de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10226",
+          "titre": "l'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10225",
+          "titre": "l'amendement n° 2 du Gouvernement à l'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10224",
+          "titre": "l'article 3 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10223",
+          "titre": "l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10222",
+          "titre": "l'amendement n° 1 de M. Bloch à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10221",
+          "titre": "l'amendement n° 6 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10220",
+          "titre": "l'amendement n° 7 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10219",
+          "titre": "l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10218",
+          "titre": "l'amendement n° 5 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10217",
+          "titre": "l'amendement n° 3 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-01",
+          "numero": "10216",
+          "titre": "l'amendement n° 4 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10215",
+          "titre": "l'amendement n° 17 de Mme Levavasseur à l'article 2 de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10214",
+          "titre": "l'amendement n° 4 de Mme Karamanli à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10213",
+          "titre": "l'amendement n° 3 de Mme Karamanli à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10212",
+          "titre": "l'amendement n° 26 de Mme Levavasseur à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10211",
+          "titre": "l'amendement n° 2 de Mme Karamanli à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10210",
+          "titre": "l'amendement n° 15 de Mme Levavasseur à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10209",
+          "titre": "l'amendement n° 10 de M. Clouet à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10208",
+          "titre": "l'amendement n° 7 de Mme Legrain et l'amendement identique suivant à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10207",
+          "titre": "l'amendement n° 1 de Mme Karamanli et les amendements identiques suivants à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10206",
+          "titre": "l'amendement n° 27 de M. Masséglia à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10205",
+          "titre": "l'ensemble de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10204",
+          "titre": "l'amendement n° 22 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10203",
+          "titre": "l'amendement n° 21 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10202",
+          "titre": "l'amendement n° 11 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10201",
+          "titre": "l'amendement n° 10 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10200",
+          "titre": "l'amendement n° 17 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10199",
+          "titre": "l'amendement n° 26 de M. Caron et l'amendement identique suivant à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10198",
+          "titre": "l'amendement n° 16 de M. Dufosset après l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10197",
+          "titre": "l'amendement n° 45 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10196",
+          "titre": "l'amendement n° 9 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10195",
+          "titre": "l'amendement n° 15 de Mme Soudais à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10194",
+          "titre": "l'amendement n° 7 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10193",
+          "titre": "l'amendement n° 42 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10192",
+          "titre": "l'amendement n° 46 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10191",
+          "titre": "l'amendement n° 35 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10190",
+          "titre": "l'amendement n° 19 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10189",
+          "titre": "l'amendement n° 8 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10188",
+          "titre": "l'amendement n° 27 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10187",
+          "titre": "l'amendement n° 14 de Mme Stambach-Terrenoir à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10186",
+          "titre": "l'amendement n° 18 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10185",
+          "titre": "l'amendement n° 29 (rect.) de M. Vignon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10184",
+          "titre": "l'amendement n° 12 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10183",
+          "titre": "l'amendement n° 1 de M. Fait à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-11-30",
+          "numero": "10182",
+          "titre": "l'amendement n° 41 (rect.) de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
         {
           "date": "2026-11-30",
           "numero": "10181",
@@ -5771,363 +6394,6 @@
           "titre": "l'amendement n° 2127 de Mme Mélin après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9057",
-          "titre": "l'amendement n° 2705 de M. Davi après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9056",
-          "titre": "l'amendement n° 1405 de M. Maudet après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9054",
-          "titre": "l'amendement n° 1536 de M. Thierry après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9053",
-          "titre": "l'amendement n° 2224 de Mme Runel après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9052",
-          "titre": "l'amendement n° 89 de Mme Runel et les amendements identiques suivants après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9051",
-          "titre": "l'amendement n° 525 de Mme Bellay après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9050",
-          "titre": "l'amendement n° 90 de Mme Runel et les amendements identiques suivants après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9049",
-          "titre": "l'amendement n° 1403 de M. Maudet après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "abstention",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9043",
-          "titre": "l'amendement n° 1526 de M. Thierry après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9040",
-          "titre": "l'amendement n° 87 de Mme Runel après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9036",
-          "titre": "l'amendement n° 806 de Mme Sebaihi après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9035",
-          "titre": "l'amendement n° 2205 de M. Lottiaux après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9034",
-          "titre": "l'amendement n° 568 de M. Raux après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9033",
-          "titre": "l'amendement n° 3 de M. Wauquiez et les amendements identiques suivants de suppression de l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9032",
-          "titre": "l'amendement n° 1356 de Mme Buffet et les amendements identiques suivants après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9031",
-          "titre": "l'amendement n° 922 de Mme Gruet et les amendements identiques suivants après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9030",
-          "titre": "l'amendement n° 3153 de Mme Vidal et l'amendement identique suivant après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9022",
-          "titre": "l'amendement n° 64 de Mme Runel et l'amendement identique suivant après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9021",
-          "titre": "l'amendement n° 2823 de Mme Olivia Grégoire après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9017",
-          "titre": "l'amendement n° 426 de M. Corneloup et l'amendement identique suivant après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9016",
-          "titre": "l'amendement n° 1386 de M. Clouet après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9015",
-          "titre": "l'amendement n° 1390 de Mme Belouassa-Cherifi après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9014",
-          "titre": "l'amendement n° 63 de Mme Runel et l'amendement identique suivant après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9013",
-          "titre": "l'amendement n° 1388 de M. Maudet après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9012",
-          "titre": "l'amendement n° 2741 de Mme Garin après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9011",
-          "titre": "l'amendement n° 1383 de Mme Hamdane après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9010",
-          "titre": "l'amendement n° 1382 de Mme Hamdane après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9009",
-          "titre": "l'amendement n° 1239 de M. Clouet après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9008",
-          "titre": "l'amendement n° 486 de M. Monnet et l'amendement identique suivant après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9007",
-          "titre": "l'amendement n° 56 de Mme Runel après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9006",
-          "titre": "l'amendement n° 634 de M. Dive et les amendements identiques suivants après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9005",
-          "titre": "l'amendement n° 1309 de M. Gernigon après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9004",
-          "titre": "l'amendement n° 71 de M. Guedj après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9003",
-          "titre": "l'amendement n° 1384 de Mme Erodi après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9001",
-          "titre": "l'amendement n° 2081 de M. Davi après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9000",
-          "titre": "l'amendement n° 1781 (rect.) de Mme Hignet après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8999",
-          "titre": "l'amendement n° 690 de M. Ott et les amendements identiques suivants après l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "abstention",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8998",
-          "titre": "l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8997",
-          "titre": "l'amendement n° 894 de M. Valentin à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8996",
-          "titre": "l'amendement n° 482 de M. Monnet et l'amendement identique suivant à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8995",
-          "titre": "l'amendement n° 481 de M. Monnet et l'amendement identique suivant à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8993",
-          "titre": "l'amendement n° 1349 de M. Tavel et l'amendement identique suivant à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8992",
-          "titre": "l'amendement n° 479 de M. Monnet et l'amendement identique suivant de Mme Hamdane à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8991",
-          "titre": "l'amendement n° 1366 de Mme Belouassa-Cherifi à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8990",
-          "titre": "l'amendement n° 1354 de M. Clouet à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8989",
-          "titre": "l'amendement n° 1367 de M. Maudet à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8988",
-          "titre": "l'amendement n° 1359 de Mme Hamdane à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8987",
-          "titre": "l'amendement n° 1364 de M. Maudet à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8986",
-          "titre": "l'amendement n° 1351 de Mme Hamdane à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8984",
-          "titre": "l'amendement n° 1302 (rect.) de M. Hamdane et l'amendement identique suivant à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "8982",
-          "titre": "l'amendement n° 1284 de M. Maudet à l'article 7 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
         }
       ]
     },
@@ -6698,5 +6964,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "f3e6272e9153ad8ca991baca212444a331b7fe7c5bac65bb71770e52e59a7aef"
+  "actorsArchiveSha256": "a3872bba0748e6087ed62871b831f911ce38456d009fee283e02d78385ce8c92"
 }
