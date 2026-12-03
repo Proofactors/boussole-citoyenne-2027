@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-02T04:29:33.288404+00:00",
+  "generatedAt": "2026-12-03T09:02:54.732042+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -987,6 +987,134 @@
       "motif": "http_officiel_converti_https",
       "versionDiagnostic": 23,
       "nombreCaracteres": 582,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "a0ca4d21b1e4ccfeb07c8612",
+      "titre": "Interdire l'usage des gaz incapacitants pour le maintien de l'ordre public - texte N° 202",
+      "url": "http://www.senat.fr/leg/ppl26-202.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-202.html",
+      "publication": "Wed,02 Dec 2026 16:23:39 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 588,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1629f5b4a44e191cc628ae3a",
+      "titre": "Budget 2027 : Défense : Équipement des forces - avis n° 158 tome VII",
+      "url": "http://www.senat.fr/rap/a26-158-7/a26-158-7.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-158-7/a26-158-7.html",
+      "publication": "Wed,02 Dec 2026 16:23:39 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2356,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3dcfa24a884aef61c92f1383",
+      "titre": "Budget 2027 : Enseignement supérieur - avis n° 161 tome V",
+      "url": "http://www.senat.fr/rap/a26-161-52/a26-161-52.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-161-52/a26-161-52.html",
+      "publication": "Wed,02 Dec 2026 15:36:23 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2323,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "26cbd12a42615e1628cd439b",
+      "titre": "Budget 2027 : Gendarmerie nationale et police nationale - avis n° 162 tome XII",
+      "url": "http://www.senat.fr/rap/a26-162-12/a26-162-12.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-162-12/a26-162-12.html",
+      "publication": "Wed,02 Dec 2026 15:08:11 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2417,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5a9955f344645773df852340",
+      "titre": "Prévenir les ingérences étrangères dans le financement de la vie politique - texte N° 190",
+      "url": "http://www.senat.fr/leg/ppl26-190.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-190.html",
+      "publication": "Wed,02 Dec 2026 15:01:08 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 602,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6e9a40b02dcee58f53b79d76",
+      "titre": "Budget 2027 : Sécurité routière et CAS contrôle de la circulation et du stationnement routiers - avis n° 162 tome XV",
+      "url": "http://www.senat.fr/rap/a26-162-15/a26-162-15.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-162-15/a26-162-15.html",
+      "publication": "Wed,02 Dec 2026 13:36:38 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2472,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "75da41c3954ed5b1100544cb",
+      "titre": "Budget 2027 : Enseignement scolaire - avis n° 161 tome III",
+      "url": "http://www.senat.fr/rap/a26-161-31/a26-161-31.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-161-31/a26-161-31.html",
+      "publication": "Wed,02 Dec 2026 11:55:49 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 1647,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5909447448930b2fa8f97cb5",
+      "titre": "Budget 2027 : Agriculture et alimentation - avis n° 157 tome I",
+      "url": "http://www.senat.fr/rap/a26-157-1/a26-157-1.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-157-1/a26-157-1.html",
+      "publication": "Wed,02 Dec 2026 11:48:42 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2010,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -5496,6 +5624,290 @@
           "qualification": "passage candidat, pas preuve de position politique"
         }
       ],
+      "modificationPositions": false
+    },
+    {
+      "id": "17d8b00eb1a19b6c179127e9",
+      "titre": "Droit de vote à 16 ans : qu'en pensent les jeunes ?",
+      "url": "https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html",
+      "publication": "Wed, 02 Dec 2026 22:26:56 +0100",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10091,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "cb82d994af985bdfb4b58fb8",
+      "titre": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+      "publication": "Wed, 02 Dec 2026 22:15:00 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7962,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "a6b200bd9369c390dea4a9a4",
+      "titre": "Emmanuel Macron, déjà candidat pour 2032 ?",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-deja-candidat-pour-2032_8311719.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-deja-candidat-pour-2032_8311719.html",
+      "publication": "Wed, 02 Dec 2026 21:59:02 +0100",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9331,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "08530ce0a63aa1db7e99700a",
+      "titre": "\"François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html",
+      "publication": "Wed, 02 Dec 2026 21:22:34 +0100",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 17543,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "passageSource": "Et nous le savons, à l'UDR avec Éric Ciotti, c'est d'ailleurs pour ça qu'en 2024, nous avons fait alliance avec Marine Le Pen, et tout son programme démontre qu'elle est de droite ; notamment la règle d'or budgétaire, la volonté de réduire la dépense publique et puis un certain nombre d'engagements régaliens…",
+          "motsCommuns": [
+            "budgetaire",
+            "depense",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "fonctionnaires",
+          "theme": "fiscalite",
+          "passageSource": "Et nous le savons, à l'UDR avec Éric Ciotti, c'est d'ailleurs pour ça qu'en 2024, nous avons fait alliance avec Marine Le Pen, et tout son programme démontre qu'elle est de droite ; notamment la règle d'or budgétaire, la volonté de réduire la dépense publique et puis un certain nombre d'engagements régaliens…",
+          "motsCommuns": [
+            "nombre",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "0b8963376cafed4768485f4f",
+      "titre": "Sébastien Lecornu a l'intention de procéder à un remaniement du gouvernement en janvier",
+      "url": "https://www.franceinfo.fr/politique/remaniement/sebastien-lecornu-a-l-intention-de-proceder-a-un-remaniement-du-gouvernement-en-janvier_8311674.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/remaniement/sebastien-lecornu-a-l-intention-de-proceder-a-un-remaniement-du-gouvernement-en-janvier_8311674.html",
+      "publication": "Wed, 02 Dec 2026 20:43:49 +0100",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8571,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "e3fc808b6b0cfba753977743",
+      "titre": "Présidentielle 2027 : la droite peut-elle arriver à s'unir ? Les Informés de franceinfo du mercredi 2 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html",
+      "publication": "Wed, 02 Dec 2026 20:40:02 +0100",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8122,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3cd395b723a1ed83dd81ed81",
+      "titre": "“Ça plie le match à droite” : David Lisnard au second tour dans un sondage, un virage dans la campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html",
+      "publication": "Wed, 02 Dec 2026 18:44:39 +0100",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 14894,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "passageSource": "\"Il y a encore beaucoup de travail, mais c'est très encouragean t\", juge Ian Boucard, député Les Républicains (LR) du Territoire de Belfort, qui a rejoint David Lisnard la semaine dernière .",
+          "motsCommuns": [
+            "semaine",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "31e93d8f758f9e43749368b1",
+      "titre": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\"",
+      "url": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle",
+      "urlEffective": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle",
+      "publication": "Wed, 02 Dec 2026 17:19:47 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6869,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "8eb2ca63f513f39286bbcebc",
+      "titre": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
+      "url": "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau",
+      "urlEffective": "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau",
+      "publication": "Wed, 02 Dec 2026 17:19:18 GMT",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11556,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "f93a67c466cd8757feb82e75",
+      "titre": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html",
+      "publication": "Wed, 02 Dec 2026 14:28:29 +0100",
+      "analyseLe": "2026-12-03T09:02:54.732042+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9520,
+      "tentatives": 1,
+      "passages": [],
       "modificationPositions": false
     },
     {
@@ -18205,10 +18617,10 @@
     }
   ],
   "statistiques": {
-    "documents": 857,
-    "textesLus": 851,
+    "documents": 875,
+    "textesLus": 869,
     "pdfLus": 0,
-    "passagesCandidats": 217,
+    "passagesCandidats": 223,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,

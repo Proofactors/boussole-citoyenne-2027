@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-02T04:29:58+00:00",
+  "generatedAt": "2026-12-03T09:03:27+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "d6b9f75fb8772429e20c74107c3575be7b5cc0e63929fde034b0f6a3224be237",
+  "votesArchiveSha256": "1b3ccde3761ff7dc8403cdb15e4f29207b3ea007f0c96e60f27574f6f36d7ec6",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -2062,13 +2062,27 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 287,
-        "contre": 270,
+        "pour": 286,
+        "contre": 264,
         "abstention": 61,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-02",
+          "numero": "10285",
+          "titre": "l'ensemble de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-02",
+          "numero": "10259",
+          "titre": "l'amendement n° 1 de M. Pilato de suppression de l'article premier de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
         {
           "date": "2026-12-01",
           "numero": "10258",
@@ -2170,7 +2184,7 @@
         {
           "date": "2026-12-01",
           "numero": "10244",
-          "titre": "le sous-amendement n° 74 de M. Boucard à l'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture). ***",
+          "titre": "l'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
@@ -2212,7 +2226,7 @@
         {
           "date": "2026-12-01",
           "numero": "10238",
-          "titre": "l'amendement n° 21 de Mme Blin à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).\rle sous-amendement n° 82 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "titre": "l'amendement n° 21 de Mme Blin à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
@@ -2254,35 +2268,35 @@
         {
           "date": "2026-12-01",
           "numero": "10232",
-          "titre": "l'amendement 59 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "titre": "l'amendement n° 59 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-12-01",
           "numero": "10231",
-          "titre": "l'amendement 37 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "titre": "l'amendement n° 37 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-12-01",
           "numero": "10230",
-          "titre": "l'amendement 38 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "titre": "l'amendement n° 38 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-12-01",
           "numero": "10229",
-          "titre": "l'amendement 39 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "titre": "l'amendement n° 39 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-12-01",
           "numero": "10228",
-          "titre": "l'amendement 36 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+          "titre": "l'amendement n° 36 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
@@ -6331,69 +6345,6 @@
           "titre": "l'amendement n° 3081 de M. Bazin après l'article 15 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9085",
-          "titre": "l'amendement n° 869 de Mme Ranc après l'article 15 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9084",
-          "titre": "l'article 15 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9083",
-          "titre": "l'amendement n° 719 de Mme Hamdane et l'amendement identique suivant de suppression de l'article 15 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9082",
-          "titre": "l'amendement n° 651 de M. Monnet et l'amendement identique suivant après l'article 14 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9081",
-          "titre": "l'amendement n° 636 de M. Dive et les amendements identiques suivants après l'article 12 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9080",
-          "titre": "l'amendement n° 293 de M. Loubet après l'article 12 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9079",
-          "titre": "l'amendement n° 865 de M. Dessigny après l'article 12 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9078",
-          "titre": "l'amendement n° 1454 de M. Clouet après l'article 12 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-22",
-          "numero": "9063",
-          "titre": "l'amendement n° 2127 de Mme Mélin après l'article 8 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
         }
       ]
     },
@@ -6447,13 +6398,20 @@
         "PA642935"
       ],
       "decompte": {
-        "pour": 2,
+        "pour": 3,
         "contre": 0,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-02",
+          "numero": "10285",
+          "titre": "l'ensemble de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA642935"
+        },
         {
           "date": "2026-11-24",
           "numero": "10102",
@@ -6964,5 +6922,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "a3872bba0748e6087ed62871b831f911ce38456d009fee283e02d78385ce8c92"
+  "actorsArchiveSha256": "8e3469f22dfadccb577254d165a6b742212b23c6fb6bf6514ccee95eefd0e488"
 }

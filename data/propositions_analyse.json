@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:29:29.324148+00:00",
-  "total": 1577,
+  "generatedAt": "2026-12-03T09:02:53.161762+00:00",
+  "total": 1625,
   "statistiques": {
-    "a_examiner_en_priorite": 48,
-    "a_qualifier": 596,
-    "signal_non_qualifie": 933
+    "a_examiner_en_priorite": 51,
+    "a_qualifier": 623,
+    "signal_non_qualifie": 951
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -1186,6 +1186,157 @@
       "extraitsRSS": [
         "Proposition de loi relative à la création de groupe d'élus dans les communautés de communes : texte N° 28 de M.",
         "Dany WATTEBLED et Mme Marie-Claude LERMYTTE, déposé au Sénat le 12 octobre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a0ca4d21b1e4ccfeb07c8612",
+      "title": "Interdire l'usage des gaz incapacitants pour le maintien de l'ordre public - texte N° 202",
+      "url": "http://www.senat.fr/leg/ppl26-202.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 16:23:39 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-04",
+          "theme": "societe",
+          "keywords": [
+            "interdire",
+            "usage"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Proposition de loi visant à interdire l'usage des gaz incapacitants dans le cadre du maintien de l'ordre public : texte N° 202 de Mme Anne SOUYRIS, déposé au Sénat le 30 novembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1629f5b4a44e191cc628ae3a",
+      "title": "Budget 2027 : Défense : Équipement des forces - avis n° 158 tome VII",
+      "url": "http://www.senat.fr/rap/a26-158-7/a26-158-7.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 16:23:39 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Avis n° 158 tome VII de M.",
+        "Guillaume CHEVROLLIER et Mme Hélène CONWAY-MOURET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Défense : Équipement des forces (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3dcfa24a884aef61c92f1383",
+      "title": "Budget 2027 : Enseignement supérieur - avis n° 161 tome V",
+      "url": "http://www.senat.fr/rap/a26-161-52/a26-161-52.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 15:36:23 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Avis n° 161 tome V de Mme Béatrice GOSSELIN, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur le projet de loi de finances pour 2027 : Enseignement supérieur (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "26cbd12a42615e1628cd439b",
+      "title": "Budget 2027 : Gendarmerie nationale et police nationale - avis n° 162 tome XII",
+      "url": "http://www.senat.fr/rap/a26-162-12/a26-162-12.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 15:08:11 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Avis n° 162 tome XII de Mmes Lauriane JOSENDE et Isabelle FLORENNES, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi de finances pour 2027 : Gendarmerie nationale et police nationale (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5a9955f344645773df852340",
+      "title": "Prévenir les ingérences étrangères dans le financement de la vie politique - texte N° 190",
+      "url": "http://www.senat.fr/leg/ppl26-190.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 15:01:08 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à prévenir les ingérences étrangères dans le financement de la vie politique : texte N° 190 de Mme Sophie BRIANTE GUILLEMONT, déposé au Sénat le 24 novembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6e9a40b02dcee58f53b79d76",
+      "title": "Budget 2027 : Sécurité routière et CAS contrôle de la circulation et du stationnement routiers - avis n° 162 tome XV",
+      "url": "http://www.senat.fr/rap/a26-162-15/a26-162-15.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 13:36:38 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Avis n° 162 tome XV de M.",
+        "Cédric CHEVALIER, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi de finances pour 2027 : Sécurité routière et CAS contrôle de la circulation et du stationnement routiers (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "75da41c3954ed5b1100544cb",
+      "title": "Budget 2027 : Enseignement scolaire - avis n° 161 tome III",
+      "url": "http://www.senat.fr/rap/a26-161-31/a26-161-31.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 11:55:49 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Avis n° 161 tome III de Mme Catherine BELRHITI, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur le projet de loi de finances pour 2027 : Enseignement scolaire (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5909447448930b2fa8f97cb5",
+      "title": "Budget 2027 : Agriculture et alimentation - avis n° 157 tome I",
+      "url": "http://www.senat.fr/rap/a26-157-1/a26-157-1.html",
+      "sourcePublishedAt": "Wed,02 Dec 2026 11:48:42 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Avis n° 157 tome I de MM.",
+        "Laurent DUPLOMB, Franck MENONVILLE et Christian REDON-SARRAZY, fait au nom de la commission des affaires économiques, sur le projet de loi de finances pour 2027 : Agriculture et alimentation (19 novembre 2026)"
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -5378,6 +5529,401 @@
         "Dans certains sondages, le maire de Cannes dépasse le candidat des Républicains.",
         "Cette dynamique de l'automne va-t-elle s'installer dans la durée ?",
         "C'est le défi de celui qui veut incarner la pensée libérale en France."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "17d8b00eb1a19b6c179127e9",
+      "title": "Droit de vote à 16 ans : qu'en pensent les jeunes ?",
+      "url": "https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 22:26:56 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "keywords": [
+            "droit",
+            "pouvoir",
+            "voter"
+          ],
+          "keywordCount": 3
+        },
+        {
+          "questionId": "primaute-ue",
+          "theme": "europe",
+          "keywords": [
+            "droit",
+            "pouvoir"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "À quel âge devrait-on pouvoir glisser son premier bulletin dans l’urne ?",
+        "Plusieurs candidats proposent de voter dès 16 ans.",
+        "Ce thème de débat a même donné lieu à une passe d'armes à l’Assemblée entre la présidente du groupe La France insoumise et le Premier ministre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cb82d994af985bdfb4b58fb8",
+      "title": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 22:15:00 GMT",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Depuis la mi-novembre, un ours en peluche cumule les centaines de milliers de vues en affirmant \"recadrer\" des responsables politiques.",
+        "Baptisé \"Grogneur\", il utilise l'IA pour détourner de véritables interviews ou pour s'adresser à son audience en détaillant des positions très libérales proches de David Lisnard.",
+        "Au point que certains soupçonnent un coup de com' du candidat Nouvelle Energie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a6b200bd9369c390dea4a9a4",
+      "title": "Emmanuel Macron, déjà candidat pour 2032 ?",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-deja-candidat-pour-2032_8311719.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 21:59:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans une interview au magazine \"Time\", Emmanuel Macron a affirmé qu'il pourrait battre Marine Le Pen s'il pouvait se représenter en 2027.",
+        "Une déclaration qui suscite des réactions jusque dans son propre camp."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "08530ce0a63aa1db7e99700a",
+      "title": "\"François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 21:22:34 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invitée du \"Duel\" du mercredi 2 décembre face à Antoine Valentin, député UDR de Haute-Savoie, la sénatrice socialiste du Val-de-Marne estime que la stratégie de François Hollande, qui laisse entendre qu'il pourrait se présenter alors qu'un candidat a été désigné par son parti pour la présidentielle, \"ne lui profite pas à lui non plus\".",
+        "\"Tous les socialistes doivent être autour de Raphaël Glucksmann\", souligne-t-elle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0b8963376cafed4768485f4f",
+      "title": "Sébastien Lecornu a l'intention de procéder à un remaniement du gouvernement en janvier",
+      "url": "https://www.franceinfo.fr/politique/remaniement/sebastien-lecornu-a-l-intention-de-proceder-a-un-remaniement-du-gouvernement-en-janvier_8311674.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 20:43:49 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La mesure pourrait redessiner les contours de l'exécutif dès le début de l'année.",
+        "Le Premier ministre Sébastien Lecornu envisage un remaniement gouvernemental pour le mois de janvier, une information du journal \"Le Parisien\", confirmée par franceinfo."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e3fc808b6b0cfba753977743",
+      "title": "Présidentielle 2027 : la droite peut-elle arriver à s'unir ? Les Informés de franceinfo du mercredi 2 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 20:40:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Tous les soirs, un débat d'experts pour éclairer les enjeux de l'actualité."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3cd395b723a1ed83dd81ed81",
+      "title": "“Ça plie le match à droite” : David Lisnard au second tour dans un sondage, un virage dans la campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 18:44:39 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Même si tous les acteurs de la campagne restent prudents par rapport à un sondage publié à cinq mois de l'élection, la possibilité de la présence de David Lisnard au second tour pourrait bouleverser les stratégies prévues."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "31e93d8f758f9e43749368b1",
+      "title": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\"",
+      "url": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 17:19:47 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "gabriel-attal"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que son éventuel retrait de la course à l'Élysée alimente les spéculations jusque dans son propre camp, Gabriel Attal a présenté mercredi sa \"vision pour la France\" et réaffirmé sa détermination à aller \"jusqu'au bout\", malgré des intentions de vote en berne.",
+        "Le candidat plaide pour une primaire destinée à départager les candidats de la droite et du centre à l'horizon de février."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8eb2ca63f513f39286bbcebc",
+      "title": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
+      "url": "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 17:19:18 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Candidat surprise à l'élection présidentielle de 2027, Teddy Riner multiplie les déconvenues depuis son entrée en campagne il y a trois semaines.",
+        "Alors qu'il jouissait jusque-là d'une forte popularité auprès des Français, le judoka est désormais moqué sur les réseaux sociaux, abandonné par des membres de son équipe et accusé de ne pas être assez préparé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f93a67c466cd8757feb82e75",
+      "title": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 14:28:29 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Un sondage, publié la veille, donne pour la première fois le maire de Cannes, David Lisnard, qualifié pour le second tour de l'élection présidentielle si les autres candidats de la droite et du centre se désistent."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3f58d77865bd4cd3625db90c",
+      "title": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+      "url": "https://www.france24.com/fr/france/20261202-pma-l-assembl%C3%A9e-autorise-des-tests-sur-les-embryons-pour-%C3%A9viter-des-fausses-couches",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 12:37:34 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'Assemblée nationale a donné, mardi, son feu vert à une proposition de loi autorisant, dans certains cas, des tests génétiques sur les embryons avant leur implantation dans le cadre d'une PMA.",
+        "Cette procédure, autorisée en Espagne ou encore en Italie, permettrait d'éviter aux femmes certaines fausses couches."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "97e845ebdff48e593d29f932",
+      "title": "Data centers en France : le prix de la souveraineté numérique",
+      "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261202-data-centers-en-france-le-prix-de-la-souverainet%C3%A9-num%C3%A9rique",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 12:26:05 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-fiscalite-07",
+          "theme": "fiscalite",
+          "keywords": [
+            "numerique",
+            "numeriques"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-societe-04",
+          "theme": "societe",
+          "keywords": [
+            "donnees",
+            "numerique"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "La France a fait du développement de l'économie numérique une priorité, pour que l'Europe rattrape une partie de son retard en la matière, notamment par rapport aux superpuissances américaine et chinoise.",
+        "Pour cela, des data centers s'installent de plus en plus dans l'Hexagone.",
+        "Ces installations regroupent les serveurs nécessaires au stockage des données numériques qui servent en partie au développement de l'IA."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "62556a9d6b1c84f08916c0c0",
+      "title": "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et Marine Le Pen de \"faire sortir\" la France de l'Otan",
+      "url": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 12:24:27 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "frexit",
+          "theme": "europe",
+          "keywords": [
+            "sortie",
+            "sortir"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "otan",
+          "theme": "europe",
+          "keywords": [
+            "commandement",
+            "integre"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "renouvelables",
+          "theme": "ecologie",
+          "keywords": [
+            "sortie",
+            "sortir"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Jean-Luc Mélenchon est favorable à ce que la France quitte purement et simplement l'Alliance atlantique quand Marine Le Pen est favorable à une sortie du commandement militaire intégré de l'Otan."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "15a64769635228284be764a2",
+      "title": "Élection présidentielle 2027 : la primaire dans l'impasse, David Lisnard perce dans les sondages",
+      "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 12:04:25 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Pour la première fois, David Lisnard s'impose comme le seul candidat de droite capable de se hisser au second tour de l'élection présidentielle, selon le dernier sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio.",
+        "Le maire de Cannes bouscule les ambitions d'Édouard Philippe, qui décroche.",
+        "Un constat qui intervient alors que la primaire de la droite et du centre semble dans l'impasse."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c01050d07ca92478ea335028",
+      "title": "Un sondage place pour la première fois David Lisnard en position de se qualifier au second tour de l'élection présidentielle, s'il est le candidat unique de la droite et du centre",
+      "url": "https://www.franceinfo.fr/elections/un-premier-sondage-donne-david-lisnard-au-second-tour-de-l-election-presidentielle-s-il-est-le-candidat-unique-de-la-droite-et-du-centre_8310714.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 10:15:09 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans ce sondage, le maire de Cannes est également le candidat qui se rapproche le plus de Marine Le Pen dans les intentions de vote au second tour, avec 47% des voix contre 53% pour la candidate du Rassemblement national, gagnante dans tous les scénarios."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3ebb9e2e803ac0bafc01160d",
+      "title": "Emmanuel Macron ne ferme pas la porte à une nouvelle candidature à la présidentielle en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 07:57:10 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Il est trop tôt pour savoir\" s'il se représentera, a insisté le chef de l'Etat, auquel la Constitution interdit de briguer un troisième mandat consécutif."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1ec6d2ba493247532fc42290",
+      "title": "Le chirurgien Alain Carpentier, pionnier du cœur artificiel, est mort à l'âge de 93 ans",
+      "url": "https://www.france24.com/fr/france/20261202-le-chirurgien-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort-%C3%A0-l-%C3%A2ge-de-93-ans",
+      "sourcePublishedAt": "Wed, 02 Dec 2026 07:22:25 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le chirurgien français Alain Carpentier, pionnier de la chirurgie cardiaque et concepteur du cœur artificiel Carmat, est décédé mardi à l'âge de 93 ans, a indiqué sa famille à l'AFP.",
+        "À partir de la fin des années 1960, le Professeur Carpentier a révolutionné la chirurgie des valves cardiaques avant de se consacrer à la conception d'un cœur artificiel pour pallier la pénurie de greffons."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -11930,6 +12476,22 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "444adf152189501eda33495c",
+      "title": "Nationalisation d'ArcelorMittal France - texte N° 217",
+      "url": "http://www.senat.fr/leg/ppl26-217.html",
+      "sourcePublishedAt": "Thu,03 Dec 2026 02:03:39 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France : texte N° 217 résultat des travaux de la commission le 2 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "c6690901777521ad05218cd8",
       "title": "Edouard Philippe placé sous le statut de témoin assisté dans une affaire de détournement de fonds publics, son avocat salue une \"décision favorable\"",
       "url": "https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-place-sous-le-statut-de-temoin-assiste-dans-une-affaire-de-detournement-de-fonds-publics-son-avocat-salue-une-decision-favorable_8259449.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -16403,6 +16965,445 @@
       "extraitsRSS": [
         "Au terme d'une journée de grèves et de manifestations pour les salaires et le pouvoir d'achat, le Premier ministre Sébastien Lecornu réunira lundi, à Matignon, les syndicats et le patronat pour une \"conférence sociale\".",
         "Jeudi, les cortèges ont rassemblé salariés, fonctionnaires, retraités et jeunes dans une ambiance bon enfant, sans heurts majeurs."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a98ee77b553b4ee59e94ae5c",
+      "title": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 10:02:48 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann",
+        "karim-bouamrane"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire socialiste sera présent au meeting du candidat Place publique dimanche à la Villette, dans le 19e arrondissement de Paris."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3a7841edd76d6dae042eaaba",
+      "title": "Présidentielle 2027 : \"J'irai au bout de cette campagne\", assure Teddy Riner, qui dément tout retrait de sa candidature",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 10:02:48 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Depuis son entrée dans la course à l'Elysée, début novembre, le candidat a enchaîné les faux pas et les départs en série dans son équipe."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6529631935fdda1237ef5cd9",
+      "title": "\"J'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\", lance la députée LFI Mathilde Panot en vue de l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/elections/j-appelle-vraiment-les-enfants-a-convaincre-leurs-parents-et-leurs-grands-parents-lance-la-deputee-lfi-mathilde-panot-en-vue-de-l-election-presidentielle_8312352.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 09:50:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Ces gens sont humainement terrifiants\", a répondu Marine Le Pen à la suite des déclarations de la cheffe de file des députés de La France insoumise à l'Assemblée nationale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "59e73efb0b2d86832f3765ea",
+      "title": "\"J'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\", lance la députée LFI Mathilde Panot en vue de l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/elections/j-appelle-vraiment-les-enfants-a-convaincre-leurs-parents-et-leurs-grands-parents-lance-la-deputee-lfi-mathilde-panot-en-vue-de-l-election-presidentielle_8312352.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 09:50:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Ces gens sont humainement terrifiants\", a répondu Marine Le Pen à la suite des déclarations de la cheffe de file des députés de La France insoumise à l'Assemblée nationale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "570476756031991eb9cc3d71",
+      "title": "\"Édouard Philippe est le mieux placé\" et \"a la plus grande capacité de rassemblement entre la droite et le centre\", défend Mathieu Lefèvre à quatre mois de la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/edouard-philippe-est-le-mieux-place-et-a-la-plus-grande-capacite-de-rassemblement-entre-la-droite-et-le-centre-defend-mathieu-lefevre-a-quatre-mois-de-la-presidentielle_8312358.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 09:49:29 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "edouard-philippe"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "keywords": [
+            "quatre",
+            "temps"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le porte-parole du gouvernement par intérim estime qu'il est temps que la droite et le centre s'accordent sur un candidat unique pour la présidentielle de 2027 et plaide pour que ce soir Édouard Philippe."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "99e2a99a93f97d5501d423ad",
+      "title": "\"La philosophie du programme de David Lisnard s'inscrit dans cette perspective de liberté\" dont \"notre pays a besoin\", selon le président du Medef",
+      "url": "https://www.franceinfo.fr/elections/la-philosophie-du-programme-de-david-lisnard-s-inscrit-dans-cette-perspective-de-liberte-dont-notre-pays-a-besoin-selon-le-president-du-medef_8312337.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 09:28:58 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Patrick Martin estime sur France Inter que le candidat libéral, qui progresse dans les sondages, a de quoi séduire le patronat."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b3b985f0ab994125e4245d4f",
+      "title": "Guerre en Ukraine : \"Il faut conforter l'Otan pour dissuader la Russie d'agir\", affirme Jean-Yves Le Drian",
+      "url": "https://www.franceinfo.fr/politique/guerre-en-ukraine-il-faut-conforter-l-otan-pour-dissuader-la-russie-d-agir-affirme-jean-yves-le-drian_8312313.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 09:19:56 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "otan",
+          "theme": "europe",
+          "keywords": [
+            "commandement",
+            "integre"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Jean-Yves Le Drian, ancien ministre de la Défense et des Affaires étrangères, était l'invité des \"4 Vérités\" jeudi 3 décembre.",
+        "Il a défendu le fait que la France fasse partie du commandement intégré de l'Otan, estimant que cela garantissait sa sécurité vis-à-vis de la Russie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f238187409fb8104c1a89639",
+      "title": "Le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 09:03:58 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Depuis la dissolution de l'Assemblée en 2024, l'ancien Premier ministre a largement pris ses distances avec Emmanuel Macron, au point d'avoir suggéré sa démission anticipée fin 2025."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "499ea1271d351580e6f9227c",
+      "title": "Le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 09:03:58 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Depuis la dissolution de l'Assemblée en 2024, l'ancien Premier ministre a largement pris ses distances avec Emmanuel Macron, au point d'avoir suggéré sa démission anticipée fin 2025."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a454847dcfcb2ab984fbd709",
+      "title": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 08:37:46 +0000",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann",
+        "karim-bouamrane"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire socialiste sera présent au meeting du candidat Place publique dimanche à la Villette, dans le 19e arrondissement de Paris."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0ca472b73eb267c32a1a79c9",
+      "title": "EDITO. Emmanuel Macron assure qu'il pourrait battre Marine Le Pen une troisième fois",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-emmanuel-macron-assure-qu-il-pourrait-battre-marine-le-pen-une-troisieme-fois_8289182.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 08:36:16 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans une interview au \"Time\", le célèbre magazine américain, Emmanuel Macron défend son bilan et défie Marine Le Pen, affirmant que s'il pouvait se présenter une troisième fois à la présidentielle, il la battrait \"certainement\" en 2027."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d133bb867cc32f3d335afb17",
+      "title": "VRAI OU FAUX. Est-il vrai que Yannick Jadot n'avait pas d'accord avec Benoît Hamon en 2017, comme le dit Marine Tondelier ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-que-yannick-jadot-n-avait-pas-d-accord-avec-benoit-hamon-en-2017-comme-le-dit-marine-tondelier_8289197.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 08:29:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que son ralliement à Jean-Luc Mélenchon pour la présidentielle de 2027 divise au sein des écologistes, Marine Tondelier a affirmé que Yannick Jadot n'avait pas du tout signé d'accord avec Benoît Hamon avant d'apporter son soutien au candidat socialiste pour la présidentielle de 2017."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "54145cfe509fb51e2b71621b",
+      "title": "À suivre Loïc de la Mornais : Édouard Phillipe, l'horizon s'assombrit ?",
+      "url": "https://www.franceinfo.fr/politique/a-suivre-loic-de-la-mornais-edouard-philiipe-l-horizon-s-assombrit_8312196.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 08:02:45 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans cette deuxième partie, Loïc de la Mornais et ses invités décryptent l'actualité politique, marquée, mercredi 2 décembre par un sondage qui place David Lisnard devant Jean-Luc Mélenchon pour se qualifier au second tour de l'élection présidentielle.",
+        "Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2badcaa7bd87cf4413ed434e",
+      "title": "INFO FRANCEINFO. Après France 2030, Emmanuel Macron veut lancer France 2050",
+      "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/information-franceinfo-apres-france-2030-emmanuel-macron-veut-lancer-france-2050_8289191.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 08:01:26 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le président dresse un bilan de France 2030, le grand programme d'investissement technologique lancé après la crise sanitaire, et a déjà programmé un nouveau comité chargé de définir les priorités du pays sur les technologies d'avenir à soutenir."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e391bfee03dbc0ddf8f4ee3a",
+      "title": "Emmanuel Macron n'exclut pas une candidature en 2032",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-n-exclut-pas-une-candidature-en-2032_8311740.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 08:00:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Emmanuel Macron pourrait-il être candidat en 2032 ?",
+        "Le chef de l'Etat qui achèvera en mai son second mandat, n'a pas fermé la porte dans une interview, disant toutefois ne pas savoir encore s'il sera \"la bonne personne au bon moment\".",
+        "La Constitution interdit de briguer un troisième mandat consécutif."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "08e5087525b2167d679b6513",
+      "title": "Emmanuel Macron n'exclut pas une candidature en 2032",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-n-exclut-pas-une-candidature-en-2032_8311740.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 08:00:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Emmanuel Macron pourrait-il être candidat en 2032 ?",
+        "Le chef de l'Etat qui achèvera en mai son second mandat, n'a pas fermé la porte dans une interview, disant toutefois ne pas savoir encore s'il sera \"la bonne personne au bon moment\".",
+        "La Constitution interdit de briguer un troisième mandat consécutif."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "211262294737833e8218ff10",
+      "title": "Le Medef organisera un débat entre les quatre principaux candidats à la présidentielle le 8 mars",
+      "url": "https://www.franceinfo.fr/politique/le-medef-organisera-un-debat-entre-les-quatre-principaux-candidats-a-la-presidentielle-le-8-mars_8312202.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 06:57:29 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-travail-07",
+          "theme": "travail",
+          "keywords": [
+            "jours",
+            "quatre"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "keywords": [
+            "jours",
+            "quatre"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le syndicat du patronat veut peser dans la campagne présidentielle et organise un nouveau débat, à Paris, à une quarantaine de jours du premier tour de l'élection."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3395e305dfc27653f18f9239",
+      "title": "\"C'est une question de santé publique, féministe et de droit du travail\" : le cancer du sein sera-t-il reconnu comme maladie professionnelle ?",
+      "url": "https://www.franceinfo.fr/sante/cancer/c-est-une-question-de-sante-publique-feministe-et-de-droit-du-travail-le-cancer-du-sein-sera-t-il-reconnu-comme-maladie-professionnelle_8311584.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 06:46:20 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Portée par le groupe écologiste, une proposition de résolution, présentée jeudi à l'Assemblée nationale, vise à inciter le gouvernement à inscrire le cancer du sein dans le tableau des maladies professionnelles."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f08d925e628d8c49dcdb096e",
+      "title": "REPORTAGE. \"La coupe rase devrait être l'exception\" : une proposition de loi veut limiter au maximum cette pratique dans les forêts françaises",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/reportage-la-coupe-rase-devrait-etre-l-exception-une-proposition-de-loi-veut-limiter-au-maximum-cette-pratique-dans-les-forets-francaises_8311446.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 06:44:54 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-immigration-01",
+          "theme": "immigration",
+          "keywords": [
+            "annee",
+            "chaque"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Une proposition de loi déposée jeudi, dans le cadre de la niche parlementaire écologiste, entend limiter les coupes rases, qui consistent à abattre tous les arbres d'une parcelle.",
+        "Chaque année, 61 000 hectares de forêt sont concernés en France."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f489b03f1ec39d68557751a1",
+      "title": "\"Il y a une forme de pragmatisme\" : comment Marine Tondelier s'est résolue à rallier LFI malgré son passif avec Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/il-y-a-une-forme-de-pragmatisme-comment-marine-tondelier-s-est-resolue-a-rallier-lfi-malgre-son-passif-avec-jean-luc-melenchon_8311224.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 06:31:36 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La patronne des Ecologistes a porté un projet d'accord avec les insoumis, qui doit encore être validé par les adhérents de son parti.",
+        "S'il est approuvé, elle se retirera de la course à l'Elysée, au profit de celui qu'elle a vivement critiqué par le passé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6ce946dd4a17cbd13058dc88",
+      "title": "\"Il y a une forme de pragmatisme\" : comment Marine Tondelier s'est résolue à rallier LFI malgré son passif avec Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/il-y-a-une-forme-de-pragmatisme-comment-marine-tondelier-s-est-resolue-a-rallier-lfi-malgre-son-passif-avec-jean-luc-melenchon_8311224.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 06:31:36 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La patronne des Ecologistes a porté un projet d'accord avec les insoumis, qui doit encore être validé par les adhérents de son parti.",
+        "S'il est approuvé, elle se retirera de la course à l'Elysée, au profit de celui qu'elle a vivement critiqué par le passé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b480314946b6ff6f95e4dfa0",
+      "title": "À suivre Loïc de la Mornais : et si on votait dès 16 ans ?",
+      "url": "https://www.franceinfo.fr/politique/a-suivre-loic-de-la-mornais-et-si-on-votait-des-16-ans_8312166.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 03 Dec 2026 06:30:43 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans cette première partie, Loïc de la Mornais et ses invités reviennent sur la possibilité d'abaisser l'âge du droit de vote à 16 ans.",
+        "Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
