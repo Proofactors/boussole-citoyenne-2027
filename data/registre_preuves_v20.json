@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-03T09:02:54.732042+00:00",
+  "generatedAt": "2026-12-04T15:58:00.062395+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -5911,6 +5911,200 @@
       "modificationPositions": false
     },
     {
+      "id": "3f58d77865bd4cd3625db90c",
+      "titre": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+      "url": "https://www.france24.com/fr/france/20261202-pma-l-assembl%C3%A9e-autorise-des-tests-sur-les-embryons-pour-%C3%A9viter-des-fausses-couches",
+      "urlEffective": "https://www.france24.com/fr/france/20261202-pma-l-assembl%C3%A9e-autorise-des-tests-sur-les-embryons-pour-%C3%A9viter-des-fausses-couches",
+      "publication": "Wed, 02 Dec 2026 12:37:34 GMT",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "indisponible",
+      "formatDetecte": "indisponible",
+      "motif": "http_403",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 0,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "97e845ebdff48e593d29f932",
+      "titre": "Data centers en France : le prix de la souveraineté numérique",
+      "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261202-data-centers-en-france-le-prix-de-la-souverainet%C3%A9-num%C3%A9rique",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261202-data-centers-en-france-le-prix-de-la-souverainet%C3%A9-num%C3%A9rique",
+      "publication": "Wed, 02 Dec 2026 12:26:05 GMT",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 4057,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "62556a9d6b1c84f08916c0c0",
+      "titre": "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et Marine Le Pen de \"faire sortir\" la France de l'Otan",
+      "url": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html",
+      "publication": "Wed, 02 Dec 2026 12:24:27 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9605,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "otan",
+          "theme": "europe",
+          "passageSource": "Jean-Luc Mélenchon est favorable à ce que la France quitte purement et simplement l'Alliance atlantique quand Marine Le Pen est favorable à une sortie du commandement militaire intégré de l'Otan.",
+          "motsCommuns": [
+            "commandement",
+            "integre"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "otan",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen est favorable à une sortie du commandement militaire intégré de l'Otan, comme la France avait déjà choisi de le faire entre 1966 et 2009.",
+          "motsCommuns": [
+            "commandement",
+            "integre"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "troupes-ukraine",
+          "theme": "europe",
+          "passageSource": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
+          "motsCommuns": [
+            "accord",
+            "ukraine"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "15a64769635228284be764a2",
+      "titre": "Élection présidentielle 2027 : la primaire dans l'impasse, David Lisnard perce dans les sondages",
+      "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages",
+      "publication": "Wed, 02 Dec 2026 12:04:25 GMT",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3938,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "c01050d07ca92478ea335028",
+      "titre": "Un sondage place pour la première fois David Lisnard en position de se qualifier au second tour de l'élection présidentielle, s'il est le candidat unique de la droite et du centre",
+      "url": "https://www.franceinfo.fr/elections/un-premier-sondage-donne-david-lisnard-au-second-tour-de-l-election-presidentielle-s-il-est-le-candidat-unique-de-la-droite-et-du-centre_8310714.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/un-premier-sondage-donne-david-lisnard-au-second-tour-de-l-election-presidentielle-s-il-est-le-candidat-unique-de-la-droite-et-du-centre_8310714.html",
+      "publication": "Wed, 02 Dec 2026 10:15:09 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11011,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3ebb9e2e803ac0bafc01160d",
+      "titre": "Emmanuel Macron ne ferme pas la porte à une nouvelle candidature à la présidentielle en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html",
+      "publication": "Wed, 02 Dec 2026 07:57:10 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8821,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1ec6d2ba493247532fc42290",
+      "titre": "Le chirurgien Alain Carpentier, pionnier du cœur artificiel, est mort à l'âge de 93 ans",
+      "url": "https://www.france24.com/fr/france/20261202-le-chirurgien-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort-%C3%A0-l-%C3%A2ge-de-93-ans",
+      "urlEffective": "https://www.france24.com/fr/france/20261202-le-chirurgien-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort-%C3%A0-l-%C3%A2ge-de-93-ans",
+      "publication": "Wed, 02 Dec 2026 07:22:25 GMT",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7583,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
       "id": "3727b2146f1821be42d6a0a2",
       "titre": "La pratique de la dépense fiscale : étude de cas européens - rapport d'information n° 80",
       "url": "http://www.senat.fr/notice-rapport/2026/r26-080-notice.html",
@@ -10664,6 +10858,418 @@
       "nombreCaracteres": 8447,
       "tentatives": 1,
       "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "4ccfd8a12eaa1f5b856cd6f7",
+      "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+      "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+      "urlEffective": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+      "publication": "Tue, 01 Dec 2026 20:02:58 GMT",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12803,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "adhesion-ukraine",
+          "theme": "europe",
+          "passageSource": "Au contraire, l'accord est \"fidèle à nos valeurs, notamment sur l' Ukraine et sur l' Union européenne \", a promis de son côté Marine Tondelier au journal de 20 h de France 2, avant d’affirmer un peu plus tard lors d’un point-presse avec les journalistes qu’elle n’avait pas \"l’accord honteux\".",
+          "motsCommuns": [
+            "europeenne",
+            "ukraine",
+            "union"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "frexit",
+          "theme": "europe",
+          "passageSource": "Au contraire, l'accord est \"fidèle à nos valeurs, notamment sur l' Ukraine et sur l' Union européenne \", a promis de son côté Marine Tondelier au journal de 20 h de France 2, avant d’affirmer un peu plus tard lors d’un point-presse avec les journalistes qu’elle n’avait pas \"l’accord honteux\".",
+          "motsCommuns": [
+            "europeenne",
+            "union"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "contribution-ue",
+          "theme": "europe",
+          "passageSource": "Au contraire, l'accord est \"fidèle à nos valeurs, notamment sur l' Ukraine et sur l' Union européenne \", a promis de son côté Marine Tondelier au journal de 20 h de France 2, avant d’affirmer un peu plus tard lors d’un point-presse avec les journalistes qu’elle n’avait pas \"l’accord honteux\".",
+          "motsCommuns": [
+            "europeenne",
+            "union"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "troupes-ukraine",
+          "theme": "europe",
+          "passageSource": "Pour Marine Tondelier, cet accord \"est même mieux disant sur [l’Europe et l’Ukraine] que celui du NFP [Nouveau Front populaire, NDLR]\".",
+          "motsCommuns": [
+            "accord",
+            "ukraine"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "bdd890523e33f8c242cdb2a5",
+      "titre": "C’est Benjamin... avec Papy René, quartier des Etouvies",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/c-est-benjamin-avec-papy-rene-quartier-des-etouvies_8309820.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/c-est-benjamin-avec-papy-rene-quartier-des-etouvies_8309820.html",
+      "publication": "Tue, 01 Dec 2026 20:00:03 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7041,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1644ab5fce0bb418125d564f",
+      "titre": "Emmanuel Macron appelle à réduire la dépendance de l'Europe envers Nvidia et à diversifier ses approvisionnements en semi-conducteurs",
+      "url": "https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html",
+      "publication": "Tue, 01 Dec 2026 19:58:48 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8723,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1f1fcb671bf444c11d2a7bd3",
+      "titre": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF",
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html",
+      "publication": "Tue, 01 Dec 2026 18:57:17 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10235,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "primaute-ue",
+          "theme": "europe",
+          "passageSource": "\"Quand nous aurons remis notre droit à l'endroit, cette condamnation sera un honneur rendu à votre inlassable courage, cher Robert Ménard !\" , a réagi sur X le maire de Cannes, David Lisnard, l'un des candidats de droite à l'élection présidentielle.",
+          "motsCommuns": [
+            "droit",
+            "quand"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "a901a5c0b7cb6521c5f65c8c",
+      "titre": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
+      "url": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html",
+      "publication": "Tue, 01 Dec 2026 18:07:57 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12559,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "bruno-retailleau",
+            "raphael-glucksmann",
+            "eric-zemmour"
+          ],
+          "questionId": "capitalisation",
+          "theme": "retraites",
+          "passageSource": "Par exemple, pour évoquer \"le travail et l'emploi\" , le LR Bruno Retailleau parle de \"l'assistanat\" et des \"35 heures\" , le candidat Horizons Edouard Philippe de \"travail supplémentaire\" et du \"système de retraite\" , Dominique de Villepin (La France humaniste) utilise les termes de \"partenaires sociaux\" et d' \"équilibre\" , pour Raphaël Glucksmann, il y a \"travailleurs\" et \"inégalités\" et pour Eric Zemmour, \"chômeurs\" et \"immigrés\" .",
+          "motsCommuns": [
+            "retraite",
+            "systeme"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "bruno-retailleau",
+            "raphael-glucksmann",
+            "eric-zemmour"
+          ],
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "passageSource": "Par exemple, pour évoquer \"le travail et l'emploi\" , le LR Bruno Retailleau parle de \"l'assistanat\" et des \"35 heures\" , le candidat Horizons Edouard Philippe de \"travail supplémentaire\" et du \"système de retraite\" , Dominique de Villepin (La France humaniste) utilise les termes de \"partenaires sociaux\" et d' \"équilibre\" , pour Raphaël Glucksmann, il y a \"travailleurs\" et \"inégalités\" et pour Eric Zemmour, \"chômeurs\" et \"immigrés\" .",
+          "motsCommuns": [
+            "heures",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "bruno-retailleau",
+            "raphael-glucksmann",
+            "eric-zemmour"
+          ],
+          "questionId": "35-heures",
+          "theme": "travail",
+          "passageSource": "Par exemple, pour évoquer \"le travail et l'emploi\" , le LR Bruno Retailleau parle de \"l'assistanat\" et des \"35 heures\" , le candidat Horizons Edouard Philippe de \"travail supplémentaire\" et du \"système de retraite\" , Dominique de Villepin (La France humaniste) utilise les termes de \"partenaires sociaux\" et d' \"équilibre\" , pour Raphaël Glucksmann, il y a \"travailleurs\" et \"inégalités\" et pour Eric Zemmour, \"chômeurs\" et \"immigrés\" .",
+          "motsCommuns": [
+            "heures",
+            "travail"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen",
+            "bruno-retailleau"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Sur les réseaux sociaux, la sécurité est le deuxième thème privilégié de Bruno Retailleau avec 19,2 % de ses contenus, et de Marine Le Pen (18,1 %).",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "307e3cc121e80d17c78c22b1",
+      "titre": "L'Assemblée adopte en première lecture une majoration des pensions alimentaires en cas de non-respect du droit de visite",
+      "url": "https://www.franceinfo.fr/societe/l-assemblee-adopte-en-premiere-lecture-une-majoration-des-pensions-alimentaires-en-cas-de-non-respect-du-droit-de-visite_8309763.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/l-assemblee-adopte-en-premiere-lecture-une-majoration-des-pensions-alimentaires-en-cas-de-non-respect-du-droit-de-visite_8309763.html",
+      "publication": "Tue, 01 Dec 2026 17:56:17 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9013,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "0de128ea3ea0aa1ef1be8063",
+      "titre": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner organisé entre les candidats du centre et de la droite à la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+      "publication": "Tue, 01 Dec 2026 17:44:43 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 14891,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Dans le courant de la journée de mardi, Edouard Philippe s'est exprimé sur ses réseaux sociaux pour se défendre d'être à l'origine du blocage de la situation.",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "56fe0ae448e7ef502bb0d9cd",
+      "titre": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html",
+      "publication": "Tue, 01 Dec 2026 17:08:33 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 13571,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5b63dbe6de9c3286cfe78f66",
+      "titre": "Le Premier ministre, Sébastien Lecornu, assure que le droit de vote à 16 ans est un \"débat noble\"",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-sebastien-lecornu-estime-que-le-droit-de-vote-a-16-ans-est-un-debat-noble_8309658.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-sebastien-lecornu-estime-que-le-droit-de-vote-a-16-ans-est-un-debat-noble_8309658.html",
+      "publication": "Tue, 01 Dec 2026 16:31:23 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8784,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3880ae0bab67c0c930c8fa3c",
+      "titre": "Robert Ménard condamné à un an d’inéligibilité pour avoir refusé de célébrer un mariage",
+      "url": "https://www.franceinfo.fr/politique/robert-menard/robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8309619.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/robert-menard/robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8309619.html",
+      "publication": "Tue, 01 Dec 2026 15:10:56 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7125,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "a1187fcbb66899bc61556db3",
+      "titre": "Marine Le Pen participera à un événement organisé par le parti d'extrême droite de Giorgia Meloni",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen-participera-a-un-evenement-organise-par-le-parti-d-extreme-droite-de-giorgia-meloni_8309481.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/marine-le-pen-participera-a-un-evenement-organise-par-le-parti-d-extreme-droite-de-giorgia-meloni_8309481.html",
+      "publication": "Tue, 01 Dec 2026 13:29:42 +0100",
+      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8233,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
       "modificationPositions": false
     },
     {
@@ -18617,16 +19223,16 @@
     }
   ],
   "statistiques": {
-    "documents": 875,
-    "textesLus": 869,
+    "documents": 893,
+    "textesLus": 886,
     "pdfLus": 0,
-    "passagesCandidats": 223,
+    "passagesCandidats": 238,
     "nouveauxExamines": 18,
     "echecsParCause": {
+      "http_403": 4,
       "document_trop_volumineux": 1,
       "http_404": 1,
-      "reseau_TimeoutError": 1,
-      "http_403": 3
+      "reseau_TimeoutError": 1
     }
   },
   "publicationAutomatiquePositions": false

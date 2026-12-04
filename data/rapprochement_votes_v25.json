@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-03T09:03:27+00:00",
+  "generatedAt": "2026-12-04T15:58:24+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "1b3ccde3761ff7dc8403cdb15e4f29207b3ea007f0c96e60f27574f6f36d7ec6",
+  "votesArchiveSha256": "ebd9ded6d67a8e849ef3447136689312396bf59a949bf627808a7f13c8442a97",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -175,7 +175,7 @@
         {
           "date": "2026-11-30",
           "numero": "10181",
-          "titre": "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "titre": "l'ensemble de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
           "vote": "pour",
           "acteurRef": "PA722190"
         },
@@ -331,13 +331,174 @@
         "PA722142"
       ],
       "decompte": {
-        "pour": 2,
-        "contre": 1,
+        "pour": 7,
+        "contre": 19,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-03",
+          "numero": "10335",
+          "titre": "l'amendement n° 60 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10334",
+          "titre": "l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10333",
+          "titre": "le sous-amendement n° 200 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10332",
+          "titre": "le sous-amendement n° 196 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10331",
+          "titre": "le sous-amendement n° 198 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10330",
+          "titre": "le sous-amendement n° 197 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10329",
+          "titre": "l'amendement n° 2 (rect.) de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10328",
+          "titre": "l'amendement n° 101 de Mme Mette à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10327",
+          "titre": "l'amendement n° 1 de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10326",
+          "titre": "l'amendement n° 13 de Mme Panonacle à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10325",
+          "titre": "l'amendement n° 52 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10324",
+          "titre": "l'amendement n° 50 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10323",
+          "titre": "l'amendement n° 51 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10322",
+          "titre": "l'amendement n° 33 de M. Tonussi à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10321",
+          "titre": "l'amendement n° 49 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10320",
+          "titre": "l'amendement n° 48 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10319",
+          "titre": "l'amendement n° 46 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10318",
+          "titre": "l'amendement n° 45 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10317",
+          "titre": "l'amendement n° 43 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10316",
+          "titre": "l'amendement n° 7 de Mme Corneloup et les amendements identiques suivants de suppression de l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10288",
+          "titre": "l'ensemble de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10287",
+          "titre": "l'ensemble de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10286",
+          "titre": "la proposition de résolution visant à faire reconnaître l'origine professionnelle du cancer du sein (article 34-1 de la Constitution).",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
         {
           "date": "2026-11-24",
           "numero": "10102",
@@ -512,13 +673,27 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 102,
-        "contre": 99,
-        "abstention": 12,
+        "pour": 95,
+        "contre": 85,
+        "abstention": 11,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-03",
+          "numero": "10288",
+          "titre": "l'ensemble de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10287",
+          "titre": "l'ensemble de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-11-25",
           "numero": "10109",
@@ -1841,174 +2016,6 @@
           "titre": "le sous-amendement n° 69 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
           "vote": "contre",
           "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9142",
-          "titre": "l'amendement n° 3945 de M. Sansu après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9141",
-          "titre": "l'amendement n° 2617 de M. Coquerel après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9139",
-          "titre": "l'amendement n° 1396 de M. Midy après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9138",
-          "titre": "l'amendement n° 2923 de Mme Mercier après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9136",
-          "titre": "l'amendement n° 2620 de Mme Feld après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9135",
-          "titre": "l'amendement n° 2630 de M. Coquerel après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9134",
-          "titre": "l'amendement n° 49 de Mme Sas après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9133",
-          "titre": "l'amendement n° 2144 de M. Bilongo après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9132",
-          "titre": "l'amendement n° 1372 de M. Midy après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9131",
-          "titre": "l'amendement n° 2633 de M. Midy après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9130",
-          "titre": "l'amendement n° 1382 de M. Midy après l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9123",
-          "titre": "l'amendement n° 69 de M. Grenon et les amendements identiques suivants de suppression de l'article 15 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9122",
-          "titre": "l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "abstention",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9121",
-          "titre": "l'amendement n° 2305 (rect.) de M. Fugit à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9117",
-          "titre": "l'amendement n° 2508 de M. Coquerel à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9116",
-          "titre": "l'amendement n° 2547 de Mme Violland à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9115",
-          "titre": "l'amendement n° 70 de M. Dufosset à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9114",
-          "titre": "l'amendement n° 1486 de M. Loubet à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9113",
-          "titre": "l'amendement n° 407 de M. Liger et les amendements identiques suivants à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9112",
-          "titre": "l'amendement n° 522 de M. Ciotti et l'amendement identique suivant à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9111",
-          "titre": "l'amendement n° 783 de M. Lhardit à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9110",
-          "titre": "l'amendement n° 3883 de Mme Olivia Grégoire à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-27",
-          "numero": "9109",
-          "titre": "l'amendement n° 1481 de M. Loubet à l'article 9 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9097",
-          "titre": "la deuxième partie du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA842271"
         }
       ]
     },
@@ -2062,17 +2069,542 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 286,
-        "contre": 264,
-        "abstention": 61,
+        "pour": 298,
+        "contre": 318,
+        "abstention": 60,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
         {
+          "date": "2026-12-04",
+          "numero": "10362",
+          "titre": "l'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10361",
+          "titre": "l'article 3 ter de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10360",
+          "titre": "l'article 3 bis A de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10359",
+          "titre": "l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10358",
+          "titre": "l'amendement n° 2 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10357",
+          "titre": "l'amendement n° 14 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10356",
+          "titre": "l'article 2 bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10355",
+          "titre": "l'article 2 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10354",
+          "titre": "l'article premier bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10353",
+          "titre": "l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10352",
+          "titre": "l'amendement n° 7 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10351",
+          "titre": "l'amendement n° 9 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-04",
+          "numero": "10350",
+          "titre": "l'amendement n° 5 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10348",
+          "titre": "l'amendement n° 72 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10347",
+          "titre": "l'amendement n° 70 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10346",
+          "titre": "l'amendement n° 71 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10345",
+          "titre": "l'amendement n° 15 de Mme Panonacle à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10344",
+          "titre": "l'amendement n° 68 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10343",
+          "titre": "l'amendement n° 67 de Mme Florence Goulet et l'amendement identique suivant à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10342",
+          "titre": "l'amendement n° 66 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10341",
+          "titre": "l'amendement n° 4 de M. Humbert à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10340",
+          "titre": "l'amendement n° 3 de M. Humbert à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10339",
+          "titre": "l'amendement n° 64 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10338",
+          "titre": "l'amendement n° 65 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10337",
+          "titre": "l'amendement n° 14 de Mme Panonacle et l'amendement identique suivant à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10336",
+          "titre": "l'amendement n° 61 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10335",
+          "titre": "l'amendement n° 60 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10334",
+          "titre": "l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10333",
+          "titre": "le sous-amendement n° 200 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10332",
+          "titre": "le sous-amendement n° 196 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10331",
+          "titre": "le sous-amendement n° 198 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10330",
+          "titre": "le sous-amendement n° 197 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10329",
+          "titre": "l'amendement n° 2 (rect.) de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10328",
+          "titre": "l'amendement n° 101 de Mme Mette à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10327",
+          "titre": "l'amendement n° 1 de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10326",
+          "titre": "l'amendement n° 13 de Mme Panonacle à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10325",
+          "titre": "l'amendement n° 52 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10324",
+          "titre": "l'amendement n° 50 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10323",
+          "titre": "l'amendement n° 51 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10322",
+          "titre": "l'amendement n° 33 de M. Tonussi à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10321",
+          "titre": "l'amendement n° 49 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10320",
+          "titre": "l'amendement n° 48 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10319",
+          "titre": "l'amendement n° 46 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10318",
+          "titre": "l'amendement n° 45 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10317",
+          "titre": "l'amendement n° 43 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10316",
+          "titre": "l'amendement n° 7 de Mme Corneloup et les amendements identiques suivants de suppression de l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10315",
+          "titre": "l'ensemble de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10314",
+          "titre": "l'amendement n° 37 de M. Michoux au titre de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10313",
+          "titre": "l'amendement n° 24 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10312",
+          "titre": "l'amendement n° 23 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10311",
+          "titre": "l'amendement n° 22 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10310",
+          "titre": "l'amendement n° 21 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10309",
+          "titre": "l'amendement n° 20 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10308",
+          "titre": "l'amendement n° 13 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10307",
+          "titre": "l'amendement n° 44 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10306",
+          "titre": "l'amendement n° 45 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10305",
+          "titre": "l'amendement n° 41 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10304",
+          "titre": "l'amendement n° 42 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10303",
+          "titre": "l'amendement n° 43 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10302",
+          "titre": "l'amendement n° 12 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10301",
+          "titre": "l'amendement n° 6 de M. Jordan et l'amendement identique suivant à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10300",
+          "titre": "l'amendement n° 14 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10299",
+          "titre": "l'amendement n° 63 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10298",
+          "titre": "l'amendement n° 58 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10297",
+          "titre": "l'amendement n° 60 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10296",
+          "titre": "l'amendement n° 19 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10295",
+          "titre": "l'amendement n° 40 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10294",
+          "titre": "l'amendement n° 15 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10293",
+          "titre": "le sous-amendement n° 75 de M. de Lépinau à l'amendement n° 7 de M. Tavernier à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10292",
+          "titre": "l'amendement n° 4 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10291",
+          "titre": "l'amendement n° 3 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10290",
+          "titre": "l'amendement n° 2 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10289",
+          "titre": "l'amendement n° 25 de M. Tavernier à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10287",
+          "titre": "l'ensemble de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-03",
+          "numero": "10286",
+          "titre": "la proposition de résolution visant à faire reconnaître l'origine professionnelle du cancer du sein (article 34-1 de la Constitution).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
           "date": "2026-12-02",
           "numero": "10285",
-          "titre": "l'ensemble de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+          "titre": "l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
@@ -2457,175 +2989,175 @@
         {
           "date": "2026-11-30",
           "numero": "10205",
-          "titre": "l'ensemble de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'ensemble de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10204",
-          "titre": "l'amendement n° 22 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 22 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10203",
-          "titre": "l'amendement n° 21 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 21 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10202",
-          "titre": "l'amendement n° 11 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 11 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10201",
-          "titre": "l'amendement n° 10 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 10 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10200",
-          "titre": "l'amendement n° 17 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 17 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10199",
-          "titre": "l'amendement n° 26 de M. Caron et l'amendement identique suivant à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 26 de M. Caron et l'amendement identique suivant à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10198",
-          "titre": "l'amendement n° 16 de M. Dufosset après l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 16 de M. Dufosset après l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "abstention",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10197",
-          "titre": "l'amendement n° 45 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 45 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle national (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10196",
-          "titre": "l'amendement n° 9 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 9 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "abstention",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10195",
-          "titre": "l'amendement n° 15 de Mme Soudais à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 15 de Mme Soudais à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "abstention",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10194",
-          "titre": "l'amendement n° 7 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 7 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10193",
-          "titre": "l'amendement n° 42 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 42 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10192",
-          "titre": "l'amendement n° 46 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 46 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "abstention",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10191",
-          "titre": "l'amendement n° 35 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 35 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "abstention",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10190",
-          "titre": "l'amendement n° 19 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 19 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10189",
-          "titre": "l'amendement n° 8 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 8 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10188",
-          "titre": "l'amendement n° 27 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 27 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10187",
-          "titre": "l'amendement n° 14 de Mme Stambach-Terrenoir à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 14 de Mme Stambach-Terrenoir à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "abstention",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10186",
-          "titre": "l'amendement n° 18 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 18 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10185",
-          "titre": "l'amendement n° 29 (rect.) de M. Vignon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 29 (rect.) de M. Vignon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10184",
-          "titre": "l'amendement n° 12 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 12 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "abstention",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10183",
-          "titre": "l'amendement n° 1 de M. Fait à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 1 de M. Fait à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10182",
-          "titre": "l'amendement n° 41 (rect.) de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+          "titre": "l'amendement n° 41 (rect.) de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
         {
           "date": "2026-11-30",
           "numero": "10181",
-          "titre": "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+          "titre": "l'ensemble de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
           "vote": "pour",
           "acteurRef": "PA1567"
         },
@@ -6275,76 +6807,6 @@
           "titre": "le sous-amendement n° 44 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9097",
-          "titre": "la deuxième partie du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9096",
-          "titre": "l'amendement n° 105 de Mme Runel et les amendements identiques suivants de suppression de l'article 19 et annexe du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9095",
-          "titre": "l'amendement n° 2787 de Mme Mélin après l'article 18 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9093",
-          "titre": "l'article 18 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "abstention",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9092",
-          "titre": "l'amendement n° 1644 de Mme Hamdane et l'amendements identique suivant à l'article 18 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "abstention",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9091",
-          "titre": "l'amendement n° 1471 de Mme Hamdane et l'amendement identique suivant après l'article 17 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9090",
-          "titre": "l'amendement n° 661 de M. Bénard et les amendements identiques suivants de suppression de l'article 17 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9089",
-          "titre": "l'amendement n° 104 de Mme Runel et les amendements identiques suivants de suppression de l'article 16 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9088",
-          "titre": "l'amendement n° 1461 de Mme Erodi après l'article 15 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-23",
-          "numero": "9087",
-          "titre": "l'amendement n° 3081 de M. Bazin après l'article 15 du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
         }
       ]
     },
@@ -6408,7 +6870,7 @@
         {
           "date": "2026-12-02",
           "numero": "10285",
-          "titre": "l'ensemble de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+          "titre": "l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
           "vote": "pour",
           "acteurRef": "PA642935"
         },
@@ -6922,5 +7384,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "8e3469f22dfadccb577254d165a6b742212b23c6fb6bf6514ccee95eefd0e488"
+  "actorsArchiveSha256": "46381e7b7f73bfad7a29f251971a133333a1d18330e379fefd9ee143cd049950"
 }
