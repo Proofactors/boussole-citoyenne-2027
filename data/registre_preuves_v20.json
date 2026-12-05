@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-04T15:58:00.062395+00:00",
+  "generatedAt": "2026-12-05T16:22:45.490740+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -5916,13 +5916,13 @@
       "url": "https://www.france24.com/fr/france/20261202-pma-l-assembl%C3%A9e-autorise-des-tests-sur-les-embryons-pour-%C3%A9viter-des-fausses-couches",
       "urlEffective": "https://www.france24.com/fr/france/20261202-pma-l-assembl%C3%A9e-autorise-des-tests-sur-les-embryons-pour-%C3%A9viter-des-fausses-couches",
       "publication": "Wed, 02 Dec 2026 12:37:34 GMT",
-      "analyseLe": "2026-12-04T15:58:00.062395+00:00",
-      "lecture": "indisponible",
-      "formatDetecte": "indisponible",
-      "motif": "http_403",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
       "versionDiagnostic": 23,
-      "nombreCaracteres": 0,
-      "tentatives": 1,
+      "nombreCaracteres": 7609,
+      "tentatives": 2,
       "passages": [],
       "modificationPositions": false
     },
@@ -11273,6 +11273,285 @@
       "modificationPositions": false
     },
     {
+      "id": "5852e0b3c15dff16a4a52aa4",
+      "titre": "Nicolas Sarkozy et François Hollande : deux ex inséparables",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/nicolas-sarkozy-et-francois-hollande-deux-ex-inseparables_8309472.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/nicolas-sarkozy/nicolas-sarkozy-et-francois-hollande-deux-ex-inseparables_8309472.html",
+      "publication": "Tue, 01 Dec 2026 13:05:45 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6816,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "199c5d4903e711a0212d57d8",
+      "titre": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
+      "url": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html",
+      "publication": "Tue, 01 Dec 2026 12:58:07 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 15152,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "renouvelables",
+          "theme": "ecologie",
+          "passageSource": "La sortie progressive du nucléaire met également d'accord les partis de Marine Tondelier et Jean-Luc Mélenchon.",
+          "motsCommuns": [
+            "nucleaire",
+            "sortie"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "adhesion-ukraine",
+          "theme": "europe",
+          "passageSource": "Marine Tondelier assure qu'il est \"fidèle à nos valeurs, notamment sur l'Ukraine et sur l'Union européenne\".",
+          "motsCommuns": [
+            "europeenne",
+            "ukraine",
+            "union"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "frexit",
+          "theme": "europe",
+          "passageSource": "Marine Tondelier assure qu'il est \"fidèle à nos valeurs, notamment sur l'Ukraine et sur l'Union européenne\".",
+          "motsCommuns": [
+            "europeenne",
+            "union"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "contribution-ue",
+          "theme": "europe",
+          "passageSource": "Marine Tondelier assure qu'il est \"fidèle à nos valeurs, notamment sur l'Ukraine et sur l'Union européenne\".",
+          "motsCommuns": [
+            "europeenne",
+            "union"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "a131424c293d1a5fe54a296e",
+      "titre": "Financement libyen : Jordan Bardella réagit à la condamnation de Nicolas Sarkozy",
+      "url": "https://www.franceinfo.fr/politique/financement-libyen-jordan-bardella-reagit_8309373.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/financement-libyen-jordan-bardella-reagit_8309373.html",
+      "publication": "Tue, 01 Dec 2026 12:00:20 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6955,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1737a0746cde3b9471ec488f",
+      "titre": "Financement libyen : Jordan Bardella réagit à la condamnation de Nicolas Sarkozy",
+      "url": "https://www.franceinfo.fr/politique/financement-libyen-jordan-bardella-reagit_8309373.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/financement-libyen-jordan-bardella-reagit_8309373.html",
+      "publication": "Tue, 01 Dec 2026 12:00:20 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6955,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "717a94cbcb5efaf7779f0e53",
+      "titre": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html",
+      "publication": "Tue, 01 Dec 2026 11:14:19 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9385,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "91fd52359cb817409d6cd57f",
+      "titre": "Financement libyen : \"Nicolas Sarkozy ne présente plus aucun risque de récidive\", affirme l'avocat Carbon de Seze",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/financement-libyen-nicolas-sarkozy-ne-presente-plus-aucun-risque-de-recidive-affirme-l-avocat-carbon-de-seze_8308263.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/nicolas-sarkozy/financement-libyen-nicolas-sarkozy-ne-presente-plus-aucun-risque-de-recidive-affirme-l-avocat-carbon-de-seze_8308263.html",
+      "publication": "Tue, 01 Dec 2026 10:41:41 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10528,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "e37e2ec5ebad60b4f7364126",
+      "titre": "Les informés du matin du mardi 01 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-mardi-01-decembre-2026_8285678.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-mardi-01-decembre-2026_8285678.html",
+      "publication": "Tue, 01 Dec 2026 10:29:35 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7493,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "troupes-ukraine",
+          "theme": "europe",
+          "passageSource": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
+          "motsCommuns": [
+            "accord",
+            "ukraine"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "d8fd8a3ef6b83e38337133f3",
+      "titre": "Jean-Luc Mélenchon \"a tout faux\" en matière de politique internationale, tacle Jean-Noël Barrot",
+      "url": "https://www.franceinfo.fr/politique/jean-luc-melenchon-a-tout-faux-en-matiere-de-politique-internationale-tacle-jean-noel-barrot_8308269.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jean-luc-melenchon-a-tout-faux-en-matiere-de-politique-internationale-tacle-jean-noel-barrot_8308269.html",
+      "publication": "Tue, 01 Dec 2026 10:23:13 +0100",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9915,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6846497ce45de6c263821a12",
+      "titre": "Fonctionnaires et salariés du privé à nouveau mobilisés pour de meilleurs salaires",
+      "url": "https://www.france24.com/fr/france/20261201-fonctionnaires-et-salari%C3%A9s-du-priv%C3%A9-se-mobilisent-pour-de-meilleurs-salaires",
+      "urlEffective": "https://www.france24.com/fr/france/20261201-fonctionnaires-et-salari%C3%A9s-du-priv%C3%A9-se-mobilisent-pour-de-meilleurs-salaires",
+      "publication": "Tue, 01 Dec 2026 10:21:32 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6555,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "9fc2da1e56d16f306ae4f56a",
+      "titre": "Procès d'Emilie König : l'ancienne jihadiste condamnée à 16 ans de réclusion",
+      "url": "https://www.france24.com/fr/france/20261201-proc%C3%A8s-d-emilie-k%C3%B6nig-l-ancienne-jihadiste-condamn%C3%A9e-%C3%A0-16-ans-de-r%C3%A9clusion",
+      "urlEffective": "https://www.france24.com/fr/france/20261201-proc%C3%A8s-d-emilie-k%C3%B6nig-l-ancienne-jihadiste-condamn%C3%A9e-%C3%A0-16-ans-de-r%C3%A9clusion",
+      "publication": "Tue, 01 Dec 2026 07:11:14 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 4343,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "972bfad13f20e8454cb47af1",
+      "titre": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
+      "url": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
+      "urlEffective": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
+      "publication": "Tue, 01 Dec 2026 00:17:26 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 5800,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
       "id": "b01304f3906e831bd68e0343",
       "titre": "Prix de la délégation aux droits des femmes du Sénat : Un palmarès qui reflète les travaux de la délégation en 2026",
       "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/29-10-2026/prix-de-la-delegation-aux-droits-des-femmes-du-senat-un-palmares-qui-reflete-les-travaux-de-la-delegation-en-2026.html",
@@ -11868,13 +12147,13 @@
       "url": "http://www.senat.fr/leg/pjl26-155.html",
       "urlEffective": "https://www.senat.fr/leg/pjl26-155.html",
       "publication": "Thu,19 Nov 2026 08:26:34 GMT",
-      "analyseLe": "2026-11-23T08:44:47.458444+00:00",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
       "lecture": "indisponible",
       "formatDetecte": "limite",
       "motif": "document_trop_volumineux",
       "versionDiagnostic": 23,
       "nombreCaracteres": 0,
-      "tentatives": 2,
+      "tentatives": 3,
       "passages": [],
       "modificationPositions": false
     },
@@ -11906,6 +12185,22 @@
       "motif": "http_officiel_converti_https",
       "versionDiagnostic": 23,
       "nombreCaracteres": 13117,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "df19cb0a039c7819da6b6424",
+      "titre": "Avenir du modèle démocratique à l'horizon 2050 - rapport d'information n° 770",
+      "url": "http://www.senat.fr/notice-rapport/2025/r25-770-notice.html",
+      "urlEffective": "https://www.senat.fr/notice-rapport/2025/r25-770-notice.html",
+      "publication": "Thu,18 Jun 2026 11:23:28 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 1322,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -12467,6 +12762,70 @@
       "versionDiagnostic": 23,
       "nombreCaracteres": 598,
       "tentatives": 2,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "d499859aa361e1fccf6fe543",
+      "titre": "Budget 2027 : Les moyens des politiques publiques et dispositions spéciales (seconde partie de la loi de finances) - rapport général n° 156 tome III",
+      "url": "http://www.senat.fr/rap/l26-156-3/l26-156-3.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-156-3/l26-156-3.html",
+      "publication": "Thu,03 Dec 2026 17:15:39 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2808,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6ee29d8604179a75957c52c3",
+      "titre": "Peines planchers pour les crimes et délits - texte N° 220",
+      "url": "http://www.senat.fr/leg/ppl26-220.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-220.html",
+      "publication": "Thu,03 Dec 2026 17:15:38 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 536,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1d0859d6b4dfff62f6de3c1e",
+      "titre": "Interdire la cession d'animaux de compagnie dans les foires - texte N° 215",
+      "url": "http://www.senat.fr/leg/ppl26-215.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-215.html",
+      "publication": "Thu,03 Dec 2026 17:15:38 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 539,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "118fd01f81a8e51839c00b31",
+      "titre": "Relance et décentralisation du logement - texte N° 228",
+      "url": "http://www.senat.fr/leg/pjl26-228.html",
+      "urlEffective": "https://www.senat.fr/leg/pjl26-228.html",
+      "publication": "Thu,03 Dec 2026 17:15:38 GMT",
+      "analyseLe": "2026-12-05T16:22:45.490740+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 540,
+      "tentatives": 1,
       "passages": [],
       "modificationPositions": false
     },
@@ -19223,16 +19582,16 @@
     }
   ],
   "statistiques": {
-    "documents": 893,
-    "textesLus": 886,
+    "documents": 909,
+    "textesLus": 903,
     "pdfLus": 0,
-    "passagesCandidats": 238,
+    "passagesCandidats": 243,
     "nouveauxExamines": 18,
     "echecsParCause": {
-      "http_403": 4,
       "document_trop_volumineux": 1,
       "http_404": 1,
-      "reseau_TimeoutError": 1
+      "reseau_TimeoutError": 1,
+      "http_403": 3
     }
   },
   "publicationAutomatiquePositions": false

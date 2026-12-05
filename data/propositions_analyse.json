@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:57:58.963686+00:00",
-  "total": 1693,
+  "generatedAt": "2026-12-05T16:22:44.246035+00:00",
+  "total": 1725,
   "statistiques": {
-    "a_examiner_en_priorite": 52,
-    "a_qualifier": 649,
-    "signal_non_qualifie": 992
+    "a_examiner_en_priorite": 53,
+    "a_qualifier": 665,
+    "signal_non_qualifie": 1007
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -20484,6 +20484,33 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "8b7ac4fa360cb760ea17762a",
+      "title": "Peines planchers pour les crimes et délits - rapport n° 219",
+      "url": "http://www.senat.fr/rap/l26-219/l26-219.html",
+      "sourcePublishedAt": "Sat,05 Dec 2026 02:03:46 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "peines-planchers",
+          "theme": "securite",
+          "keywords": [
+            "instaurer",
+            "peines",
+            "planchers"
+          ],
+          "keywordCount": 3
+        }
+      ],
+      "extraitsRSS": [
+        "Rapport n° 219 de Mme Jacqueline EUSTACHE-BRINIO, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur la proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers (2 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "f92c406d9d72af253b887ea7",
       "title": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2026 - rapport d'information n° 737",
       "url": "http://www.senat.fr/notice-rapport/2025/r25-737-notice.html",
@@ -23169,6 +23196,342 @@
       "extraitsRSS": [
         "Depuis la manifestation du 17 octobre et les scènes de chaos qui l’ont accompagnée, les forces de l’ordre recourent massivement aux drones et aux hélicoptères pour scruter les mouvements de foule depuis les airs.",
         "France 24 fait le point sur les règles qui encadrent l’usage de ces appareils de surveillance et les inquiétudes des défenseurs des libertés publiques."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6abfd13711e21d96b4e11173",
+      "title": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 17:22:39 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le tribun a aussi appelé à \"élargir la base électorale\" de La France insoumise, alors qu'il est menacé par le candidat de droite libérale David Lisnard pour une qualification au second tour."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "08cee19b2406193054a9b26b",
+      "title": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 17:18:28 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le tribun a aussi appelé à \"élargir la base électorale\" de La France insoumise, alors qu'il est menacé par le candidat de droite libérale David Lisnard pour une qualification au second tour."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e3be243f352410e07313f25c",
+      "title": "Quand Marine Le Pen est en visite à Rome, l'histoire n'est pas loin",
+      "url": "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-marine-le-pen-est-en-visite-a-rome-l-histoire-n-est-pas-loin_8293193.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 17:00:04 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Marine Le Pen se rend à Rome pour rencontrer Giorgia Meloni, et prononcer un discours à la fête de la jeunesse du parti de la Première ministre italienne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e132e867da0f2bca7c78b032",
+      "title": "La condamnation de Nicolas Sarkozy : fallait-il une édition spéciale ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-rendez-vous-du-mediateur/la-condamnation-de-nicolas-sarkozy-fallait-il-une-edition-speciale_8293172.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 17:00:03 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les auditeurs ont réagi à la couverture éditoriale du procès de Nicolas Sarkozy.",
+        "Pour leur répondre, Emmanuelle Daviet a invité Florent Guyotat, directeur adjoint de la rédaction de franceinfo."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ef2289508c4dfff02b8e9280",
+      "title": "La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes",
+      "url": "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 16:02:12 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Paris souhaite aussi renforcer le contrôle des déplacements au sein de l'espace Schengen des diplomates russes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b22dc9232dc01ad972ad1302",
+      "title": "Ce que l'on sait de l'enquête sur les frais de campagne du RN en 2022 et 2024, après la mise en examen de deux ex-proches de Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 15:40:24 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Frédéric Chatillon et Axel Loustau, figures emblématiques du GUD, un groupe d'extrême droite dissous, sont poursuivis pour détournements de fonds publics en bande organisée."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6e511b0d711c4b98b44b5b99",
+      "title": "Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\" et d'être à la tête d'un \"mouvement ultralibéral\"",
+      "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 15:39:20 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard",
+        "dominique-de-villepin"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire de Cannes a réagi en présentant Dominique de Villepin comme un candidat \"jamais élu [qui] n'avait pas entendu ni la jeunesse dans la rue, ni les Français, en s'asseyant sur le résultat du référendum sur la Constitution européenne\", lorsqu'il a été nommé Premier ministre en 2005."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "03fbd667ebd036aa16a81a6c",
+      "title": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 14:48:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "bruno-retailleau"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le quotidien affirme que le député insoumis a échangé des messages avec les militants antifascistes mis en cause dans la mort de Quentin Deranque quelques heures après les violences à l'origine de son décès."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "82334eda2b2dd75f1630217a",
+      "title": "Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan",
+      "url": "https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 10:55:33 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Un important dispositif de sécurité a été déployé dans la ville pour la tenue de cet événement, auquel des manifestants entendent s'opposer, avec un risque élevé de tensions une semaine après les incidents à Biarritz."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1268a62e9e4fdb88d90a9e50",
+      "title": "\"Il ne faut surtout pas interdire\" les banquets du Canon français, selon Bruno Retailleau",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 10:32:39 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "bruno-retailleau"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-fiscalite-05",
+          "theme": "fiscalite",
+          "keywords": [
+            "davantage",
+            "revenu"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Invité politique de \"La Matinale\" du 5 décembre sur franceinfo, Bruno Retailleau, candidat LR à la présidentielle 2027, est revenu sur les polémiques liées aux banquets du Canon français.",
+        "Selon lui, il faut davantage condamner la violence des opposants."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fc7dc7dc60f4af0412499ab6",
+      "title": "\"Je pense que ce sera moi \" : Bruno Retailleau se voit comme l'unique candidat de la droite à la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/je-pense-que-ce-sera-moi-bruno-retailleau-se-voit-comme-l-unique-candidat-de-la-droite-a-la-presidentielle_8315943.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 10:02:19 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "bruno-retailleau"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Je pense que ce sera moi'.",
+        "Invité de franceinfo ce 5 décembre, Bruno Retailleau, candidat LR à l'élection présidentielle, s'est dit favorable à ce qu'il y ait un candidat unique à droite."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "246de047f1395a286bb7ff0f",
+      "title": "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-dans-les-yvelines-banquets-du-canon-francais-campagne-presidentielle-de-raphael-glucksmann-le-8h30-franceinfo-de-yannick-jadot_8293184.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 10:01:20 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le sénateur de Paris, soutien de Raphaël Glucksmann, était l'invité de franceinfo samedi.",
+        "Il répondait aux questions de Camille Girerd et Benjamin Recouvreur."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8142f07ffa7b4ed090470601",
+      "title": "Une élue d'opposition PS de Clichy-la-Garenne hospitalisée après une agression",
+      "url": "https://www.franceinfo.fr/politique/ps/une-elue-d-opposition-ps-de-clichy-la-garenne-hospitalisee-apres-une-agression_8315904.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 09:44:55 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En conflit ouvert avec le maire de droite Rémi Muzeau, cette élue locale a été hospitalisée après une agression devant son domicile."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d856f7fdfa0b9d4ece3d4678",
+      "title": "François Hollande \"sème un peu de confusion à gauche\" dans la campagne présidentielle, déplore Yannick Jadot, soutien de Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 09:36:04 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat PS-Place publique sera en meeting dimanche à Paris.",
+        "Un de ses soutiens, le sénateur de Paris Yannick Jadot, regrette la confusion entretenue par François Hollande, à cinq mois du second tour de l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7fc85aa21555a9cab61a8222",
+      "title": "Mélenchon au Havre, Glucksmann à Paris : un duel à distance entre les deux figures de la gauche",
+      "url": "https://www.france24.com/fr/france/20261205-m%C3%A9lenchon-au-havre-glucksmann-%C3%A0-paris-un-duel-%C3%A0-distance-entre-les-deux-figures-de-la-gauche",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 09:31:33 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jean-Luc Mélenchon lance samedi au Havre un gros week-end de meetings à gauche, qui comprendra notamment le premier rassemblement de Raphaël Glucksmann, dimanche à Paris.",
+        "Le candidat issu de la primaire sociale-démocrate va tenter de donner de la visibilité à son projet alors que le leader de La France insoumise le dépasse largement dans les sondages."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d5df4a342cbc9d62b9a50d66",
+      "title": "Bruno Retailleau saisit le Conseil constitutionnel au sujet des dates de la présidentielle, dont le second tour est fixé au lendemain du 1er-Mai",
+      "url": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 09:12:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "bruno-retailleau"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat des Républicains conteste les dates retenues par le gouvernement avec un second tour fixé au lendemain des manifestations du 1er mai."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3c09826e39a42216bc87237d",
+      "title": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+      "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 07:00:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les deux candidats de gauche les mieux placés dans les sondages en vue de l'élection présidentielle de 2027 sont en meeting, le premier samedi au Havre, le second dimanche à Paris."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bfdd3b6d5d8732e8a022aa3f",
+      "title": "\"Je reste déterminé\" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 05 Dec 2026 07:00:22 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat LR continue de sillonner la France pour parler de son programme, alors que beaucoup d'élus de son parti espèrent un rapprochement avec le maire de Cannes."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -28908,6 +29271,97 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "74e6fe53362080f68a1fa923",
+      "title": "Nationalisation d'ArcelorMittal France - rapport n° 216",
+      "url": "http://www.senat.fr/rap/l26-216/l26-216.html",
+      "sourcePublishedAt": "Fri,04 Dec 2026 18:53:19 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Arnaud BAZIN, fait au nom de la commission des finances, sur la proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France (2 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2e30f63233207e7b50bdca09",
+      "title": "Présence de distributeurs automatiques de billets dans les communes - rapport n° 206",
+      "url": "http://www.senat.fr/rap/l26-206/l26-206.html",
+      "sourcePublishedAt": "Fri,04 Dec 2026 18:28:33 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Michel CANÉVET, fait au nom de la commission des finances, sur la proposition de loi relative à la présence de distributeurs automatiques de billets dans les communes (1er décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "abdc5acb58dfbc989aa8f151",
+      "title": "Budget 2027 : Défense : Soutien de la politique de la défense - avis n° 158 tome VI",
+      "url": "http://www.senat.fr/rap/a26-158-6/a26-158-6.html",
+      "sourcePublishedAt": "Fri,04 Dec 2026 18:18:55 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Avis n° 158 tome VI de MM.",
+        "Pierre MÉDEVIELLE et Frank GILETTI, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Défense : Soutien de la politique de la défense (19 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "df4298698b6c615490808444",
+      "title": "Faciliter et accélérer la reconstruction après un sinistre de grande ampleur - texte N° 237",
+      "url": "http://www.senat.fr/leg/ppl26-237.html",
+      "sourcePublishedAt": "Fri,04 Dec 2026 18:18:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à faciliter et à accélérer la reconstruction des habitations, des bâtiments professionnels et des équipements publics à la suite d'un sinistre de grande ampleur : texte N° 237 de Mme Edwige DIAZ et plusieurs de ses collègues, déposé au Sénat le 3 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c0d43ee126396ec8acfa67bc",
+      "title": "Pension alimentaire - rapport n° 203",
+      "url": "http://www.senat.fr/rap/l26-203/l26-203.html",
+      "sourcePublishedAt": "Fri,04 Dec 2026 18:18:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 203 de Mme Christine LAVARDE, fait au nom de la commission des finances, sur la proposition de loi relative à la charge fiscale de la pension alimentaire (1er décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "acf213eb11378d0f139bbd46",
       "title": "Budget 2027 : Défense : Environnement et prospective de la politique de défense - avis n° 158 tome IV",
       "url": "http://www.senat.fr/rap/a26-158-4/a26-158-4.html",
@@ -33867,6 +34321,135 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "4a9532cd581384c03b987aab",
+      "title": "Jordan Bardella bloqué par des manifestants en Guadeloupe",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-bloque-par-des-manifestants-en-guadeloupe_8315400.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 22:18:34 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En déplacement en Guadeloupe, Jordan Bardella a vu son convoi bloqué pendant près de 45 minutes par des manifestants, jeudi 3 décembre.",
+        "Après des échauffourées devant les locaux de Guadeloupe La 1ère, le président du RN envisage de porter plainte."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ff1138e5f249374b9b665dba",
+      "title": "Glucksmann en meeting, Hollande en embuscade",
+      "url": "https://www.franceinfo.fr/elections/glucksmann-en-meeting-hollande-en-embuscade_8315301.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 22:00:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat du Parti socialiste à la présidentielle tiendra son premier meeting dimanche 6 décembre, à Paris.",
+        "Une prestation qui sera observée de près par François Hollande...",
+        "On en parle dans le 12e épisode du podcast \"On/Off\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6cb5fb16e86a54435b4c7f66",
+      "title": "REPORTAGE. \"C'est un sujet qui a un impact tellement fort\" : un collectif réclame une convention citoyenne sur l'IA",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-c-est-un-sujet-qui-a-un-impact-tellement-fort-un-collectif-reclame-une-convention-citoyenne-sur-l-ia_8315292.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 21:32:05 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que cinq candidats à la présidentielle ont débattu de l'IA à Paris ce vendredi, le collectif \"IA : réveillons-nous\", soutenu par le mathématicien Cédric Villani, notamment, demande que les citoyens définissent eux-mêmes les réglementations."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "496998f435fbe6a6b9e9c3c5",
+      "title": "Hommage national aux victimes de l'attentat raciste de Trappes : le maire Ali Rabeh déplore la présence d'élus du RN",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-maire-ali-rabeh-deplore-la-presence-d-elus-du-rn_8315364.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 21:16:11 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Un hommage national a été rendu ce vendredi 4 décembre dans la cour des Invalides aux victimes de l'attentat raciste de Trappes, dont Pengo Bossio Wangi, tué par l'assaillant."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7cebe59f0ddf90f826ea67da",
+      "title": "Marie-Christine Saragosse : \"la start-up France 24 est devenue une grande chaîne référente\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261204-marie-christine-saragosse-la-start-up-france-24-est-devenue-une-grande-cha%C3%AEne-r%C3%A9f%C3%A9rente",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 20:02:04 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "France 24 fête déjà ses 20 ans!",
+        "20 ans d'information internationale, de reportages, de documentaires.",
+        "20 ans pour une rédaction multilingue qui, forte de ses 60 nationalités, s'efforce d'éclairer sur le chaos du monde avec nuance, rigueur et indépendance."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "172ac29bb99e1cb1b9368880",
+      "title": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+      "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 18:48:45 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "expulsion-condamnes",
+          "theme": "immigration",
+          "keywords": [
+            "expulse",
+            "expulsion"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le militant suédois anticapitaliste et propalestinien Andreas Malm, figure majeure de l'écologie radicale, a été expulsé de France vers la Suède vendredi, après son interpellation la veille à Paris, où il était invité à une rencontre organisée par l'université Paris 1 Panthéon-Sorbonne.",
+        "Le ministre de l'Intérieur a justifié cette expulsion en invoquant les propos polémiques d'Andreas Malm sur le 7-Octobre, estimant qu'il représentait \"une atteinte aux intérêts de la France.\""
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f57170b5f60f72aa3498c7de",
+      "title": "Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-dernier-souvenir-situation-en-france-soeur-pengo-bossio-wangi-prend-parole-france-24",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 17:46:26 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Ritsia Brou, la soeur de Pengo Bossio Wangi, victime de l'attentat raciste de Trappes, était l'invitée de Nabia Makhloufi dans Autour du Monde.",
+        "Elle s'est remémoré son dernier souvenir avec son frère et a exprimé sa crainte quant à la situation actuelle en France."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "c3d4350f7545014f80be4155",
       "title": "DIRECT. Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
       "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
@@ -33914,6 +34497,22 @@
       "extraitsRSS": [
         "Dans la perspective de l'élection présidentielle de 2027, à travers des interviews et des débats, Benjamin Duhamel interroge celles et ceux qui participent aux choix proposés aux Français pour l’avenir du pays.",
         "Le 6 décembre 2026, il reçoit Édouard Philippe, candidat Horizons à l’élection présidentielle et maire du Havre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2614858b496d117769834d53",
+      "title": "Attentat raciste à Trappes : la soeur de Pengo Bossio Wangi témoigne",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-%C3%A0-trappes-la-soeur-de-pengo-bossio-wangi-t%C3%A9moigne",
+      "sourcePublishedAt": "Fri, 04 Dec 2026 16:32:14 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Ritsia Brou, soeur de Pengo Bossio Wangi, est avec nous."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
