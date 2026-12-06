@@ -1,6 +1,6 @@
 {
   "schemaVersion": 22,
-  "genereLe": "2026-12-05T16:23:13.058416+00:00",
+  "genereLe": "2026-12-06T16:23:35.424165+00:00",
   "avertissement": "Résumé RSS et scrutin sont des signaux documentaires, pas des preuves suffisantes pour attribuer un soutien ou une opposition.",
   "documents": [
     {
@@ -15314,6 +15314,146 @@
       "utilisableCommePreuvePolitique": false
     },
     {
+      "id": "06bb974c98872ff9527b0598",
+      "titre": "Renforcer les interdictions de détenir un animal et garantir leur contrôle - texte N° 208",
+      "url": "http://www.senat.fr/leg/ppl26-208.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-208.html",
+      "publication": "Thu,03 Dec 2026 17:15:38 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 568,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national : texte N° 208 transmis au Sénat le 1er décembre 2026",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "442369168f8cc29771312c4f",
+      "titre": "Favoriser le travail en journée dans les marchés publics de nettoyage - texte N° 209",
+      "url": "http://www.senat.fr/leg/ppl26-209.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-209.html",
+      "publication": "Thu,03 Dec 2026 17:15:38 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 569,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Proposition de loi visant à favoriser le travail en journée et à réduire le fractionnement des horaires dans les marchés publics de nettoyage des locaux : texte N° 209 transmis au Sénat le 1er décembre 2026",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "d028f2b2394b3f4abc89db05",
+      "titre": "Maison de l'Amérique latine : non à la disparition du lieu qui incarne 80 ans d'amitié entre la France et l'Amérique latine !",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/03-12-2026/maison-de-lamerique-latine-non-a-la-disparition-du-lieu-qui-incarne-80-ans-damitie-entre-la-france-et-lamerique-latine.html",
+      "urlEffective": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/03-12-2026/maison-de-lamerique-latine-non-a-la-disparition-du-lieu-qui-incarne-80-ans-damitie-entre-la-france-et-lamerique-latine.html",
+      "publication": "Thu,03 Dec 2026 15:39:00 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2478,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Communiqué de presse du 03/12/2026",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "465cc7e62a96bc2b542fe9fa",
+      "titre": "Financement de la sécurité sociale pour 2027 - rapport n° 194",
+      "url": "http://www.senat.fr/rap/l26-194/l26-194.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-194/l26-194.html",
+      "publication": "Thu,03 Dec 2026 11:18:42 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 24000,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Rapport n° 194 de MM. Olivier HENNO, rapporteur général et Thibault BAZIN, rapporteur général, fait au nom de la commission mixte paritaire, sur le projet de loi de financement de la sécurité sociale pour 2027 (26 novembre 2026)",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "ba1f113c13f56fa344968fea",
+      "titre": "Budget 2027 : Cinéma - avis n° 161 tome IV",
+      "url": "http://www.senat.fr/rap/a26-161-43/a26-161-43.html",
+      "urlEffective": "https://www.senat.fr/rap/a26-161-43/a26-161-43.html",
+      "publication": "Thu,03 Dec 2026 09:50:24 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2274,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Avis n° 161 tome IV de M. Laurent LAFON, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur le projet de loi de finances pour 2027 : Cinéma (19 novembre 2026)",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "7d17ceaabd0119ed15c850a9",
+      "titre": "Diverses dispositions relatives au secteur nucléaire - texte de la commission N° 224",
+      "url": "http://www.senat.fr/leg/pjl26-224.html",
+      "urlEffective": "https://www.senat.fr/leg/pjl26-224.html",
+      "publication": "Thu,03 Dec 2026 09:27:47 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 564,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Projet de loi portant diverses dispositions relatives au secteur nucléaire : texte de la commission N° 224 déposé le 2 décembre 2026",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "444adf152189501eda33495c",
+      "titre": "Nationalisation d'ArcelorMittal France - texte N° 217",
+      "url": "http://www.senat.fr/leg/ppl26-217.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-217.html",
+      "publication": "Thu,03 Dec 2026 02:03:39 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 532,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France : texte N° 217 résultat des travaux de la commission le 2 décembre 2026",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
       "id": "c6690901777521ad05218cd8",
       "titre": "Edouard Philippe placé sous le statut de témoin assisté dans une affaire de détournement de fonds publics, son avocat salue une \"décision favorable\"",
       "url": "https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-place-sous-le-statut-de-temoin-assiste-dans-une-affaire-de-detournement-de-fonds-publics-son-avocat-salue-une-decision-favorable_8259449.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -15973,6 +16113,435 @@
       "passages": [],
       "modificationPositions": false,
       "resumeRss": "L'Espagne est en deuil, après la catastrophe ferroviaire survenue mercredi 28 octobre. À un mois des législatives anticipées, Pedro Sánchez promet une enquête complète. Mais ce drame pourrait compliquer la campagne du chef du gouvernement sortant, déjà fragilisée, notamment par la crise du logement.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "21ce239e863f1d8d496dc741",
+      "titre": "\"C'est ma dernière campagne\", annonce le candidat de Reconquête à la présidentielle Eric Zemmour",
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html",
+      "publication": "Thu, 26 Nov 2026 22:55:56 +0100",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9877,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "L'entrée en lice du candidat d'extrême droite avait mis un terme à la possibilité que Sarah Knafo concoure à sa place, sa popularité l'ayant un temps fait apparaître comme la possible candidate de Reconquête à l'Elysée.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "0b22ad7e12853b9c03f0a4e5",
+      "titre": "À l'Institut du monde arabe, une soirée dédiée aux \"voix iraniennes\" perturbée par des monarchistes",
+      "url": "https://www.france24.com/fr/france/20261126-institut-monde-arabe-soir%C3%A9e-d%C3%A9di%C3%A9e-voix-iraniennes-perturb%C3%A9e-monarchistes-chah-pahlavi",
+      "urlEffective": "https://www.france24.com/fr/france/20261126-institut-monde-arabe-soir%C3%A9e-d%C3%A9di%C3%A9e-voix-iraniennes-perturb%C3%A9e-monarchistes-chah-pahlavi",
+      "publication": "Thu, 26 Nov 2026 21:08:23 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7330,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "Une soirée dédiée aux \"voix iraniennes\" organisée mercredi à l'Institut du monde arabe (IMA) à Paris a été perturbée par des militants pahlavistes, soutiens du fils du chah déchu en exil. Un signe de la fracture qui parcourt la diaspora iranienne en France.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "c47d0ae6e817b2aa4c27b971",
+      "titre": "L'Algérie accuse la France de \"maltraitances\" sur un agent consulaire détenu depuis 2025",
+      "url": "https://www.france24.com/fr/france/20261126-alg%C3%A9rie-accuse-france-maltraitances-agent-consulaire-d%C3%A9tenu-depuis-2025",
+      "urlEffective": "https://www.france24.com/fr/france/20261126-alg%C3%A9rie-accuse-france-maltraitances-agent-consulaire-d%C3%A9tenu-depuis-2025",
+      "publication": "Thu, 26 Nov 2026 20:34:36 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 5297,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "dissuasion-europeenne",
+          "theme": "europe",
+          "passageSource": "En quête de nouveaux alliés européens, Marine Le Pen à Rome pour rencontrer Giorgia Meloni",
+          "motsCommuns": [
+            "allies",
+            "europeens"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "extension-europe-08",
+          "theme": "europe",
+          "passageSource": "En quête de nouveaux alliés européens, Marine Le Pen à Rome pour rencontrer Giorgia Meloni",
+          "motsCommuns": [
+            "europeens",
+            "nouveaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "Le ministre algérien des Affaires étrangères, Ahmed Attaf, a accusé jeudi la France d'avoir maltraité un agent consulaire détenu depuis 2025 dans l'Hexagone et mis en examen dans le cadre de l'enlèvement de l'influenceur algérien Amir Boukhors. L'affaire avait aggravé les tensions diplomatiques déjà vives entre les deux pays et conduit à l'expulsion réciproque de diplomates et agents consulaires.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "47d55749cdee7217e51f9538",
+      "titre": "David Lisnard et sa position face au RN, propos de Teddy Riner sur l'Ukraine",
+      "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261126-david-lisnard-et-sa-position-face-au-rn-propos-de-teddy-riner-sur-l-ukraine",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/politique/20261126-david-lisnard-et-sa-position-face-au-rn-propos-de-teddy-riner-sur-l-ukraine",
+      "publication": "Thu, 26 Nov 2026 18:36:31 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3838,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "La présidentielle est dans cinq mois et un candidat monte dans les sondages : le maire de Cannes, David Lisnard. Est-il ambigu vis-à-vis de l'extrême droite comme l'accusent ses opposants ? Autre sujet : l'actualité à gauche, avec François Hollande qui avance ses pions, et la polémique créée par Teddy Riner et ses propos sur l'Ukraine. Il est aussi question des nouveaux éléments sur les écrits antisémites attribués à Jordan Bardella.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "c5e80d52cd7f74914deaa781",
+      "titre": "Bardella, Lavalette… la dédiabolisation du RN à l’épreuve des affaires d’antisémitisme",
+      "url": "https://www.france24.com/fr/france/20261126-france-jordan-bardella-laure-lavalette-dediabolisation-rassemblement-national-epreuve-affaires-antisemitisme",
+      "urlEffective": "https://www.france24.com/fr/france/20261126-france-jordan-bardella-laure-lavalette-dediabolisation-rassemblement-national-epreuve-affaires-antisemitisme",
+      "publication": "Thu, 26 Nov 2026 18:29:20 GMT",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10495,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false,
+      "resumeRss": "De nouvelles accusations sur les écrits antisémites de jeunesse de Jordan Bardella ont été publiées jeudi, quelques jours seulement après d’autres révélations concernant Laure Lavalette, porte-parole de Marine Le Pen. Même si ces accusations n’ont jusqu’ici pas eu d’impact sur les intentions de vote, elles replongent le Rassemblement national dans l’œil du cyclone.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "8437d065a27abcd40e4b67fe",
+      "titre": "\"Les associations devraient se taire ?\" : Emmaüs défend le droit à prendre position dans le débat public",
+      "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/les-associations-devraient-se-taire-emmaus-defend-le-droit-a-prendre-position-dans-le-debat-public_8278520.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/les-associations-devraient-se-taire-emmaus-defend-le-droit-a-prendre-position-dans-le-debat-public_8278520.html",
+      "publication": "Thu, 26 Nov 2026 18:28:15 +0100",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10300,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "Alors que Marine Le Pen menace de réduire les subventions publiques des associations qui prennent des positions politiques, Tarek Daher, délégué général d'Emmaüs et à la tête du Mouvement associatif, défend leur droit à s'exprimer dans le débat public. Il dénonce une \"attaque en règle\" contre le monde associatif et s'inquiète de l'autocensure de ses dirigeants.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "92a4430e7058ebe3400d3ade",
+      "titre": "\"La pensée anti-juifs obsédait Jordan Bardella\" : ce qu'il faut retenir des nouvelles révélations sur des écrits antisémites attribués au patron du Rassemblement national",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/la-pensee-anti-juifs-obsedait-jordan-bardella-ce-qu-il-faut-retenir-des-nouvelles-revelations-sur-des-ecrits-antisemites-attribues-au-patron-du-rassemblement-national_8300919.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jordan-bardella/la-pensee-anti-juifs-obsedait-jordan-bardella-ce-qu-il-faut-retenir-des-nouvelles-revelations-sur-des-ecrits-antisemites-attribues-au-patron-du-rassemblement-national_8300919.html",
+      "publication": "Thu, 26 Nov 2026 18:18:23 +0100",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 15230,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "Deux mois après les premières révélations de Mediapart, le site d'investigation et \"Le Monde\" publient de nouveaux messages antisémites attribués au leader d'extrême droite.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "25c45cb55857c39f437e214b",
+      "titre": "En Espagne, une journaliste visée par une procédure disciplinaire après s'être interrogée sur la place de l'extrême droite dans les médias publics",
+      "url": "https://www.franceinfo.fr/monde/espagne/en-espagne-une-journaliste-visee-par-une-procedure-disciplinaire-apres-s-etre-interrogee-sur-la-place-de-l-extreme-droite-dans-les-medias-publics_8301078.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/monde/espagne/en-espagne-une-journaliste-visee-par-une-procedure-disciplinaire-apres-s-etre-interrogee-sur-la-place-de-l-extreme-droite-dans-les-medias-publics_8301078.html",
+      "publication": "Thu, 26 Nov 2026 18:16:14 +0100",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12711,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "Silvia Intxaurrondo, journaliste sur la chaîne publique RTVE, risque une sanction de la part de l'organe chargé de superviser les élections. En cause, une séquence à l'antenne dans laquelle elle remet en question la présence du parti d'extrême droite Vox sur les plateaux de l'audiovisuel public.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "621205565de00e0703a6fca6",
+      "titre": "Benoît Payan s'interroge sur les casseurs du 17 octobre, arrêtés et relâchés",
+      "url": "https://www.franceinfo.fr/politique/benoit-payan-s-interroge-sur-les-casseurs-du-17-octobre-arretes-et-relaches_8301378.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/benoit-payan-s-interroge-sur-les-casseurs-du-17-octobre-arretes-et-relaches_8301378.html",
+      "publication": "Thu, 26 Nov 2026 18:10:40 +0100",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7172,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "Benoît Payan, le maire divers gauche de Marseille, ne comprend pas pourquoi pilleurs et casseurs, le 17 octobre, ont été relâchés. Pourtant pris en flagrant délit.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "581198897d9c6788729e140d",
+      "titre": "Congrès des maires de France : Sébastien Lecornu imite Jacques Chirac à la perfection",
+      "url": "https://www.franceinfo.fr/politique/congres-des-maires-de-france-sebastien-lecornu-imite-jacques-chirac-a-la-perfection_8301723.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/congres-des-maires-de-france-sebastien-lecornu-imite-jacques-chirac-a-la-perfection_8301723.html",
+      "publication": "Thu, 26 Nov 2026 17:25:32 +0100",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7059,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "Un talent inattendu. Le Premier ministre Sébastien Lecornu a surpris l’audience au Congrès des maires, jeudi 26 novembre, en effectuant une brève imitation de Jacques Chirac. Il évoquait la difficile simplification des normes, lors d’un débat avec Gérard Larcher et David Lisnard.",
+      "resumeRssDisponible": true,
+      "provenanceResume": "flux RSS non vérifié sur le document original",
+      "utilisableCommePreuvePolitique": false
+    },
+    {
+      "id": "6fdea55b9f6be1c8d7254b4f",
+      "titre": "Huit députés des Républicains annoncent leur soutien à David Lisnard plutôt que Bruno Retailleau pour la présidentielle 2027",
+      "url": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html",
+      "publication": "Thu, 26 Nov 2026 17:19:00 +0100",
+      "analyseLe": "2026-12-06T16:23:14.994132+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9244,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false,
+      "resumeRss": "\"Les parlementaires ont le devoir de ne pas rester inertes devant des postures politiques qui sont suicidaires\", affirment ces élus, sans nommer le candidat officiel de leur parti politique.",
       "resumeRssDisponible": true,
       "provenanceResume": "flux RSS non vérifié sur le document original",
       "utilisableCommePreuvePolitique": false
@@ -23218,13 +23787,13 @@
     }
   ],
   "statistiques": {
-    "documentsSuivis": 909,
-    "documentsLus": 903,
+    "documentsSuivis": 927,
+    "documentsLus": 921,
     "documentsSansTexteAvecResumeRss": 6,
     "documentsSansTexteNiResume": 0,
-    "passagesCandidats": 243,
+    "passagesCandidats": 253,
     "erreursParCause": {
-      "Texte intégral lu": 903,
+      "Texte intégral lu": 921,
       "document_trop_volumineux": 1,
       "http_404": 1,
       "reseau_TimeoutError": 1,

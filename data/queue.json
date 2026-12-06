@@ -28219,5 +28219,521 @@
     "review": null,
     "detectedAt": "2026-12-05T16:22:40.955282+00:00",
     "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "9577988ec311b2ea1974d492": {
+    "id": "9577988ec311b2ea1974d492",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+    "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 16:40:50 +0100",
+    "excerpt": "Le candidat du PCF à la présidentielle a tenu son premier grand meeting de campagne, dimanche, à Avion (Pas-de-Calais).",
+    "personalitiesSuggested": [
+      "fabien-roussel"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.220488+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "24f5044ecc6d77dde0f052ce": {
+    "id": "24f5044ecc6d77dde0f052ce",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+    "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 15:03:08 +0100",
+    "excerpt": "Dimanche, 187 parlementaires ont réclamé l'organisation d'un débat entre les quatre candidats de la droite et du centre d'ici la mi-janvier.",
+    "personalitiesSuggested": [
+      "edouard-philippe"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.222349+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "ef17c2e02acbb4f7a608f2cc": {
+    "id": "ef17c2e02acbb4f7a608f2cc",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "“Le bracelet électronique sera le symbole d’une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen” selon Andréa Kotarac, porte-parole du Rassemblement National",
+    "url": "https://www.franceinfo.fr/elections/le-bracelet-electronique-sera-le-symbole-d-une-obsession-qui-vise-a-freiner-la-dynamique-de-victoire-de-marine-le-pen-selon-andrea-kotarac-porte-parole-du-rassemblement-national_8317041.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 13:00:02 +0100",
+    "excerpt": "\"Marine Le Pen sera candidate\" à la présidentielle 2027, malgré le flou juridique autour de sa condamnation, affirme ce dimanche dans le 8.30 franceinfo Andréa Kotarac, le porte-parole du Rassemblement national et de la campagne de Marine Le Pen. Samedi soir sur LCI, la candidate du RN a expliqué qu'elle ne prendrait \"aucun risque\" qui \"mettrait en cause\" sa candidature à la présidentielle. Marine Le Pen a été condamnée en appel en juillet dernier à 15 mois d'inéligibilité, une durée déjà purgée, pour détournement de fonds publics au préjudice du Parlement européen. Mais elle a aussi été condamnée à trois ans de prison, dont un an ferme sous bracelet électronique. Son pourvoi en cassation suspend cette peine. Si cette décision devait être cassée, la candidate RN pourrait écoper du jugement de première instance selon l'analyse de certains magistrats, et être condamnée à sa première peine de cinq ans d'inéligibilité avec exécution immédiate.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.227597+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "d163a68862488b34eeb612cc": {
+    "id": "d163a68862488b34eeb612cc",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
+    "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 13:40:01 +0100",
+    "excerpt": "Mathieu Lefèvre juge également que La France insoumise devrait \"désavouer\" et \"exclure\" son député, après un article du \"Figaro\" sur des messages échangés entre ce dernier et des militants antifascistes mis en cause dans l'enquête sur la mort du militant d'extrême droite.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.229824+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "9a34442832f3033f44d8041f": {
+    "id": "9a34442832f3033f44d8041f",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon",
+    "url": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 10:40:21 +0100",
+    "excerpt": "Cette bannière ciblant les \"violeurs étrangers\" a été suspendue quelques secondes, samedi, sur la façade d'un immeuble du centre-ville de Lyon, en face de la mairie, en pleine Fête des Lumières.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.231875+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "92f908ca65855fe7b44a1d6a": {
+    "id": "92f908ca65855fe7b44a1d6a",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Campagne de Marine Le Pen, climat politique, rapprochement stratégique avec Giorgia Meloni... Le \"8h30 franceinfo\" d'Andréa Kotarac",
+    "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/campagne-de-marine-le-pen-climat-politique-rapprochement-strategique-avec-giorgia-meloni-le-8h30-franceinfo-d-andrea-kotarac_8272823.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 10:26:06 +0100",
+    "excerpt": "Le porte-parole de la campagne présidentielle de Marine Le Pen était l'invité de franceinfo dimanche. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.233755+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "eb2726d3598b2a3df9916aab": {
+    "id": "eb2726d3598b2a3df9916aab",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
+    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 10:34:07 +0100",
+    "excerpt": "L'ancien ministre Guillaume Kasbarian et le député néo-calédonien David Metzdorf annoncent, dans deux interviews, qu'ils vont soutenir le candidat de Nouvelle Energie plutôt que celui de leur famille politique.",
+    "personalitiesSuggested": [
+      "gabriel-attal",
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.235943+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "3f19933587925d4fb141fc93": {
+    "id": "3f19933587925d4fb141fc93",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Présidentielle 2027 : \"Je suis favorable à une primaire\" de la droite et du centre, annonce Marlène Schiappa",
+    "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 10:50:39 +0100",
+    "excerpt": "Invitée politique de \"La Matinale\" du dimanche 6 décembre sur franceinfo, Marlène Schiappa, conseillère de Paris, est revenue sur une éventuelle primaire entre les candidats de la droite et du centre. Elle entend même élargir le spectre jusqu'à Raphaël Glucksmann.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.238082+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "044e3206daea72bdcecf6f8a": {
+    "id": "044e3206daea72bdcecf6f8a",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
+    "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 08:23:03 +0100",
+    "excerpt": "Le ministre du Logement, Vincent Jeanbrun, souhaite que son texte, dans une impasse, soit adopté \"avant fin janvier\", et dit avoir proposé cette suppression dans un \"esprit de compromis\".",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "reseaux-15-ans",
+      "loi-sru",
+      "extension-societe-01"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.240175+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "7bcded49f75f7afc6a38b9cf": {
+    "id": "7bcded49f75f7afc6a38b9cf",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
+    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 17:18:33 +0100",
+    "excerpt": "Le candidat Place publique-Parti socialiste tient à la Villette, dans le 19e arrondissement parisien, son premier grand meeting de campagne.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.241947+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "687557908ce8be026d99a359": {
+    "id": "687557908ce8be026d99a359",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 08:30:35 +0100",
+    "excerpt": "Lors d'un meeting au Havre (Seine-Maritime) où il a encore galvanisé la foule, samedi 5 décembre, Jean-Luc Mélenchon n'a pas manqué l'occasion d'égratigner Édouard Philippe, maire de la ville, et David Lisnard, sur ses talons dans les sondages.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.244004+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "fc3a03cac016a82265a3a4bb": {
+    "id": "fc3a03cac016a82265a3a4bb",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "TEMOIGNAGES. \"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
+    "url": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 08:09:00 +0100",
+    "excerpt": "Lors de son meeting au Havre samedi, le candidat de La France insoumise a demandé à ses soutiens de se mettre \"en état d'alerte électorale\" avant Noël.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "vote-etrangers"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.245921+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "46ff6e75306f8b7ad50e11b1": {
+    "id": "46ff6e75306f8b7ad50e11b1",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent les candidats de la droite et du centre à débattre devant eux",
+    "url": "https://www.franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 10:01:45 +0100",
+    "excerpt": "\"Le temps d'une soirée, des parlementaires de chacun de nos groupes poseront leurs questions aux candidats, selon des règles identiques pour tous, sur les grands sujets qui engagent l'avenir du pays\", proposent ces élus de l'Assemblée nationale et du Sénat.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.248177+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "20afc51b067c469527bb4310": {
+    "id": "20afc51b067c469527bb4310",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+    "url": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 07:19:40 +0100",
+    "excerpt": "La candidate RN à la présidentielle se rend à Rome dimanche, pour un déjeuner et la fête du parti Fratelli d'Italia.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [
+      "adhesion-ukraine"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.249917+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "00ad69e413bcaebda42c464f": {
+    "id": "00ad69e413bcaebda42c464f",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques",
+    "url": "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 06:58:58 +0100",
+    "excerpt": "Après des années de relations plutôt distantes, les deux figures d'extrême droite s'affichent à nouveau ensemble, dimanche, lors d'un événement organisé par le parti de la dirigeante italienne. Elles entendent mettre en scène leurs convergences sur l'Europe et l'immigration, à l'approche des élections de 2027 dans les deux pays.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.252373+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "336293b3ad7aa1a84b86263e": {
+    "id": "336293b3ad7aa1a84b86263e",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
+    "url": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 06:58:26 +0100",
+    "excerpt": "Vainqueur de la primaire en octobre, l'eurodéputé de Place publique, en meeting à Paris dimanche, est officiellement soutenu par les socialistes dans son aventure présidentielle. Un retard à l'allumage est venu perturber cet attelage, alors que François Hollande reste en embuscade.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.254643+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "ddc38fce52eda27e39eb2437": {
+    "id": "ddc38fce52eda27e39eb2437",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Vote de confiance obligatoire, proportionnelle intégrale, suppression du 49.3... Yaël Braun-Pivet présente un projet de réforme institutionnelle pour un \"big bang démocratique\"",
+    "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vote-de-confiance-obligatoire-proportionnelle-integrale-suppression-du-49-3-yael-braun-pivet-presente-un-projet-de-reforme-institutionnelle-pour-un-big-bang-democratique_8316486.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 05 Dec 2026 20:14:20 +0100",
+    "excerpt": "\"Ce sont les leçons que je tire d'une décennie passée à l'Assemblée\", explique auprès du quotidien \"Ouest-France\" la présidente de l'Assemblée nationale, qui veut \"améliorer la pratique d'un pouvoir à bout de souffle\".",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-europe-04"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.256753+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "f9a6a99c134d892c0c4715f7": {
+    "id": "f9a6a99c134d892c0c4715f7",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Conspué et visé par des projectiles, Eric Zemmour écourte sa visite à Amiens",
+    "url": "https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 05 Dec 2026 19:51:40 +0100",
+    "excerpt": "En déplacement au marché de Noël d'Amiens samedi, le candidat Reconquête à la présidentielle, Eric Zemmour, a dû écourter sa visite, ciblé par des slogans hostiles et des jets d'oeufs. Protégé par les parapluies de son service d'ordre, il s'est réfugié dans la cathédrale. \"Trois interpellations ont été réalisées lors de ce déplacement\", rapporte la préfecture de la Somme, pour \"jet d'œuf, (...) violences et outrage à l'encontre de policiers et jet de farine sur son véhicule\".",
+    "personalitiesSuggested": [
+      "eric-zemmour"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.259723+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "61f14bd4745482a0334fcce0": {
+    "id": "61f14bd4745482a0334fcce0",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens",
+    "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 05 Dec 2026 19:18:02 +0100",
+    "excerpt": "Trois personnes ont été interpellées, alors que le candidat d'extrême droite à la présidentielle a été contraint d'écourter sa visite et de se réfugier dans la cathédrale Notre-Dame d'Amiens.",
+    "personalitiesSuggested": [
+      "eric-zemmour"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.261784+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "40ea112de7673835a933d2d7": {
+    "id": "40ea112de7673835a933d2d7",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
+    "url": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 05 Dec 2026 18:24:47 +0100",
+    "excerpt": "Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d'accord avec Les Ecologistes. De premiers mouvements qui en appellent d'autres d'ici au premier tour, veulent croire les soutiens du candidat LFI rencontrés à son meeting samedi.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "troupes-ukraine",
+      "extension-immigration-08",
+      "accord-1968"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.264280+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "494d0df045d571e7281391a6": {
+    "id": "494d0df045d571e7281391a6",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+    "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 15:03:08 +0100",
+    "excerpt": "Dimanche, 187 parlementaires ont réclamé l'organisation d'un débat entre les quatre candidats de la droite et du centre d'ici la mi-janvier.",
+    "personalitiesSuggested": [
+      "edouard-philippe"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.865313+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a5669a34f0e6bec22d7625c2": {
+    "id": "a5669a34f0e6bec22d7625c2",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
+    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 16:16:07 +0000",
+    "excerpt": "Le candidat Place publique-Parti socialiste tient à la Villette, dans le 19e arrondissement parisien, son premier grand meeting de campagne.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.867601+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "bdfa253696cb68481fd1225d": {
+    "id": "bdfa253696cb68481fd1225d",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "TEMOIGNAGES. \"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
+    "url": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 08:09:00 +0100",
+    "excerpt": "Lors de son meeting au Havre samedi, le candidat de La France insoumise a demandé à ses soutiens de se mettre \"en état d'alerte électorale\" avant Noël.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "vote-etrangers"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.870042+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "1bb69e3d4a46a38ee55ac825": {
+    "id": "1bb69e3d4a46a38ee55ac825",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent les candidats de la droite et du centre à débattre devant eux",
+    "url": "https://www.franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 10:01:45 +0100",
+    "excerpt": "\"Le temps d'une soirée, des parlementaires de chacun de nos groupes poseront leurs questions aux candidats, selon des règles identiques pour tous, sur les grands sujets qui engagent l'avenir du pays\", proposent ces élus de l'Assemblée nationale et du Sénat.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.872417+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "32e665900f327ee3a35796e0": {
+    "id": "32e665900f327ee3a35796e0",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques",
+    "url": "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 06:58:58 +0100",
+    "excerpt": "Après des années de relations plutôt distantes, les deux figures d'extrême droite s'affichent à nouveau ensemble, dimanche, lors d'un événement organisé par le parti de la dirigeante italienne. Elles entendent mettre en scène leurs convergences sur l'Europe et l'immigration, à l'approche des élections de 2027 dans les deux pays.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.874913+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "7ed8024550f7bb537560d2e6": {
+    "id": "7ed8024550f7bb537560d2e6",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
+    "url": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 06:58:26 +0100",
+    "excerpt": "Vainqueur de la primaire en octobre, l'eurodéputé de Place publique, en meeting à Paris dimanche, est officiellement soutenu par les socialistes dans son aventure présidentielle. Un retard à l'allumage est venu perturber cet attelage, alors que François Hollande reste en embuscade.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.877222+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "17bb2a3edceca759f7947b34": {
+    "id": "17bb2a3edceca759f7947b34",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens",
+    "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sat, 05 Dec 2026 19:18:02 +0100",
+    "excerpt": "Trois personnes ont été interpellées, alors que le candidat d'extrême droite à la présidentielle a été contraint d'écourter sa visite et de se réfugier dans la cathédrale Notre-Dame d'Amiens.",
+    "personalitiesSuggested": [
+      "eric-zemmour"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.879198+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "dce7f1bf0ccfc3ed97df093e": {
+    "id": "dce7f1bf0ccfc3ed97df093e",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
+    "url": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sat, 05 Dec 2026 18:24:47 +0100",
+    "excerpt": "Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d'accord avec Les Ecologistes. De premiers mouvements qui en appellent d'autres d'ici au premier tour, veulent croire les soutiens du candidat LFI rencontrés à son meeting samedi.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "troupes-ukraine",
+      "extension-immigration-08",
+      "accord-1968"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:07.881690+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "98dd74e3bce1bf3cb02f929d": {
+    "id": "98dd74e3bce1bf3cb02f929d",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+    "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 10:55:31 GMT",
+    "excerpt": "La Ville de Paris a annoncé dimanche que l'avenue Lamoricière allait être débaptisée et qu'elle prendrait le nom de Malik Oussekine. L'étudiant français d'origine algérienne avait été tué par des policiers il y a 40 ans, jour pour jour, en marge de manifestations.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:08.124761+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "2d232feba2e20c9440698c37": {
+    "id": "2d232feba2e20c9440698c37",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "\"Je serai un président démocrate\", promet Raphaël Glucksmann lors de son premier meeting",
+    "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
+    "sourcePublishedAt": "Sun, 06 Dec 2026 04:33:32 GMT",
+    "excerpt": "Raphaël Glucksmann a tenu, dimanche à Paris, son premier meeting, deux mois après avoir remporté la primaire de la gauche sociale-démocrate. Crédité de 10 à 12 % des intentions de vote, le patron de Place publique espère mobiliser les socialistes et relancer sa candidature.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-immigration-08"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:08.127486+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "93a14e9e24075710224df53e": {
+    "id": "93a14e9e24075710224df53e",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+    "url": "https://www.france24.com/fr/france/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
+    "sourcePublishedAt": "Sat, 05 Dec 2026 18:52:56 GMT",
+    "excerpt": "La France insoumise doit \"impérativement élargir\" sa \"base électorale\", qui lui permet \"pour l'instant (...) d'être au deuxième tour\", a prévenu samedi Jean-Luc Mélenchon lors d'un meeting au Havre. Le candidat insoumis est désormais talonné dans les sondages par David Lisnard, le maire de Cannes.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-06T16:23:08.129959+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "24.0",
   "source": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "archiveSha256": "2799164221012f02d447775fb866e852bd7f63aa3907a0ed8ae792c143750c1c",
-  "generatedAt": "2026-12-05T16:23:22+00:00",
+  "archiveSha256": "284e6e4a5539f538e95a22610db0c0020cc6a74d652c93203f72cd06887ffff5",
+  "generatedAt": "2026-12-06T16:23:43+00:00",
   "totalParsed": 10362,
   "invalid": 0,
   "scrutins": [
