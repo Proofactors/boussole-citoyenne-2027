@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-06T16:23:45+00:00",
+  "generatedAt": "2026-12-07T20:47:30+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "284e6e4a5539f538e95a22610db0c0020cc6a74d652c93203f72cd06887ffff5",
+  "votesArchiveSha256": "160ea1e754c6a5f44ead07920d8f4fd7f8f12e4bf5c58fa2cb0a55e1e7851098",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -15,13 +15,20 @@
         "PA720614"
       ],
       "decompte": {
-        "pour": 2,
+        "pour": 3,
         "contre": 1,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-07",
+          "numero": "10363",
+          "titre": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA720614"
+        },
         {
           "date": "2026-11-24",
           "numero": "10102",
@@ -81,13 +88,20 @@
         "PA722190"
       ],
       "decompte": {
-        "pour": 11,
+        "pour": 12,
         "contre": 10,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-07",
+          "numero": "10363",
+          "titre": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
         {
           "date": "2026-12-01",
           "numero": "10227",
@@ -675,11 +689,18 @@
       "decompte": {
         "pour": 95,
         "contre": 85,
-        "abstention": 11,
+        "abstention": 12,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-07",
+          "numero": "10363",
+          "titre": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
+          "vote": "abstention",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-03",
           "numero": "10288",
@@ -6900,11 +6921,18 @@
       "decompte": {
         "pour": 35,
         "contre": 27,
-        "abstention": 4,
+        "abstention": 5,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-07",
+          "numero": "10363",
+          "titre": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
+          "vote": "abstention",
+          "acteurRef": "PA609332"
+        },
         {
           "date": "2026-11-24",
           "numero": "10102",
@@ -7384,5 +7412,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "102ba9f6dce4e96a71b595efb1d224a5331cc3c233cca2748944a570a77c599a"
+  "actorsArchiveSha256": "b9a64bccd48096104b251874d0e1ab84efbacd1c40588c66cc783eacdda81797"
 }

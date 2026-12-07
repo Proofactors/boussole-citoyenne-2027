@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:23:12.190454+00:00",
-  "total": 1756,
+  "generatedAt": "2026-12-07T20:46:58.827112+00:00",
+  "total": 1790,
   "statistiques": {
-    "a_examiner_en_priorite": 54,
-    "a_qualifier": 686,
-    "signal_non_qualifie": 1016
+    "a_examiner_en_priorite": 55,
+    "a_qualifier": 705,
+    "signal_non_qualifie": 1030
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -19761,6 +19761,126 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "fcbbcda23809647b4a984eeb",
+      "title": "BrixHub : trois mises en examen dans l'enquête sur le moteur de recherche de données piratées",
+      "url": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+      "sourcePublishedAt": "Sun, 06 Dec 2026 23:00:31 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-04",
+          "theme": "societe",
+          "keywords": [
+            "donnees",
+            "personnelles"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le parquet de Paris a annoncé dimanche la mise en examen, fin novembre, de trois jeunes hommes, dont un placé en détention provisoire, dans l'enquête sur BrixHub, un moteur de recherche donnant accès à près de 10 milliards de données personnelles issues de fuites."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f0330ee0a60a038289d2d2c8",
+      "title": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
+      "sourcePublishedAt": "Sun, 06 Dec 2026 21:37:51 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"La République c'est nous\" : Raphaël Glucksmann a lancé dimanche à Paris sa campagne présidentielle lors de son premier grand meeting.",
+        "Le candidat y a défendu sa vision de la présidence – \"ni Dieu, ni César, ni tribun\" – pour convaincre les électeurs de refuser un \"second tour suicidaire\" entre RN et LFI.",
+        "Retrouvez son discours en intégralité."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a48703d179b57608dbbe1111",
+      "title": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
+      "url": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
+      "sourcePublishedAt": "Sun, 06 Dec 2026 18:48:34 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "fabien-roussel"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Fabien Roussel a lancé dimanche sa campagne présidentielle en terrain conquis à Avion, dans le bassin minier du Pas-de-Calais.",
+        "Accueilli par une foule en liesse, le candidat communiste a écarté toute alliance avec les Insoumis, malgré des sondages qui le créditent de moins de 2 % des intentions de vote."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7c90babd0ecfe18bd0a22d2d",
+      "title": "VIDEO. Raphaël Glucksmann promet, s'il est élu, de voter la proportionnelle aux législatives avant de dissoudre l'Assemblée nationale",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/video-s-il-est-elu-raphael-glucksmann-promet-l-instauration-de-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale_8317320.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Sun, 06 Dec 2026 17:56:48 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "proportionnelle",
+          "theme": "institutions",
+          "keywords": [
+            "legislatives",
+            "proportionnelle"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "troupes-ukraine",
+          "theme": "europe",
+          "keywords": [
+            "accord",
+            "ukraine"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Si la réforme qu'il souhaite est adoptée, \"plus personne ne vendra l'Ukraine et l'Europe pour des circonscriptions\", a-t-il lancé, dans une allusion à l'accord entre les écologistes et LFI, lors de son premier meeting de campagne, à Paris, dimanche."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "98d5c209dcfa4a6013c299a5",
+      "title": "Pour son premier grand meeting, Raphaël Glucksmann fait le plein et rassure son camp",
+      "url": "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp",
+      "sourcePublishedAt": "Sun, 06 Dec 2026 17:31:25 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À la peine dans les sondages depuis sa victoire à la primaire sociale-démocrate, largement distancé à gauche par Jean-Luc Mélenchon, Raphaël Glucksmann a rassuré son camp en réunissant 12 000 personnes dimanche après-midi à Paris pour son premier grand meeting de campagne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "7bcded49f75f7afc6a38b9cf",
       "title": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
       "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -24614,6 +24734,22 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "00175ed79af9c0eb9d0097cf",
+      "title": "Diverses dispositions relatives au secteur nucléaire - rapport n° 223",
+      "url": "http://www.senat.fr/rap/l26-223/l26-223.html",
+      "sourcePublishedAt": "Mon,07 Dec 2026 10:09:13 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Daniel GREMILLET, fait au nom de la commission des affaires économiques, sur le projet de loi portant diverses dispositions relatives au secteur nucléaire (2 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "a2fe028975805b106384fb38",
       "title": "Quelles valeurs en 2050 ? Synthèse des travaux - rapport d'information n° 851",
       "url": "http://www.senat.fr/notice-rapport/2025/r25-851-notice.html",
@@ -28092,6 +28228,564 @@
       "extraitsRSS": [
         "Après des semaines de manifestations dans tout le pays, le Premier ministre Sébastien Lecornu reçoit lundi à Matignon les partenaires sociaux et les dirigeants de la jeunesse venus exposer leurs revendications sociales.",
         "Il a promis de donner des \"réponses concrètes\" dans la foulée de ces discussions, notamment à propos de l'augmentation du Smic."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ddcf43c0ed6333dbcc9fd2bf",
+      "title": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
+      "url": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 21:34:15 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le président du Rassemblement national a affirmé que le parti trancherait \"dans les toutes prochaines heures\" sa position si Sébastien Lecornu utilisait le 49.3 pour faire adopter un texte budgétaire, mais a laissé entendre qu'il ne censurerait pas le gouvernement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f824f9c707428523c00dc8ef",
+      "title": "Sébastien Lecornu annonce une série de mesures pour répondre à la mobilisation dans les lycées et les universités",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/sebastien-lecornu-annonce-une-serie-de-mesures-pour-repondre-a-la-mobilisation-dans-les-lycees-et-les-universites_8318916.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 21:16:38 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-03",
+          "theme": "societe",
+          "keywords": [
+            "etudiants",
+            "universites"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Après près de trois mois de mobilisation, le Premier ministre, Sébastien Lecornu, a annoncé plusieurs mesures en faveur des lycéens et des étudiants, lundi 7 décembre.",
+        "Le plan du gouvernement prévoit notamment la création de places supplémentaires dans l'enseignement supérieur, une réforme des bourses étudiantes et le recrutement de nouveaux enseignants."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "00597d73235ae291dc0ddb93",
+      "title": "\"Glucksmann n'est pas parfait sauf qu'à chaque fois qu'on parle de lui, il y a un «mais »\" : Michel Hazanavicius, réalisateur",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/glucksmann-n-est-pas-parfait-sauf-qu-a-chaque-fois-qu-on-parle-de-lui-il-y-a-un-mais-michel-hazanavicius-realisateur_8318814.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 21:00:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le réalisateur Michel Hazanavicius est l'invité de l'émission \"C Ce Soir\" du 7 décembre 2026.",
+        "Il soutient depuis le début la candidature de Raphaël Glucksmann, qui est l’un de ses proches.",
+        "Et affirme qu'il existe toujours un \"mais\" dès qu'on parle de Raphaël Glucksmann ou même de Jean-Luc Mélenchon."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "60f49b26a26cf9ff69392fee",
+      "title": "Mairie de Cannes : des frais municipaux très élevés ?",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/mairie-de-cannes-des-frais-municipaux-tres-eleves_8318901.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 20:54:30 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard",
+        "dominique-de-villepin"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À travers un message posté sur X, Dominique de Villepin a pointé du doigt le bilan de David Lisnard à la tête de la mairie de Cannes en écrivant “Vous, à Cannes, vous avez des dépenses de personnel municipal parmi les plus hautes de France”.",
+        "Cette critique est-elle justifiée ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e0b189442435366323304af5",
+      "title": "BFMTV n'invitera plus LFI sur ses plateaux \"jusqu'à nouvel ordre\" après des critiques de Jean-Luc Mélenchon contre la chaîne",
+      "url": "https://www.franceinfo.fr/politique/melenchon/bfmtv-n-invitera-plus-lfi-sur-ses-plateaux-jusqu-a-nouvel-ordre-apres-des-critiques-de-jean-luc-melenchon-contre-la-chaine_8318832.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 19:37:27 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le directeur général de BFMTV a indiqué que les membres de LFI ne seraient plus invités sur la chaîne \"le temps de digérer\" des attaques formulées par le candidat de La France insoumise, lors de son meeting samedi au Havre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d7ffbe7349b8abe22af7f83f",
+      "title": "DIRECT. Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 19:14:25 +0000",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-03",
+          "theme": "societe",
+          "keywords": [
+            "etudiants",
+            "universites"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le gouvernement a détaillé plusieurs nouvelles mesures pour répondre à la mobilisation dans les lycées et les universités, sans que cela ne satisfasse l'ensemble des organisations étudiantes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "793d43d11b277736f2fbbd2b",
+      "title": "À Lyon, vif débat autour des pistes cyclables reconverties en axes routiers par la nouvelle Métropole",
+      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/a-lyon-vif-debat-autour-des-pistes-cyclables-reconverties-en-axes-routiers-par-la-nouvelle-metropole_8318511.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 18:36:31 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le débat entre pistes cyclables et axes routiers suscite parfois de vives tensions.",
+        "À Lyon (Rhône), la Métropole souhaite rouvrir certaines voies de vélos aux automobilistes.",
+        "La mairie s'y oppose et les cyclistes s'en inquiètent."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2bfe5125aaff85cb2b34940c",
+      "title": "Annonces de Sébastien Lecornu : vers la fin du mouvement lycéen ?",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/annonces-de-sebastien-lecornu-vers-la-fin-du-mouvement-lyceen_8318406.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 17:46:59 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le gouvernement va-t-il réussir à sortir de la crise lycéenne ?",
+        "Après des semaines de blocages et de manifestations, Sébastien Lecornu doit faire de nouvelles annonces lundi 7 décembre.",
+        "Quelles sont les pistes privilégiées ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "eb2d4a0534af419e385fab4c",
+      "title": "Interrogé sur un possible recours au 49.3 sur le budget 2027, Sébastien Lecornu affirme qu'il \"prendra\" sa responsabilité \"si personne au Parlement\" ne le fait",
+      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-si-personne-au-parlement-ne-veut-prendre-sa-responsabilite-s-il-faut-que-je-la-prenne-je-la-prendrai-avertit-sebastien-lecornu_8318526.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 17:08:14 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Des sources concordantes affirment à franceinfo que le Premier ministre envisage d'engager la responsabilité du gouvernement via le 49.3 dès mardi, pour faire adopter le projet de loi de financement de la Sécurité sociale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b2cbb0725dfacec105322b1c",
+      "title": "La Peep, association de parents d'élèves, estime que les annonces du gouvernement vont \"dans le bon sens\"",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-peep-association-de-parents-d-eleves-estime-que-les-annonces-du-gouvernement-vont-dans-le-bon-sens_8318574.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 17:07:14 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Les promesses qui sont faites sont des promesses qui excèdent de beaucoup l'espérance de vie du gouvernement\", nuance Emmanuel Garot, président de la fédération des parents d'élèves de l'enseignement public, lundi sur franceinfo.",
+        "Le Premier ministre a fait des annonces un peu plus tôt sur les lycéens et les étudiants."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0957ee7958769cac204c0e18",
+      "title": "Les nouveaux vitraux de Notre-Dame de Paris dévoilés en présence d'Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/les-nouveaux-vitraux-de-notre-dame-de-paris-devoiles-en-presence-d-emmanuel-macron_8318520.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 16:35:47 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Imaginés par l'artiste Claire Tabouret, les six nouveaux vitraux de la cathédrale de Notre-Dame de Paris ont été dévoilés, lundi 7 décembre.",
+        "Leur création, qui mêle techniques traditionnelles et art contemporain, avait suscité la polémique pendant plusieurs mois."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c8d581843ca7712f17a11cba",
+      "title": "Emmanuel Macron inaugure les nouveaux vitraux de Notre-Dame de Paris",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/emmanuel-macron-inaugure-les-nouveaux-vitraux-de-notre-dame-de-paris_8318517.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 16:11:38 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le président de la République s’est rendu lundi 7 décembre à la cathédrale Notre-Dame de Paris pour le dévoilement de six vitraux contemporains censés incarner la “renaissance” de cet édifice."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "78959c830d68b4c85a9a2fda",
+      "title": "Présidentielle : où est passée la gauche hors LFI ?",
+      "url": "https://www.franceinfo.fr/politique/presidentielle-ou-est-passee-la-gauche-hors-lfi_8318250.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 16:00:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Raphaël Glucksmann a réuni ses soutiens à Paris ce dimanche 6 décembre 2026 pour son premier grand meeting.",
+        "Entouré de plusieurs figures socialistes, le candidat en a profité pour tacler Jean-Luc Mélenchon et La France insoumise."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6b3c7d35e7b27451357f5099",
+      "title": "Places supplémentaires, boursiers : les annonces du gouvernement pour les lycéens et les étudiants",
+      "url": "https://www.france24.com/fr/france/20261207-places-suppl%C3%A9mentaires-boursiers-les-annonces-de-lecornu-pour-les-lyc%C3%A9ens-et-%C3%A9tudiants",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 15:41:28 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-03",
+          "theme": "societe",
+          "keywords": [
+            "etudiants",
+            "universites"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le Premier ministre Sébastien Lecornu a tenu, lundi, une conférence de presse à Matignon pour dévoiler \"des annonces importantes\" visant à répondre à la colère des lycéens et étudiants, mobilisés depuis fin septembre.",
+        "Parmi les mesures annoncées : le Premier ministre a promis un plan visant à soutenir 100 000 boursiers supplémentaires dans l'enseignement supérieur et 60 000 places supplémentaires pour les étudiants dans les universités."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "43dbf8630a9c7a501c273a85",
+      "title": "APPEL A TEMOIGNAGES. Présidentielle 2027 : posez vos questions à David Lisnard, invité de \"L'Heure de vérité\"",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/appel-a-temoignages-presidentielle-2027-posez-vos-questions-a-david-lisnard-invite-de-l-heure-de-verite_8318241.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 15:29:35 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire de Cannes, candidat du parti Nouvelle Energie à l'élection présidentielle, est l'invité de Caroline Roux jeudi soir sur France 2."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "85fe582042449d73c1c9ab53",
+      "title": "\"Les drama queens, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
+      "url": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 15:25:14 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La candidate du Rassemblement national à la présidentielle est revenue sur ses déclarations ciblant le média d'investigation dans la foulée des révélations sur Jordan Bardella.",
+        "Elle avait suggéré aux journalistes de Mediapart de porter un \"costard en Kevlar\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "070162f5a5bae73283a67629",
+      "title": "Bolloré giflé avant l'ouverture de son procès pour corruption en Afrique",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-bollor%C3%A9-gifl%C3%A9-avant-l-ouverture-de-son-proc%C3%A8s-pour-corruption-en-afrique",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 15:23:24 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Vincent Bolloré a été giflé lundi juste avant l'ouverture de son procès au tribunal de Paris.",
+        "Le milliardaire français est soupçonné d'avoir corrompu le président du Togo Faure Gnassingbé en échange de contrats portuaires il y a 15 ans."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "502be04336c0c70550a6d08c",
+      "title": "Pauvreté : une fatalité française ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261207-pauvret%C3%A9-une-fatalit%C3%A9-fran%C3%A7aise",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 14:48:32 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "keywords": [
+            "euros",
+            "millions"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Plus de 5,6 millions de Français vivent sous le seuil de pauvreté, soit 8,8 % de la population.",
+        "Cela signifie qu'ils vivent avec 1 114 euros par mois après prestations sociales.",
+        "En 20 ans, on compte 1,7 million de personnes supplémentaires sous le seuil de pauvreté, c est une hausse de 40 %."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d5bfc8036c662b818e7f5ba5",
+      "title": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 14:29:18 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le parti d'extrême droite, risque de devenir majoritaire au parlement régional de ce Land.",
+        "Après les différentes déclarations de membres de l'AfD, le milieu de la culture sait que leur majorité au parlement entraînera des coupes budgétaires importantes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "41bb36b7929f79fdfbc36d7a",
+      "title": "INTERVIEW. \"Beaucoup de choses vont encore se passer\" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ?",
+      "url": "https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 14:14:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Lundi, Ipsos a publié une deuxième enquête sur la campagne présidentielle dans \"Le Monde\".",
+        "Pour franceinfo, Stéphane Zumsteeg, directeur du département politique et opinions, est revenu sur les défis de la gauche pour ce début de campagne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4b216880a84f4d3b70c9ebfb",
+      "title": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 14:05:40 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Vos groupes seront brisés parce que nous ne permettrons pas à Vincent Bolloré de continuer ce qu'il est en train de faire\", a déclaré le candidat insoumis."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1ba3aa1b9fff2aa2555dbb30",
+      "title": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 14:05:40 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Vos groupes seront brisés parce que nous ne permettrons pas à Vincent Bolloré de continuer ce qu'il est en train de faire\", a déclaré le candidat insoumis."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "db5860d3559477f8c3374aa0",
+      "title": "Après son agression à Clichy-la-Garenne, l'élue Julie Martinez a pu sortir de l'hôpital mais reste arrêtée jusqu'au terme de sa grossesse",
+      "url": "https://www.franceinfo.fr/faits-divers/apres-son-agression-a-clichy-la-garenne-l-elue-julie-martinez-a-pu-sortir-de-l-hopital-mais-reste-arretee-jusqu-au-terme-de-sa-grossesse_8318331.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 13:31:11 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "renouvelables",
+          "theme": "ecologie",
+          "keywords": [
+            "sortir",
+            "terme"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "L'élue d'opposition socialiste à Clichy-la-Garenne (Hauts-de-Seine), a été agressée mercredi soir devant son domicile.",
+        "Un homme sera jugé en mars."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "353111d08b39cb8d70ac90b8",
+      "title": "ÉDITO. Présidentielle 2027 : tous gaullistes, ou presque",
+      "url": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 13:05:56 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "De Raphaël Glucksmann à Marine Le Pen, en passant par Édouard Philippe ou Bruno Retailleau, presque tous les candidats à la présidentielle veulent leur part d'héritage gaulliste.",
+        "Pourquoi le général De Gaulle reste-t-il une référence incontournable, près de 60 ans après son départ du pouvoir ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2e0c5e4d92913246c5239bb9",
+      "title": "ÉDITO. Présidentielle 2027 : tous gaullistes, ou presque",
+      "url": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 13:05:56 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "De Raphaël Glucksmann à Marine Le Pen, en passant par Édouard Philippe ou Bruno Retailleau, presque tous les candidats à la présidentielle veulent leur part d'héritage gaulliste.",
+        "Pourquoi le général De Gaulle reste-t-il une référence incontournable, près de 60 ans après son départ du pouvoir ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "15e8410d1fe301553045c8f0",
+      "title": "Présidentielle : Le Pen et Mélenchon revendiquent le droit à la critique dans un oral sur la presse",
+      "url": "https://www.france24.com/fr/france/20261207-pr%C3%A9sidentielle-le-pen-et-m%C3%A9lenchon-revendiquent-le-droit-%C3%A0-la-critique-dans-un-oral-sur-la-presse",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 11:27:32 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Sur fond d'attaques récurrentes contre les médias, huit candidats à la présidentielle ont passé, lundi, un grand oral sur leur rapport à la presse.",
+        "Parmi eux, les deux favoris dans les sondages, Marine Le Pen et Jean-Luc Mélenchon – dont les relations avec les médias sont tumultueuses –, ont exprimé leur droit à la critique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a1eda2288a9c84c577d1c202",
+      "title": "Le tueur en série Francis Heaulme est mort en détention à 67 ans",
+      "url": "https://www.france24.com/fr/france/20261207-tueur-en-s%C3%A9rie-francis-heaulme-est-mort-d%C3%A9tention-67-ans-homicides-perp%C3%A9tuit%C3%A9",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 09:57:18 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "expulsion-condamnes",
+          "theme": "immigration",
+          "keywords": [
+            "condamne",
+            "crime"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Surnommé \"le routard du crime\", le tueur en série Francis Heaulme, qui était incarcéré depuis 1992, est décédé à 67 ans dans la prison d'Ensisheim (Haut-Rhin).",
+        "Il avait été condamné pour onze homicides et devait encore comparaître pour un douzième."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "37cdde5fd0154e26a982f30d",
+      "title": "Vincent Bolloré giflé au tribunal, à l'ouverture de son procès",
+      "url": "https://www.france24.com/fr/france/20261207-le-milliardaire-fran%C3%A7ais-vincent-bollor%C3%A9-jug%C3%A9-%C3%A0-paris-pour-corruption-au-togo",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 05:43:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Vincent Bolloré a reçu une gifle dans l'enceinte du tribunal de Paris juste avant son procès.",
+        "À la tête de l'une des premières fortunes de France, le milliardaire de 74 ans est jugé depuis lundi.",
+        "Il est soupçonné d'avoir corrompu le président du Togo entre 2009 et 2011 en échange de contrats portuaires."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",

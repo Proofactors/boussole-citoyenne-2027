@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-06T16:23:14.994132+00:00",
+  "generatedAt": "2026-12-07T20:47:01.682581+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -13875,6 +13875,655 @@
       "modificationPositions": false
     },
     {
+      "id": "255ace459e391b7d416a9a8f",
+      "titre": "France : le procès de l'ancienne figure jihadiste Émilie König s'est ouvert",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-france-le-proc%C3%A8s-de-l-ancienne-figure-jihadiste-%C3%A9milie-k%C3%B6nig-s-est-ouvert",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261126-france-le-proc%C3%A8s-de-l-ancienne-figure-jihadiste-%C3%A9milie-k%C3%B6nig-s-est-ouvert",
+      "publication": "Thu, 26 Nov 2026 17:02:54 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2533,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "da3e214985ef12cfa4b6994f",
+      "titre": "Comment protéger ses enfants du racisme ? Des mères de Trappes témoignent",
+      "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier/20261126-comment-prot%C3%A9ger-ses-enfants-du-racisme-des-m%C3%A8res-de-trappes-t%C3%A9moignent",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier/20261126-comment-prot%C3%A9ger-ses-enfants-du-racisme-des-m%C3%A8res-de-trappes-t%C3%A9moignent",
+      "publication": "Thu, 26 Nov 2026 17:00:45 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 4718,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "0198be0ea73b5ac6d612175f",
+      "titre": "Un député du Loiret souhaite une enquête de l'Inspection générale de l'administration à l'encontre de l'ancien préfet Hugues Moutouh",
+      "url": "https://www.franceinfo.fr/politique/front-national/un-depute-du-loiret-souhaite-une-enquete-de-l-inspection-generale-de-l-administration-a-l-encontre-de-l-ancien-prefet-hugues-moutouh_8301591.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/front-national/un-depute-du-loiret-souhaite-une-enquete-de-l-inspection-generale-de-l-administration-a-l-encontre-de-l-ancien-prefet-hugues-moutouh_8301591.html",
+      "publication": "Thu, 26 Nov 2026 16:38:40 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9850,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "810dc163880f7f2d2a4aad05",
+      "titre": "Propos antisémites de Bardella : la candidat qualifie l'enquête de \"chasse à l'homme\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-de-bardella-la-candidat-qualifie-l-enqu%C3%AAte-de-chasse-%C3%A0-l-homme",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-de-bardella-la-candidat-qualifie-l-enqu%C3%AAte-de-chasse-%C3%A0-l-homme",
+      "publication": "Thu, 26 Nov 2026 16:37:54 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2216,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "0ffd70d828f93d2b5b322ace",
+      "titre": "Le froid tue plus que la chaleur en France : plus de 31 300 décès liés au froid en 2024",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-le-froid-tue-plus-que-la-chaleur-en-france-plus-de-31-300-d%C3%A9c%C3%A8s-li%C3%A9s-au-froid-en-2024",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261126-le-froid-tue-plus-que-la-chaleur-en-france-plus-de-31-300-d%C3%A9c%C3%A8s-li%C3%A9s-au-froid-en-2024",
+      "publication": "Thu, 26 Nov 2026 16:19:20 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2515,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "291921af34342e610baf0b60",
+      "titre": "Propos antisémites : Bardella tente se dit victime de \"persécution\" par \"certains médias\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-bardella-tente-se-dit-victime-de-pers%C3%A9cution-par-certains-m%C3%A9dias",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-bardella-tente-se-dit-victime-de-pers%C3%A9cution-par-certains-m%C3%A9dias",
+      "publication": "Thu, 26 Nov 2026 15:25:11 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2337,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "47b00bb0fbf860f83adfa55b",
+      "titre": "Propos antisémites : Jordan Bardella persiste à nier les accusations malgré les preuves",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-jordan-bardella-persiste-%C3%A0-nier-les-accusations-malgr%C3%A9-les-preuves",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-jordan-bardella-persiste-%C3%A0-nier-les-accusations-malgr%C3%A9-les-preuves",
+      "publication": "Thu, 26 Nov 2026 15:22:20 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2597,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "efdc3972cb793d664ccc2eb9",
+      "titre": "France : le candidat à la Présidentielle Teddy Riner fait polémique sur l'Ukraine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-congr%C3%A8s-des-maires-de-france-le-candidat-teddy-riner-fait-pol%C3%A9mique-sur-l-ukraine",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261126-congr%C3%A8s-des-maires-de-france-le-candidat-teddy-riner-fait-pol%C3%A9mique-sur-l-ukraine",
+      "publication": "Thu, 26 Nov 2026 15:10:16 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2442,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "f370a4a2b284d97199079ace",
+      "titre": "Présidentielle 2027 : David Lisnard réclame \"l'anonymat des parrainages\" pour \"enlever la pression sur les maires\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html",
+      "publication": "Thu, 26 Nov 2026 15:03:35 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8841,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\", insiste David Lisnard sur ICI.",
+          "motsCommuns": [
+            "doivent",
+            "elections",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "allocations-delinquants",
+          "theme": "securite",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\", insiste David Lisnard sur ICI.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "deserts-medicaux",
+          "theme": "societe",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\", insiste David Lisnard sur ICI.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\" , insiste David Lisnard.",
+          "motsCommuns": [
+            "doivent",
+            "elections",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "allocations-delinquants",
+          "theme": "securite",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\" , insiste David Lisnard.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "deserts-medicaux",
+          "theme": "societe",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\" , insiste David Lisnard.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "92b044c19ed45e73dcccf283",
+      "titre": "Présidentielle 2027 : David Lisnard réclame \"l'anonymat des parrainages\" pour \"enlever la pression sur les maires\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html",
+      "publication": "Thu, 26 Nov 2026 15:03:35 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8841,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\", insiste David Lisnard sur ICI.",
+          "motsCommuns": [
+            "doivent",
+            "elections",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "allocations-delinquants",
+          "theme": "securite",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\", insiste David Lisnard sur ICI.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "deserts-medicaux",
+          "theme": "societe",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\", insiste David Lisnard sur ICI.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\" , insiste David Lisnard.",
+          "motsCommuns": [
+            "doivent",
+            "elections",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "allocations-delinquants",
+          "theme": "securite",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\" , insiste David Lisnard.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "david-lisnard"
+          ],
+          "questionId": "deserts-medicaux",
+          "theme": "societe",
+          "passageSource": "\"On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections\" , insiste David Lisnard.",
+          "motsCommuns": [
+            "doivent",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "c42c7d6259894fbb9da4ffd8",
+      "titre": "De nouvelles preuves des messages antisémites attribués à Jordan Bardella dévoilées par Le Monde et Mediapart",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/de-nouvelles-preuves-des-messages-antisemites-attribues-a-jordan-bardella-devoilees-par-le-monde-et-mediapart_8301447.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/de-nouvelles-preuves-des-messages-antisemites-attribues-a-jordan-bardella-devoilees-par-le-monde-et-mediapart_8301447.html",
+      "publication": "Thu, 26 Nov 2026 14:52:04 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10927,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "b466604ded41193c88e008a9",
+      "titre": "ÉDITO. David Lisnard contre Édouard Philippe : est-ce la bataille \"du terrain\" contre les élites ?",
+      "url": "https://www.franceinfo.fr/elections/edito-david-lisnard-contre-edouard-philippe-est-ce-la-bataille-du-terrain-contre-les-elites_8301429.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/edito-david-lisnard-contre-edouard-philippe-est-ce-la-bataille-du-terrain-contre-les-elites_8301429.html",
+      "publication": "Thu, 26 Nov 2026 14:10:16 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6962,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6c0f51e58aa22c1573b4faae",
+      "titre": "ÉDITO. David Lisnard contre Édouard Philippe : est-ce la bataille \"du terrain\" contre les élites ?",
+      "url": "https://www.franceinfo.fr/elections/edito-david-lisnard-contre-edouard-philippe-est-ce-la-bataille-du-terrain-contre-les-elites_8301429.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/edito-david-lisnard-contre-edouard-philippe-est-ce-la-bataille-du-terrain-contre-les-elites_8301429.html",
+      "publication": "Thu, 26 Nov 2026 14:10:16 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6962,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "ce3ccd96387f2d89dc919849",
+      "titre": "Un ex-camarade de Jordan Bardella révèle de nouveaux propos antisémites",
+      "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/un-ex-camarade-de-jordan-bardella-revele-de-nouveaux-propos-antisemites_8301411.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/un-ex-camarade-de-jordan-bardella-revele-de-nouveaux-propos-antisemites_8301411.html",
+      "publication": "Thu, 26 Nov 2026 14:00:34 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7183,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "palestine",
+          "theme": "europe",
+          "passageSource": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+          "motsCommuns": [
+            "palestine",
+            "reconnaissance"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "eb5d053de46a2d84399304c5",
+      "titre": "Gérard Depardieu renvoyé en procès pour une partie des viols dont l'accuse Charlotte Arnould",
+      "url": "https://www.france24.com/fr/france/20261126-gerard-depardieu-renvoy%C3%A9-en-appel-pour-une-partie-des-viols-dont-il-est-accuse-par-charlotte-arnould",
+      "urlEffective": "https://www.france24.com/fr/france/20261126-gerard-depardieu-renvoy%C3%A9-en-appel-pour-une-partie-des-viols-dont-il-est-accuse-par-charlotte-arnould",
+      "publication": "Thu, 26 Nov 2026 13:46:59 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 5929,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5fa146e119473b42de1b4dac",
+      "titre": "Très critique de l'Allemagne, Jean-Luc Mélenchon se rend à Berlin pour présenter son livre",
+      "url": "https://www.france24.com/fr/france/20261126-malgr%C3%A9-sa-m%C3%A9fiance-envers-l-allemagne-m%C3%A9lenchon-se-rend-%C3%A0-berlin-pour-pr%C3%A9senter-son-livre",
+      "urlEffective": "https://www.france24.com/fr/france/20261126-malgr%C3%A9-sa-m%C3%A9fiance-envers-l-allemagne-m%C3%A9lenchon-se-rend-%C3%A0-berlin-pour-pr%C3%A9senter-son-livre",
+      "publication": "Thu, 26 Nov 2026 13:07:26 GMT",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8114,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "48ebd92811421026dc84719d",
+      "titre": "L'avocat de Jordan Bardella envisage de déposer un complément de plainte pour \"faux et usage de faux\" après de nouvelles révélations sur des propos antisémites",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/l-avocat-de-jordan-bardella-envisage-de-deposer-un-complement-de-plainte-pour-faux-et-usage-de-faux-apres-de-nouvelles-revelations-sur-des-propos-antisemites_8301303.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/l-avocat-de-jordan-bardella-envisage-de-deposer-un-complement-de-plainte-pour-faux-et-usage-de-faux-apres-de-nouvelles-revelations-sur-des-propos-antisemites_8301303.html",
+      "publication": "Thu, 26 Nov 2026 12:51:45 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8873,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5a27d30c26dbc40a4bee9312",
+      "titre": "Propos antisémites attribués à Jordan Bardella : il \"ne peut pas plaider l'erreur de jeunesse\", martèle le coauteur de l’enquête de Mediapart",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella-il-ne-peut-pas-plaider-l-erreur-de-jeunesse-martele-le-co-auteur-de-l-enquete-de-mediapart_8301168.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella-il-ne-peut-pas-plaider-l-erreur-de-jeunesse-martele-le-co-auteur-de-l-enquete-de-mediapart_8301168.html",
+      "publication": "Thu, 26 Nov 2026 12:33:56 +0100",
+      "analyseLe": "2026-12-07T20:47:01.682581+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9985,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
       "id": "ea1034d41d1e81858db3a9a2",
       "titre": "\"Ce qui nous a sauvés, ce sont les valeurs du fondateur de l'entreprise\" : 48 heures dans une conserverie qui fait recette",
       "url": "https://www.franceinfo.fr/economie/entreprises/ce-qui-nous-a-sauves-ce-sont-les-valeurs-du-fondateur-de-l-entreprise-48-heures-dans-une-conserverie-qui-fait-recette_8249704.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -20079,10 +20728,10 @@
     }
   ],
   "statistiques": {
-    "documents": 927,
-    "textesLus": 921,
+    "documents": 945,
+    "textesLus": 939,
     "pdfLus": 0,
-    "passagesCandidats": 253,
+    "passagesCandidats": 270,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,
