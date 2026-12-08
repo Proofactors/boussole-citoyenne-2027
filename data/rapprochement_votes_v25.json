@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-07T20:47:30+00:00",
+  "generatedAt": "2026-12-08T19:32:28+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "160ea1e754c6a5f44ead07920d8f4fd7f8f12e4bf5c58fa2cb0a55e1e7851098",
+  "votesArchiveSha256": "e3faa88764217db222f2c0c46942456d2e70097fdc0791aa1aa7f6d2f2955ed2",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -2090,13 +2090,139 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 298,
-        "contre": 318,
-        "abstention": 60,
+        "pour": 312,
+        "contre": 321,
+        "abstention": 61,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-07",
+          "numero": "10381",
+          "titre": "l'ensemble de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10380",
+          "titre": "l'article 12 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10379",
+          "titre": "l'article 11 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10378",
+          "titre": "l'article 11 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10377",
+          "titre": "l'article 10 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10376",
+          "titre": "l'article 9 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10375",
+          "titre": "l'article 8 ter de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10374",
+          "titre": "l'amendement n° 29 du Gouvernement de suppression de l'article 8 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10373",
+          "titre": "l'article 8 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10372",
+          "titre": "l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10371",
+          "titre": "l'amendement n° 23 de Mme Blanc à l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10370",
+          "titre": "l'amendement n° 1 de Mme Blanc et l'amendement identique suivant de rétablissement de l'article 6 (supprimé) de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10369",
+          "titre": "l'article 5 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10368",
+          "titre": "l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10367",
+          "titre": "l'amendement n° 22 de Mme Blanc à l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10366",
+          "titre": "l'article 3 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10365",
+          "titre": "l'article 2 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-07",
+          "numero": "10364",
+          "titre": "l'article premier de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
         {
           "date": "2026-12-04",
           "numero": "10362",
@@ -7412,5 +7538,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "b9a64bccd48096104b251874d0e1ab84efbacd1c40588c66cc783eacdda81797"
+  "actorsArchiveSha256": "636351d4d28229c7c47b3c851992279de5321cc59b255a7ac6713014f760b91a"
 }

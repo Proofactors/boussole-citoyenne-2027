@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:46:58.827112+00:00",
-  "total": 1790,
+  "generatedAt": "2026-12-08T19:31:59.547457+00:00",
+  "total": 1827,
   "statistiques": {
-    "a_examiner_en_priorite": 55,
-    "a_qualifier": 705,
-    "signal_non_qualifie": 1030
+    "a_examiner_en_priorite": 56,
+    "a_qualifier": 721,
+    "signal_non_qualifie": 1050
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -6186,6 +6186,169 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "ffdfc6a2b1d1bd9053edc9a1",
+      "title": "Mettre fin au devoir conjugal - rapport n° 197",
+      "url": "http://www.senat.fr/rap/l26-197/l26-197.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 17:31:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jean-Baptiste BLANC, sénateur et Mme Marie-Charlotte GARIN, députée, fait au nom de la commission mixte paritaire, sur la proposition de loi visant à mettre fin au devoir conjugal (26 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e2390c28d294f06e763de87d",
+      "title": "Prolonger le régime dérogatoire du cumul de l'AAH et de l'ASS - texte N° 239",
+      "url": "http://www.senat.fr/leg/ppl26-239.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 17:31:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à prolonger le régime dérogatoire autorisant le cumul de l'allocation aux adultes handicapés et de l'allocation de solidarité spécifique : texte N° 239 de M.",
+        "Philippe MOUILLER, déposé au Sénat le 4 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9becda57dd85054988e32bb1",
+      "title": "Reconstruction des territoires frappés par des sinistres de grande ampleur - texte N° 241",
+      "url": "http://www.senat.fr/leg/ppl26-241.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 17:31:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à accélérer la reconstruction des territoires frappés par des sinistres de grande ampleur : texte N° 241 de Mme Christine BOST, M.",
+        "Hervé GILLÉ, Mme Viviane ARTIGALAS, M.",
+        "Éric KERROUCHE et Mme Monique LUBIN, déposé au Sénat le 4 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cf9de38831c8c3fa0c7348cb",
+      "title": "Réparation des préjudices résultant de la traite et de l'esclavage - texte N° 232",
+      "url": "http://www.senat.fr/leg/ppl26-232.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 02:03:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage : texte N° 232 transmis au Sénat le 3 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "43c952543527153c3d6c64f0",
+      "title": "Fraudes en matière artistique - texte N° 240",
+      "url": "http://www.senat.fr/leg/ppl26-240.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 02:03:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique : texte N° 240 transmis au Sénat le 4 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "365293d8aa50422abb40d7ca",
+      "title": "Panier diversifié de denrées alimentaires favorables à la santé à prix coûtant - texte N° 238",
+      "url": "http://www.senat.fr/leg/ppl26-238.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 02:03:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant : texte N° 238 transmis au Sénat le 3 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2d8f520924fcead1b98018a0",
+      "title": "Créer un ordre national des audioprothésistes - texte N° 226",
+      "url": "http://www.senat.fr/leg/ppl26-226.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 02:03:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi créant un ordre national des audioprothésistes : texte N° 226 transmis au Sénat le 2 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1f747cd15266b266d115910d",
+      "title": "Diagnostic préimplantatoire des aneuploïdies et assistance à la procréation - texte N° 229",
+      "url": "http://www.senat.fr/leg/ppl26-229.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 02:03:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation : texte N° 229 transmis au Sénat le 3 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "16f61faf9a481ea9c93b0449",
+      "title": "Retrait-gonflement de l'argile - texte N° 235",
+      "url": "http://www.senat.fr/leg/ppl26-235.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 02:03:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile : texte N° 235 transmis au Sénat le 3 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "16388eb25a7af812df414ae1",
+      "title": "Protection des enfants - texte de la commission N° 234",
+      "url": "http://www.senat.fr/leg/pjl26-234.html",
+      "sourcePublishedAt": "Tue,08 Dec 2026 02:03:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Projet de loi relatif à la protection des enfants : texte de la commission N° 234 déposé le 3 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "e28be309d2b916afa3c63b85",
       "title": "Sécuriser le ciel de l'Ukraine en construisant un bouclier européen - texte N° 4",
       "url": "http://www.senat.fr/leg/ppr26-004.html",
@@ -9904,6 +10067,593 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Des champions de leur discipline ont déjà réussi à accéder au pouvoir, au Libéria, au Pakistan ou encore en Hongrie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3deb1f5a154300dc29056675",
+      "title": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 20:15:34 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "gabriel-attal"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Après le recours au 49.3 par Sébastien Lecornu sur le budget de la Sécurité sociale, le député du Rassemblement national des Vosges et porte-parole de la campagne de Marine Le Pen, Gaëtan Dussausaye, assure attendre le texte définitif avant de se prononcer sur les motions de censure, mardi 8 décembre, dans le \"Duel\" d'\"Avant le 20h\".",
+        "Face à lui, Jad Zahab, secrétaire national de Renaissance et porte-parole de Gabriel Attal, estime que le Premier ministre n'a pas d'autre choix que de faire des concessions en l'absence de majorité absolue à l'Assemblée."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cf6438045a3cf324771db924",
+      "title": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
+      "url": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 20:10:48 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "”Il faut sortir de l’hypocrisie” concernant l’immigration.",
+        "Raphaël Glucksmann, candidat PS/Place publique à la présidentielle, était l’invité de l’émission “La parole est à vous” sur France Télévisions, mardi 8 décembre.",
+        "Il répondait aux questions des Français à Cambrai (Hauts-de-France)."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5b9ed852a1bcd058aea15c76",
+      "title": "DIRECT. Budget de la Sécurité sociale : \"Ce gouvernement a fait le choix d'une rigueur extrême\", dénonce Olivier Faure après le recours au 49.3",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 19:03:05 +0000",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "olivier-faure"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les socialistes d'un côté et les insoumis, associés aux Ecologistes et aux communistes, de l'autre vont déposer chacun leur motion de censure après le déclenchement du 49.3 sur la première partie du budget de la Sécurité sociale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "945c7a2990cd15ad480103c3",
+      "title": "DIRECT. Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 18:51:16 +0000",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invité sur France 5, le candidat du parti Horizons a déploré que la France soit \"le seul pays en Europe incapable de descendre en dessous de 5% de déficit sur notre PIB\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4242a769dea9f11f8e07bfa0",
+      "title": "De l’intox russe à l’incident diplomatique, comment un faux verbatim d’Emmanuel Macron a circulé",
+      "url": "https://www.france24.com/fr/france/20261208-de-l-intox-russe-%C3%A0-l-incident-diplomatique-comment-un-faux-verbatim-d-emmanuel-macron-a-circul%C3%A9",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 18:50:46 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Une fausse transcription d’une prétendue conversation entre Emmanuel Macron et le premier ministre britannique Andy Burnham sur la guerre en Ukraine a été relayée par tout un réseau de propagande russe.",
+        "La rédaction des Observateurs de France 24 a pu analyser le mode opératoire de cette fausse nouvelle avec des experts en lutte contre la désinformation."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "94c2a3e5431901018f2454e1",
+      "title": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 18:43:48 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'élu insoumis du Vaucluse estime qu'il n'est \"responsable de rien\" dans la mort du militant d'extrême droite à Lyon, en février 2026.",
+        "Du centre à l'extrême droite, les appels à la démission se multiplient après plusieurs révélations sur ses échanges avec des militants antifascistes le soir de l'agression."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4789cd24402de70751c80526",
+      "title": "LFI veut construire 400 000 logements par an, dont 200 000 logements publics",
+      "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 18:32:30 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-ecologie-01",
+          "theme": "ecologie",
+          "keywords": [
+            "logements",
+            "publics",
+            "renovation"
+          ],
+          "keywordCount": 3
+        },
+        {
+          "questionId": "extension-societe-01",
+          "theme": "societe",
+          "keywords": [
+            "logement",
+            "publics"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Invité de franceinfo, le député LFI de Haute-Garonne François Piquemal a détaillé les propositions de son mouvement en matière de logement.",
+        "Il défend notamment l'accès à la propriété, la mobilisation des logements vacants et un vaste programme de rénovation."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8ead19f89e262d2322f2c382",
+      "title": "\"Les gens devraient se souvenir de notre passé\" : des manifestants bouleversés par la victoire régionale de l'extrême droite en Allemagne",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/les-gens-devraient-se-souvenir-de-notre-passe-des-manifestants-bouleverses-par-la-victoire-regionale-de-l-extreme-droite-en-allemagne_8320233.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 17:41:43 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Coup de tonnerre en Allemagne : Ulrich Siegmund, 36 ans, le candidat du parti d'extrême droite AfD, vient d'être élu à la tête du land de Saxe-Anhalt.",
+        "Un tournant historique depuis l'après-guerre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fa2894a7ccceed49834ec9d4",
+      "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+      "url": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 17:21:07 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner.",
+        "Le PS, de son côté, va déposer une motion de censure."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a760364c9acf22f85d17f3b4",
+      "title": "Sébastien Lecornu déclenche le 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale, les groupes de gauche vont déposer deux motions de censure",
+      "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 17:17:56 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le PS d'un côté, et LFI, associé aux écologistes et aux communistes, de l'autre, ont annoncé leur intention de déposer deux motions de censure après le recours à cet article de la Constitution par le Premier ministre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cc0bb9210f36bb876886a5f1",
+      "title": "\"L'heure de vérité\". Avec David Lisnard",
+      "url": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/l-heure-de-verite-avec-david-lisnard_8315673.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 16:13:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jeudi 10 décembre à 20h40 sur France 2, dans \"L'Heure de vérité\", Caroline Roux reçoit David Lisnard, candidat à l’élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "09ab0f092131004ff24ae90e",
+      "title": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
+      "url": "https://www.france24.com/fr/france/20261208-pr%C3%A9sidentielle-2027-peut-on-se-fier-%C3%A0-ia-pour-informer-programme-candidats-chatbot",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 13:27:07 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les robots conversationnels, comme ChatGPT ou Perplexity, sont de plus en plus utilisés par les Français pour s'informer et la tentation est forte de les interroger sur les programmes des candidats à l'élection présidentielle de 2027.",
+        "Mais plusieurs études soulignent des biais dans les réponses des chatbots."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "431db5e6182f28ee3ef0552f",
+      "title": "CARTE. Chinon, Nogent-sur-Seine... Emmanuel Macron dévoile les sites retenus pour accueillir huit nouveaux réacteurs nucléaires",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires_8319966.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 13:19:48 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "nucleaire",
+          "theme": "ecologie",
+          "keywords": [
+            "nouveaux",
+            "nucleaires",
+            "reacteurs"
+          ],
+          "keywordCount": 3
+        }
+      ],
+      "extraitsRSS": [
+        "Le président de la République a également annoncé avoir demandé à EDF d'envisager d'ici 2030 des réacteurs supplémentaires sur trois sites."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6b994ba5004fa95119b5d0ce",
+      "title": "ÉDITO. Pourquoi Jean-Luc Mélenchon et Marine Le Pen ciblent-ils autant les médias ?",
+      "url": "https://www.franceinfo.fr/elections/edito-pourquoi-jean-luc-melenchon-et-marine-le-pen-ciblent-ils-autant-les-medias_8320056.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 13:05:09 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Depuis le début de la campagne présidentielle, les médias et les journalistes sont régulièrement pris pour cible par les candidats.",
+        "Lundi encore, Marine Le Pen et Jean-Luc Mélenchon, deux des principales figures de cette campagne, s'en sont données à cœur joie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "951b50d64a319de50aaa007d",
+      "title": "Présidentielle 2027 : selon un sondage Odoxa, David Lisnard l'emporterait au second tour face à Marine Le Pen",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-un-sondage-odoxa-donne-david-lisnard-vainqueur-au-second-tour-face-a-marine-le-pen-le-premier-depuis-mars-a-donner-le-rn-potentiellement-perdant_8319396.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 12:38:11 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "C'est le premier sondage depuis mars à donner le Rassemblement national potentiellement perdant.",
+        "Encore faudrait-il que le maire de Cannes se qualifie pour le second tour."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d7d4677f753df613f41a4958",
+      "title": "Les milliardaires, l'État et Dieu : l'ère du \"capitalisme d'influence\" ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20261208-les-milliardaires-l-%C3%A9tat-et-dieu-l-%C3%A8re-du-capitalisme-d-influence",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 11:04:10 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les grands patrons sont souvent présentés comme les adversaires de l'État, sans lequel ils n'auraient pourtant pas bâti d'aussi belles fortunes.",
+        "Beaucoup se disent en revanche accompagnés par Dieu.",
+        "Quels rapports les milliardaires entretiennent-ils avec la religion et la puissance publique ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7587ed809ef207b8190b8e88",
+      "title": "Budget de la Sécurité sociale : \"Toutes les retraites seront indexées à 100%\" sur l'inflation en cas de 49.3 mais l'abattement sera plafonné à 1 000 euros, annonce le ministre du Travail",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-toutes-les-retraites-seront-indexees-a-100-sur-l-inflation-en-cas-de-49-3-mais-l-abattement-sera-plafonne-a-1-000-euros-annonce-le-ministre-du-travail_8319531.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 10:04:24 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "keywords": [
+            "retraites",
+            "travail"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-retraites-06",
+          "theme": "retraites",
+          "keywords": [
+            "retraite",
+            "retraites"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "pensions-indexation",
+          "theme": "retraites",
+          "keywords": [
+            "pensions",
+            "retraite"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "L'abattement fiscal sur les pensions de retraite est actuellement plafonné à 4 439 euros."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2c1f9ad92cef899eb3d506a3",
+      "title": "Budget de la sécu : Lecornu engage un 49.3, l'opposition de gauche dépose des motions de censure",
+      "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 09:47:49 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Premier ministre Sébastien Lecornu a dégainé, mardi après-midi, le premier 49.3 d'une longue série pour faire adopter avant Noël le projet de loi de financement de la Sécurité sociale (PLFSS), puis le projet de loi de finances (PLF).",
+        "Deux motions de censure ont été déposées : l'une par les socialistes, l'autre par La France insoumise, les Écologistes et les communistes réunis."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "be8d2ea8477bfd4c16fa6c78",
+      "title": "La France obtient de la Commission européenne le financement de son programme nucléaire",
+      "url": "https://www.france24.com/fr/france/20261208-co%C3%BBt-financement-prix-ce-que-contient-nouveau-programme-nucl%C3%A9aire-epr2-france",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 09:23:08 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "dissuasion-europeenne",
+          "theme": "europe",
+          "keywords": [
+            "europeenne",
+            "nucleaire"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "À l'issue d'un Conseil de politique nucléaire à l'Élysée mardi, Emmanuel Macron a annoncé avoir obtenu le feu vert de la Commission européenne pour le financement du nouveau programme nucléaire français, qui prévoit la construction de six réacteurs de type EPR2."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "52c7b629747d66e5c0e30592",
+      "title": "Rencontre entre Giorgia Meloni et Marine Le Pen : \"J'ouvre le réseau européen qui est le mien (...) pour multiplier justement les alliances possibles\", confie Marion Maréchal",
+      "url": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 09:10:29 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "contribution-ue",
+          "theme": "europe",
+          "keywords": [
+            "europeen",
+            "europeenne"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-europe-01",
+          "theme": "europe",
+          "keywords": [
+            "europeen",
+            "europeenne"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-europe-04",
+          "theme": "europe",
+          "keywords": [
+            "europeen",
+            "europeenne"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-travail-01",
+          "theme": "travail",
+          "keywords": [
+            "europeen",
+            "europeenne"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Marion Maréchal, députée européenne et présidente du parti Identité-Libertés (IDL), était l’invité des 4V sur France 2, mardi 8 décembre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "03ed611e6549650cf9c07eb4",
+      "title": "EDITO. Attaquer la presse est une vieille ficelle des politiques mais la violence verbale de Jean-Luc Mélenchon est inédite",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 08:22:17 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Depuis le début de la campagne présidentielle, médias et journalistes sont régulièrement pris pour cibles par les candidats à la présidentielle.",
+        "Lundi encore, les deux principaux, Marine Le Pen et Jean-Luc Mélenchon, s’en sont données à cœur joie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3b5603a8e67d0885d3ba40b5",
+      "title": "Le budget de la Sécurité sociale à nouveau étudié à l'Assemblée, avec la menace d'un recours au 49.3",
+      "url": "https://www.franceinfo.fr/economie/budget/le-budget-de-la-securite-sociale-a-nouveau-etudie-a-l-assemblee-avec-la-menace-d-un-recours-au-49-3_8319426.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 08:13:59 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-institutions-08",
+          "theme": "institutions",
+          "keywords": [
+            "depenses",
+            "financement"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-retraites-05",
+          "theme": "retraites",
+          "keywords": [
+            "financement",
+            "retraites"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Après un rejet en première lecture, les députés examinent une nouvelle fois le projet de loi de financement de la Sécurité sociale (PLFSS) mardi 8 décembre.",
+        "Le texte prévoit notamment des efforts sur les dépenses de santé et sur les retraités."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "33b637c3564f27f635e77abb",
+      "title": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 08:08:57 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La candidate du Rassemblement national pour l'élection présidentielle a promis qu'elle \"maintiendrait durant six mois\" l'aide financière à l'Ukraine si elle était élue présidente, mais qu'au-delà elle \"cesserait\" ce soutien."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6b5b84cba357e29678297986",
+      "title": "Vincent Bolloré affronte le procès pour corruption qu'il tente d'éviter depuis près d'une décennie",
+      "url": "https://www.france24.com/fr/france/20261208-vincent-bollore-affronte-le-proces-pour-corruption-qu-il-tente-d-%C3%A9viter-depuis-pres-une-decennie",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 06:03:33 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-institutions-08",
+          "theme": "institutions",
+          "keywords": [
+            "campagnes",
+            "electorales"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Soupçonné d'avoir financé les campagnes électorales des présidents togolais et guinéen en échange de la gestion très lucrative des ports de Lomé et Conakry, Vincent Bolloré comparaît à depuis lundi devant le tribunal correctionnel de Paris.",
+        "De l'ouverture de l'enquête à l'échec d'une procédure de \"plaider-coupable\", retour sur les grandes étapes d'une affaire aux multiples rebondissements."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9fea28b359a9dffa6d6a2f83",
+      "title": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+      "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 05:57:29 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "nucleaire",
+          "theme": "ecologie",
+          "keywords": [
+            "construire",
+            "nouveaux",
+            "nucleaires",
+            "reacteurs"
+          ],
+          "keywordCount": 4
+        }
+      ],
+      "extraitsRSS": [
+        "Emmanuel Macron doit annoncer la construction de huit nouveaux grands réacteurs nucléaires EPR.",
+        "L'occasion de se pencher sur les différents programmes présidentiels en matière d'énergie nucléaire."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -28228,6 +28978,40 @@
       "extraitsRSS": [
         "Après des semaines de manifestations dans tout le pays, le Premier ministre Sébastien Lecornu reçoit lundi à Matignon les partenaires sociaux et les dirigeants de la jeunesse venus exposer leurs revendications sociales.",
         "Il a promis de donner des \"réponses concrètes\" dans la foulée de ces discussions, notamment à propos de l'augmentation du Smic."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bdcc227fd1696ad06d7b2014",
+      "title": "Budget 2027 : \"Nous sommes conscients du risque que ferait courir la chute d'un gouvernement à quelques semaines du premier tour de l'élection présidentielle\", assure Jordan Bardella",
+      "url": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 22:27:36 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invité du \"20 Heures\" lundi 7 décembre, le président du Rassemblement national a confirmé que si son parti n'a pas encore tranché concernant la censure, il ne \"fera pas le choix du désordre\".",
+        "\"Evidemment, nous voterons contre ce budget\", a-t-il néanmoins précisé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3952fe8ee16e032e908b4402",
+      "title": "Mort de Quentin Deranque : \"L'Assemblée nationale, ce n'est pas un squat pour les nostalgiques de la bagarre\", affirme l'eurodéputée LR Céline Imart à propos de Raphaël Arnault",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-l-assemblee-nationale-ce-n-est-pas-un-squat-pour-les-nostalgiques-de-la-bagarre-affirme-l-eurodeputee-lr-celine-imart-a-propos-de-raphael-arnault_8318889.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 07 Dec 2026 22:04:38 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que les appels à la démission de Raphaël Arnault se multiplient, l'eurodéputée Les Républicains Céline Imart demande son exclusion de La France insoumise, lundi 7 décembre, dans le \"Duel\" d'\"Avant le 20h\".",
+        "Face à elle, l'essayiste et journaliste politique Mathieu Slama ne veut pas \"céder à l'instrumentalisation politique\" et rappelle que le député LFI n'est pas mis en examen dans cette affaire."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
