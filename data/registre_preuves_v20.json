@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-08T19:32:00.742811+00:00",
+  "generatedAt": "2026-12-09T22:28:03.497727+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -847,6 +847,134 @@
       "motif": "http_officiel_converti_https",
       "versionDiagnostic": 23,
       "nombreCaracteres": 606,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "99638314c266f7193d116b80",
+      "titre": "Budget 2027 : malgré l'échec de la CMP, les choix courageux du Sénat doivent désormais guider le Gouvernement",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/09-12-2026/budget-2027-malgre-lechec-de-la-cmp-les-choix-courageux-du-senat-doivent-desormais-guider-le-gouvernement.html",
+      "urlEffective": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/09-12-2026/budget-2027-malgre-lechec-de-la-cmp-les-choix-courageux-du-senat-doivent-desormais-guider-le-gouvernement.html",
+      "publication": "Wed,09 Dec 2026 21:32:21 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3683,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3d463d9785072a1d9ab22f6f",
+      "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - texte de la commission N° 247",
+      "url": "http://www.senat.fr/leg/ppl26-247.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-247.html",
+      "publication": "Wed,09 Dec 2026 14:16:56 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 620,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "819eae9c37bc761467679e86",
+      "titre": "Cohésion républicaine par la lutte contre le racisme et l'antisémitisme - texte de la commission N° 252",
+      "url": "http://www.senat.fr/leg/pjl26-252.html",
+      "urlEffective": "https://www.senat.fr/leg/pjl26-252.html",
+      "publication": "Wed,09 Dec 2026 14:16:56 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 568,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "19ac2afa8cac7cb1beb7c04b",
+      "titre": "Garantir la protection des victimes de violences sexistes et sexuelles - texte de la commission N° 245",
+      "url": "http://www.senat.fr/leg/ppl26-245.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-245.html",
+      "publication": "Wed,09 Dec 2026 10:51:24 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 610,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "12d86cc5d7bf51e877a3a794",
+      "titre": "Accord France - Moldavie (sécurité sociale) - rapport n° 211",
+      "url": "http://www.senat.fr/rap/l26-211/l26-211.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-211/l26-211.html",
+      "publication": "Wed,09 Dec 2026 10:51:24 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 793,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "f8d1c16df325399f1f6a8818",
+      "titre": "Accord France - Moldova (défense) - rapport n° 213",
+      "url": "http://www.senat.fr/rap/l26-213/l26-213.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-213/l26-213.html",
+      "publication": "Wed,09 Dec 2026 10:51:24 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 758,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "666f78541738c58ef2f6d105",
+      "titre": "La résilience et la défense opérationnelle du territoire - rapport d'information n° 218",
+      "url": "http://www.senat.fr/notice-rapport/2026/r26-218-notice.html",
+      "urlEffective": "https://www.senat.fr/notice-rapport/2026/r26-218-notice.html",
+      "publication": "Wed,09 Dec 2026 10:17:53 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 574,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "9ac02b8496ce8dece095e1e3",
+      "titre": "Protection des enfants - rapport n° 233",
+      "url": "http://www.senat.fr/rap/l26-233/l26-233.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-233/l26-233.html",
+      "publication": "Wed,09 Dec 2026 02:03:45 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 24000,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -5101,6 +5229,228 @@
       "nombreCaracteres": 15004,
       "tentatives": 1,
       "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "b78788e82ccc048d41fcc6da",
+      "titre": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
+      "url": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html",
+      "publication": "Wed, 09 Dec 2026 22:52:38 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9424,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "7e3251ddeda9e6461e168ba1",
+      "titre": "Grossesse \"à haut risque\", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?",
+      "url": "https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html",
+      "publication": "Wed, 09 Dec 2026 22:22:12 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 14946,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1b747d5721c2f199fac9434f",
+      "titre": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html",
+      "publication": "Wed, 09 Dec 2026 21:37:35 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9605,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "heures-sup",
+          "theme": "travail",
+          "passageSource": "C’est un sursis pour Sébastien Lecornu après plusieurs heures de bras de fer avec Marine Le Pen sur l’impôt des retraités.",
+          "motsCommuns": [
+            "heures",
+            "impot"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "6a0be07fa6f2b0a718340a6e",
+      "titre": "Jean-Luc Mélenchon : quel rapport aux médias ?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html",
+      "publication": "Wed, 09 Dec 2026 21:00:06 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11249,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "e9274fba7eb237a2189bac22",
+      "titre": "« Je serais parti si j'avais eu le moindre doute sur le fait qu'Emmanuel Macron jouait avec l'extrême droite... » : Marc Ferracci, député (Renaissance)",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-serais-parti-si-j-avais-eu-le-moindre-doute-sur-le-fait-qu-emmanuel-macron-jouait-avec-l-extreme-droite-marc-ferracci-depute-renaissance_8322288.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/emmanuel-macron/je-serais-parti-si-j-avais-eu-le-moindre-doute-sur-le-fait-qu-emmanuel-macron-jouait-avec-l-extreme-droite-marc-ferracci-depute-renaissance_8322288.html",
+      "publication": "Wed, 09 Dec 2026 21:00:03 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6987,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "05ab03225af570b920b637b4",
+      "titre": "Les petits travaux d'économie d'énergie exclus de MaPrimeRénov', le dispositif amputé de plus d'un milliard d'euros",
+      "url": "https://www.franceinfo.fr/environnement/energie/les-petits-travaux-d-economie-d-energie-exclus-de-maprimerenov-le-dispositif-ampute-de-plus-d-un-milliard-d-euros_8321985.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/environnement/energie/les-petits-travaux-d-economie-d-energie-exclus-de-maprimerenov-le-dispositif-ampute-de-plus-d-un-milliard-d-euros_8321985.html",
+      "publication": "Wed, 09 Dec 2026 20:00:06 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7295,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "ffcade3dedb177b4260c1ec8",
+      "titre": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+      "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+      "urlEffective": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+      "publication": "Wed, 09 Dec 2026 19:47:32 GMT",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9568,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "958b4ab68d02afc5886f9dc2",
+      "titre": "\"Un jour historique\", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs",
+      "url": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html",
+      "publication": "Wed, 09 Dec 2026 19:39:24 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10119,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "efa99c3ca7566bac3033426e",
+      "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html",
+      "publication": "Wed, 09 Dec 2026 19:31:27 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8867,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "2fe4f11735a9770ef7597e5f",
+      "titre": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html",
+      "publication": "Wed, 09 Dec 2026 19:16:42 +0100",
+      "analyseLe": "2026-12-09T22:28:03.497727+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12014,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux – franceinfo",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
       "modificationPositions": false
     },
     {
@@ -21016,10 +21366,10 @@
     }
   ],
   "statistiques": {
-    "documents": 963,
-    "textesLus": 957,
+    "documents": 981,
+    "textesLus": 975,
     "pdfLus": 0,
-    "passagesCandidats": 270,
+    "passagesCandidats": 273,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,

@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-08T19:32:28+00:00",
+  "generatedAt": "2026-12-09T22:28:26+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "e3faa88764217db222f2c0c46942456d2e70097fdc0791aa1aa7f6d2f2955ed2",
+  "votesArchiveSha256": "68a56d25cb7ab667218826c110db4a5cfdffcdb809659e585f62494ca3f70293",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -15,13 +15,27 @@
         "PA720614"
       ],
       "decompte": {
-        "pour": 3,
+        "pour": 5,
         "contre": 1,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-09",
+          "numero": "10383",
+          "titre": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA720614"
+        },
+        {
+          "date": "2026-12-09",
+          "numero": "10382",
+          "titre": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA720614"
+        },
         {
           "date": "2026-12-07",
           "numero": "10363",
@@ -88,13 +102,27 @@
         "PA722190"
       ],
       "decompte": {
-        "pour": 12,
+        "pour": 14,
         "contre": 10,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-09",
+          "numero": "10383",
+          "titre": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-09",
+          "numero": "10382",
+          "titre": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
         {
           "date": "2026-12-07",
           "numero": "10363",
@@ -687,13 +715,20 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 95,
+        "pour": 96,
         "contre": 85,
         "abstention": 12,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-09",
+          "numero": "10382",
+          "titre": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-07",
           "numero": "10363",
@@ -2090,13 +2125,27 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 312,
+        "pour": 314,
         "contre": 321,
         "abstention": 61,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-09",
+          "numero": "10383",
+          "titre": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-09",
+          "numero": "10382",
+          "titre": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
         {
           "date": "2026-12-07",
           "numero": "10381",
@@ -7007,13 +7056,27 @@
         "PA642935"
       ],
       "decompte": {
-        "pour": 3,
+        "pour": 5,
         "contre": 0,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-09",
+          "numero": "10383",
+          "titre": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-09",
+          "numero": "10382",
+          "titre": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA642935"
+        },
         {
           "date": "2026-12-02",
           "numero": "10285",
@@ -7045,13 +7108,20 @@
         "PA609332"
       ],
       "decompte": {
-        "pour": 35,
+        "pour": 36,
         "contre": 27,
         "abstention": 5,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-09",
+          "numero": "10383",
+          "titre": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
         {
           "date": "2026-12-07",
           "numero": "10363",
@@ -7538,5 +7608,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "636351d4d28229c7c47b3c851992279de5321cc59b255a7ac6713014f760b91a"
+  "actorsArchiveSha256": "bdf1cf3be90df929574e774d2cd22f34c56b8366854f320222990073efd84669"
 }

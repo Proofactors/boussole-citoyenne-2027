@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-08T19:32:28+00:00",
+  "date": "2026-12-09T22:28:26+00:00",
   "scrutinsEchantillon": 1200,
-  "scrutinsArchive": 10381,
+  "scrutinsArchive": 10383,
   "personnalites": 30,
-  "votesIndividuels": 1012,
+  "votesIndividuels": 1022,
   "identifiantsUniques": 9,
   "lignes": [
     {
       "personnalite": "marine-le-pen",
       "id_an": "PA720614",
       "identification": "identifiant_unique",
-      "votes": 4,
+      "votes": 6,
       "positions": 67
     },
     {
@@ -31,7 +31,7 @@
       "personnalite": "gabriel-attal",
       "id_an": "PA722190",
       "identification": "identifiant_unique",
-      "votes": 22,
+      "votes": 24,
       "positions": 41
     },
     {
@@ -143,7 +143,7 @@
       "personnalite": "emmanuel-maurel",
       "id_an": "PA842271",
       "identification": "identifiant_unique",
-      "votes": 192,
+      "votes": 193,
       "positions": 41
     },
     {
@@ -171,7 +171,7 @@
       "personnalite": "jerome-guedj",
       "id_an": "PA1567",
       "identification": "identifiant_unique",
-      "votes": 694,
+      "votes": 696,
       "positions": 41
     },
     {
@@ -199,14 +199,14 @@
       "personnalite": "olivier-becht",
       "id_an": "PA642935",
       "identification": "identifiant_unique",
-      "votes": 3,
+      "votes": 5,
       "positions": 23
     },
     {
       "personnalite": "olivier-faure",
       "id_an": "PA609332",
       "identification": "identifiant_unique",
-      "votes": 67,
+      "votes": 68,
       "positions": 55
     },
     {

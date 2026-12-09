@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:31:59.547457+00:00",
-  "total": 1827,
+  "generatedAt": "2026-12-09T22:28:02.074091+00:00",
+  "total": 1873,
   "statistiques": {
-    "a_examiner_en_priorite": 56,
-    "a_qualifier": 721,
-    "signal_non_qualifie": 1050
+    "a_examiner_en_priorite": 60,
+    "a_qualifier": 731,
+    "signal_non_qualifie": 1082
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -954,6 +954,135 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Proposition de résolution en application de l'article 34-1 de la Constitution, visant à garantir un accès continu à l'eau potable dans les territoires ultramarins : texte N° 154 de Mme Edwige DIAZ et plusieurs de ses collègues, déposé au Sénat le 5 novembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "99638314c266f7193d116b80",
+      "title": "Budget 2027 : malgré l'échec de la CMP, les choix courageux du Sénat doivent désormais guider le Gouvernement",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/09-12-2026/budget-2027-malgre-lechec-de-la-cmp-les-choix-courageux-du-senat-doivent-desormais-guider-le-gouvernement.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 21:32:21 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Communiqué de presse du 09/12/2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "819eae9c37bc761467679e86",
+      "title": "Cohésion républicaine par la lutte contre le racisme et l'antisémitisme - texte de la commission N° 252",
+      "url": "http://www.senat.fr/leg/pjl26-252.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 14:16:56 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme : texte de la commission N° 252 déposé le 9 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3d463d9785072a1d9ab22f6f",
+      "title": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - texte de la commission N° 247",
+      "url": "http://www.senat.fr/leg/ppl26-247.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 14:16:56 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant : texte de la commission N° 247 déposé le 8 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f8d1c16df325399f1f6a8818",
+      "title": "Accord France - Moldova (défense) - rapport n° 213",
+      "url": "http://www.senat.fr/rap/l26-213/l26-213.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 10:51:24 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Fabien GENET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République de Moldova relatif à la coopération dans le domaine de la défense (2 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "19ac2afa8cac7cb1beb7c04b",
+      "title": "Garantir la protection des victimes de violences sexistes et sexuelles - texte de la commission N° 245",
+      "url": "http://www.senat.fr/leg/ppl26-245.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 10:51:24 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur : texte de la commission N° 245 déposé le 8 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "12d86cc5d7bf51e877a3a794",
+      "title": "Accord France - Moldavie (sécurité sociale) - rapport n° 211",
+      "url": "http://www.senat.fr/rap/l26-211/l26-211.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 10:51:24 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 211 de Mme Michelle GRÉAUME, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République de Moldavie dans le domaine de la sécurité sociale (2 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "666f78541738c58ef2f6d105",
+      "title": "La résilience et la défense opérationnelle du territoire - rapport d'information n° 218",
+      "url": "http://www.senat.fr/notice-rapport/2026/r26-218-notice.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 10:17:53 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport d'information n° 218 de M.",
+        "Hugues SAURY et Mme Marie-Arlette CARLOTTI, fait au nom de la commission des affaires étrangères, de la défense et des forces armées : La résilience et la défense opérationnelle du territoire (2 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9ac02b8496ce8dece095e1e3",
+      "title": "Protection des enfants - rapport n° 233",
+      "url": "http://www.senat.fr/rap/l26-233/l26-233.html",
+      "sourcePublishedAt": "Wed,09 Dec 2026 02:03:45 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 233 de Mmes Agnès CANAYER, sénateur, Dominique VÉRIEN, sénatrice, Nathalie COLIN-OESTERLÉ, députée et Marianne MAXIMI, députée, fait au nom de la commission mixte paritaire, sur le projet de loi relatif à la protection des enfants (3 décembre 2026)"
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -4955,6 +5084,739 @@
       "extraitsRSS": [
         "Le président de Reconquête a officialisé sa candidature à l'Elysée.",
         "Concurrencé par l'émergence à droite de David Lisnard, il aura besoin de l'aide de sa compagne Sara Knafo, très populaire au sein du mouvement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b78788e82ccc048d41fcc6da",
+      "title": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
+      "url": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 22:52:38 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Contacté par le média d'investigation, le parti explique que les membres chargés de la modération des contenus ont pu partager ces posts par erreur, \"en copiant le lien sans volonté de le partager\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7e3251ddeda9e6461e168ba1",
+      "title": "Grossesse \"à haut risque\", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?",
+      "url": "https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 22:22:12 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-securite-06",
+          "theme": "securite",
+          "keywords": [
+            "controle",
+            "interieur"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le ministre de l'Intérieur a dénoncé mardi \"une agression extrêmement violente\".",
+        "Un rassemblement de soutien à la conseillère municipale des Hauts-de-Seine est organisé mercredi à Clichy-la-Garenne.",
+        "Le suspect de l'agression de l'élue d'opposition socialiste sera jugé en mars 2027."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1b747d5721c2f199fac9434f",
+      "title": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 21:37:35 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "contribution-ue",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "reduire"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Les impôts des retraités peuvent-ils faire tomber le gouvernement de Sébastien Lecornu ?",
+        "Pour l’heure, le Rassemblement national annonce qu’il ne votera pas les motions de censure déposées par la gauche.",
+        "Pour la suite, Marine Le Pen a une exigence : ne pas réduire l’abattement fiscal de 10% sur les retraites."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6a0be07fa6f2b0a718340a6e",
+      "title": "Jean-Luc Mélenchon : quel rapport aux médias ?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 21:00:06 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Lors d'un meeting au Havre (Seine-Maritime), samedi 5 décembre, Jean-Luc Mélenchon s'en est de nouveau pris à BFMTV, qui a interrompu la diffusion de son discours.",
+        "La cellule \"Vrai ou Faux\" de Franceinfo revient sur quinze années de relations conflictuelles entre le leader de La France insoumise et les médias."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e9274fba7eb237a2189bac22",
+      "title": "« Je serais parti si j'avais eu le moindre doute sur le fait qu'Emmanuel Macron jouait avec l'extrême droite... » : Marc Ferracci, député (Renaissance)",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-serais-parti-si-j-avais-eu-le-moindre-doute-sur-le-fait-qu-emmanuel-macron-jouait-avec-l-extreme-droite-marc-ferracci-depute-renaissance_8322288.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 21:00:03 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Marc Ferracci est député Ensemble pour la République des Français établis hors de France (6ème circonscription).",
+        "Dans l'émission \"C Ce Soir\" du 9 décembre 2026, il est revenu sur les accusations faites à Emmanuel Macron d'avoir \"joué avec l'extrême droite\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "05ab03225af570b920b637b4",
+      "title": "Les petits travaux d'économie d'énergie exclus de MaPrimeRénov', le dispositif amputé de plus d'un milliard d'euros",
+      "url": "https://www.franceinfo.fr/environnement/energie/les-petits-travaux-d-economie-d-energie-exclus-de-maprimerenov-le-dispositif-ampute-de-plus-d-un-milliard-d-euros_8321985.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 20:00:06 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le budget des aides pour les rénovations globales de logements individuels et celles effectuées en copropriété n'échappent pas non plus au régime sec."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ffcade3dedb177b4260c1ec8",
+      "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+      "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 19:47:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rescapée du camp d'Auschwitz-Birkenau, Ginette Kolinka est morte mercredi à l'âge de 101 ans.",
+        "L'une des dernières déportées juives de France parcourait inlassablement les écoles depuis une vingtaine d'années pour raconter son histoire aux plus jeunes et les sensibiliser à la lutte contre toute forme de haine."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "958b4ab68d02afc5886f9dc2",
+      "title": "\"Un jour historique\", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs",
+      "url": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 19:39:24 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'Assemblée nationale a adopté mercredi le projet de loi de protection des enfants, qui consacre notamment l'imprescriptibilité des crimes sexuels commis sur des mineurs, avant un ultime vote au Sénat le 17 décembre prochain."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "efa99c3ca7566bac3033426e",
+      "title": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 19:31:27 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "asile-hors-france",
+          "theme": "immigration",
+          "keywords": [
+            "deposees",
+            "examinees"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2fe4f11735a9770ef7597e5f",
+      "title": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 19:16:42 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude sur le \"buzz Lisnard\" et l'organisation de sa campagne numérique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0c9e97e456319b3ed04ca254",
+      "title": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 19:16:42 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude sur le \"buzz Lisnard\" et l'organisation de sa campagne numérique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "be17ff3edf1a746b08a9b942",
+      "title": "Le RN voulait-il supprimer en 2024 la niche fiscale des retraités qu'il veut désormais sacraliser sous peine de censurer le gouvernement ?",
+      "url": "https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 18:05:42 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Marine Le Pen exige le maintien intégral de l'abattement fiscal de 10% pour les retraités, mais des élus du centre et de la droite rappellent que le RN avait défendu une position inverse à l'automne 2024."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bc636488c9ad4c7d1a11cb12",
+      "title": "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 17:37:57 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le ministre de l'Education nationale a livré ce bilan actualisé au Sénat mercredi.",
+        "Fin novembre, il avait fait état d'\"un peu plus de 400 exclusions définitives\" sur quelque 3 000 procédures disciplinaires engagées."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "317fc8d473defb4abad65147",
+      "title": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
+      "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 17:05:41 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le ministre de l'Éducation nationale Édouard Geffray a déclaré mercredi que 1 000 élèves ont été exclus définitivement de leur établissement en raison d'actes de violences dans le cadre de la mobilisation lycéenne .",
+        "Plus de 1 000 plaintes ont par ailleurs été déposées depuis le début de la contestation en septembre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2a8de02f1b476f2ae5618182",
+      "title": "Plafonner l'abattement fiscal des retraités à 1 000 euros n'est \"pas si stupide que ça\", estime la Fédération nationale des associations de retraités",
+      "url": "https://www.franceinfo.fr/economie/budget/plafonner-l-abattement-fiscal-des-retraites-a-1-000-euros-n-est-pas-si-stupide-que-ca-estime-la-federation-nationale-des-associations-de-retraites_8321889.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 16:43:58 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans son projet de budget de la Sécurité sociale, le gouvernement envisage d'abaisser à 1 000 euros le plafond de l'abattement fiscal de 10% dont bénéficient les retraités, au lieu de 4 439 euros par foyer fiscal actuellement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2df8b970ecaff4a82bd9dbf0",
+      "title": "Le coût des catastrophes naturelles en France estimé à 7,3 milliards d'euros en 2026, un \"record\", annonce le gouvernement",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 16:31:09 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"C'est évidemment phénoménal, c'est presque deux fois plus que le dernier record historique\" de 2022, a déclaré le ministre de l'Industrie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "948aab16f22baa97614a5f5e",
+      "title": "Les deux motions de censure contre le gouvernement de Sébastien Lecornu seront débattues vendredi matin, les ministres réunis en séminaire en amont",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-les-deux-motions-de-censure-seront-debattues-vendredi-matin-un-seminaire-gouvernemental-organise-en-amont-des-debats_8321835.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 16:09:27 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Rassemblement national fait toujours planer le suspense sur sa décision de joindre ou non ses voix à celles de la gauche pour faire tomber le gouvernement, après le recours au 49.3 pour faire adopter la première partie du projet de budget de la Sécurité sociale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b3d5fa9c445f7ce34d1b0a63",
+      "title": "Abaissement à 1 000 euros du plafond de l'abattement fiscal des retraites : qui seraient les perdants et les gagnants ?",
+      "url": "https://www.franceinfo.fr/economie/retraite/abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal-des-retraites-qui-seraient-les-perdants-et-les-gagnants_8321709.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 16:00:23 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-retraites-06",
+          "theme": "retraites",
+          "keywords": [
+            "retraite",
+            "retraites"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "pensions-indexation",
+          "theme": "retraites",
+          "keywords": [
+            "pensions",
+            "retraite"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Sous pression, le gouvernement renonce au gel des pensions de retraite pour le budget 2027, espérant ainsi éviter le vote de censure du RN face aux motions de la gauche.",
+        "En échange, le plafond de l'abattement fiscal de 10% dont bénéficient les retraités doit être abaissé à 1 000 euros, au lieu de 4 439 euros par foyer fiscal, actuellement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6bcdd8da1aca70c8b9396343",
+      "title": "Pourquoi les dates de la présidentielle risquent de ne satisfaire personne",
+      "url": "https://www.franceinfo.fr/elections/pourquoi-les-dates-de-la-presidentielle-risquent-de-ne-satisfaire-personne_8321712.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 15:09:15 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Emmanuel Macron a demandé de \"nouvelles consultations\" sur les dates de l'élection.",
+        "Entre les vacances et les manifestations du 1er-mai, difficile de satisfaire tout le monde."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "63226bfa66c53cf837cab223",
+      "title": "Motions de censure : le Rassemblement national laisse planer la menace",
+      "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261209-motions-de-censure-le-rassemblement-national-laisse-planer-la-menace",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 15:05:38 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Premier ministre français, Sébastien Lecornu, a dégainé l'article 49.3 de la Constitution pour faire adopter le budget de la Sécurité sociale.",
+        "Réponse immédiate des oppositions : La France insoumise (LFI) et le Parti socialiste (PS) ont déposé une motion de censure.",
+        "Le Rassemblement national (RN) n'a pas décidé s'il censurerait ou non le gouvernement et pose des conditions à son abstention."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ba64559f7da3742298eeb87d",
+      "title": "\"Ce n'est absolument pas du marchandage\", assure le député RN Laurent Jacobelli à propos du vote du budget",
+      "url": "https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 14:41:24 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le parti de Marine Le Pen \"n'a pas encore décidé\" s'il censurera le gouvernement, alors que le Premier ministre Sébastien Lecornu a déclenché mardi l'article 49-3 pour adopter le budget de la Sécurité sociale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5dc9870b5919b70fe9e957b6",
+      "title": "\"Ce n'est absolument pas du marchandage\", assure le député RN Laurent Jacobelli à propos du vote du budget",
+      "url": "https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 14:41:24 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le parti de Marine Le Pen \"n'a pas encore décidé\" s'il censurera le gouvernement, alors que le Premier ministre Sébastien Lecornu a déclenché mardi l'article 49-3 pour adopter le budget de la Sécurité sociale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3f94538afe12f0f5d8b06482",
+      "title": "Le personnel diplomatique taliban bientôt à l'ambassade afghane à Paris",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-le-personnel-diplomatique-taliban-bient%C3%B4t-%C3%A0-l-ambassade-afghane-%C3%A0-paris",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 14:16:27 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le personnel diplomatique taliban va remplacer prochainement l'actuelle équipe de l'ambassade afghane à Paris en échange d'une facilitation du renvoi de ressortissants afghans de France vers l'Afghanistan.",
+        "Si des diplomates talibans venaient à s'installer à Paris, ils auraient notamment accès aux archives consulaires."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "470cbdcde16b3c973f4a5e14",
+      "title": "France - Taliban : liaisons dangereuses ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261209-france-taliban-liaisons-dangereuses",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 14:10:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le personnel diplomatique taliban pourrait remplacer prochainement l'actuelle équipe de l'ambassade afghane à Paris en échange d'une facilitation du renvoi de ressortissants afghans de France vers l'Afghanistan.",
+        "Si des diplomates talibans venaient à s'installer à Paris, ils auraient notamment accès aux archives consulaires."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7d851f828c9fe4753f6883ab",
+      "title": "Mobilisation des étudiants :\"Plus rien ne justifie désormais qu'un seul campus soit bloqué\", dit le président de France Universités, après les annonces du gouvernement",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-etudiants-plus-rien-ne-justifie-desormais-qu-un-seul-campus-soit-bloque-dit-le-president-de-france-universites-apres-les-annonces-du-gouvernement_8321664.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 14:02:31 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-03",
+          "theme": "societe",
+          "keywords": [
+            "etudiants",
+            "universites"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "\"On ne défend pas l'université en la fermant\", a plaidé Lamri Adoui, le président de France Universités."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fedf1b723b15ad119d1294f7",
+      "title": "Présidentielle 2027 : la Russie multiplie les infox pour discréditer les candidats pro-Ukraine",
+      "url": "https://www.france24.com/fr/france/20261209-pr%C3%A9sidentielle-2027-france-la-russie-multiplie-les-infox-pour-discr%C3%A9diter-les-candidats-pro-ukraine-d%C3%A9sinformation",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 14:00:41 GMT",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "edouard-philippe",
+        "gabriel-attal"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "À quatre mois de la présidentielle française, Gabriel Attal, Édouard Philippe et Raphaël Glucksman, trois candidats favorables à un soutien sans faille à Kiev, sont la cible d'une vaste campagne de désinformation russe.",
+        "Selon un rapport de NewsGuard publié mercredi, 230 fausses informations ont été recensées en cinq mois, certaines ayant cumulé des dizaines de millions de vues sur les réseaux sociaux."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "99e964e553fe9431a5eb3234",
+      "title": "Politique française : 49.3 déclenché par Sébastien Lecornu à l'Assemblée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-politique-fran%C3%A7aise-49-3-d%C3%A9clench%C3%A9-par-s%C3%A9bastien-lecornu-%C3%A0-l-assembl%C3%A9e",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 13:30:45 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jean Garrigues, Président de la Commission internationale pour l'Histoire des assemblées, est notre invité."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8492601326c8cb089434e4b1",
+      "title": "ÉDITO. Quel intérêt pour le RN de ne pas voter la censure ?",
+      "url": "https://www.franceinfo.fr/politique/front-national/edito-quel-interet-pour-le-rn-de-ne-pas-voter-la-censure_8321646.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 13:09:43 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le RN en soutien du gouvernement, le PS dans l'opposition… Pour le budget 2027, les rôles sont inversés par rapport à 2026.",
+        "Derrière ce changement de posture, les choix budgétaires passent au second plan face aux calculs électoraux."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cd1544a49d77eef40661c289",
+      "title": "Attal appelle à la démission de Raphaël Arnault",
+      "url": "https://www.franceinfo.fr/elections/attal-appelle-a-la-demission-de-raphael-arnault_8321616.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 12:48:38 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "gabriel-attal"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"La dignité voudrait que Raphaël Arnault démissionne.\" Gabriel Attal, candidat Renaissance, revient sur les appels à la démission de Raphaël Arnault, après la révélation de messages qui relancent la polémique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "20af058bccbcc0f3fac978aa",
+      "title": "Emmanuel Macron a demandé au ministre de l'Intérieur de \"nouvelles consultations\" sur les dates de la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 12:36:43 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Plusieurs candidats à la présidentielle, mais aussi le président du Sénat Gérard Larcher, ont contesté les dates prévues - le 18 avril et le 2 mai - et plaident pour avancer le calendrier d'une semaine."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2e50f346de46ddba38701191",
+      "title": "Budget de l'État : le Sénat vote sa copie, en attendant un nouveau 49.3",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-budget-de-l-%C3%A9tat-le-s%C3%A9nat-vote-sa-copie-en-attendant-un-nouveau-49-3",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 12:24:01 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Sénat s'apprête à adopter mercredi le projet de budget de l'État pour 2027 après l'avoir modifié, espérant peser sur la copie finale retenue par le gouvernement et promise elle aussi à un 49.3, activé probablement dès vendredi à l'Assemblée nationale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "09bbf7d06d1a789a82f5badc",
+      "title": "Restaurants français : les raisons d'une crise",
+      "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261209-restaurants-fran%C3%A7ais-les-raisons-d-une-cris",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 10:57:43 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La restauration, fleuron de l'économie française, est dans la tourmente.",
+        "Pas moins de 25 restaurants ferment chaque jour selon la principale organisation patronale du secteur, l'UMIH (Union des métiers et des industries de l'hôtellerie.) Reportage de Julie Chouteau."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "51d3a9d523b567ca34ba6ad9",
+      "title": "Présidentielle 2027 : Macron a demandé à Nuñez de \"nouvelles consultations\" sur les dates de l'élection",
+      "url": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 10:32:06 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le président Emmanuel Macron a demandé à son ministre de l'Intérieur Laurent Nuñez, en charge de l'organisation des élections, de \"nouvelles consultations\" sur les dates auxquelles se tiendront les deux tours de la présidentielle française en 2027, selon le porte-parole du gouvernement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7f9a4c4c1a4a4be52236edbb",
+      "title": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 08:46:22 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-europe-01",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "commun"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "À quelques mois du premier tour de l'élection présidentielle, la gauche n'arrive pas à rédiger un texte commun pour faire tomber le gouvernement.",
+        "\"Ça fait longtemps qu'il y a une séparation et une volonté du Parti Socialiste de se séparer du reste de la gauche\", estime Mathilde Panot, députée du Val-de-Marne et présidente du groupe La France insoumise (LFI) à l'Assemblée nationale.",
+        "Sur le budget, elle indique que \"le budget de la sécurité sociale est une catastrophe\" et la fin du quinquennat est \"une fin de règne interminable\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "16a9082b0b097e1bda3e2027",
+      "title": "L'écrivain Kamel Daoud face à la justice, accusé d'avoir \"pillé la vie privée\" d'une Algérienne",
+      "url": "https://www.france24.com/fr/france/20261209-%C3%A9crivain-kamel-daoud-face-justice-pour-avoir-pill%C3%A9-vie-priv%C3%A9e-alg%C3%A9rienne",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 07:34:15 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'écrivain Kamel Daoud a rendez-vous avec la justice française mercredi.",
+        "Il est accusé par l'Algérienne Saâda Arbane, rescapée d'un massacre pendant la décennie noire, d'avoir volé son histoire personnelle pour écrire le roman \"Houris\", récompensé du prix Goncourt en 2024.",
+        "Son éditeur Gallimard évoque des \"campagnes diffamatoires\" orchestrées selon lui par des médias proches du pouvoir algérien."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6d8752ad06096252289cf28e",
+      "title": "Explosion des contenus pédocriminels générés par IA : les enquêteurs submergés en France",
+      "url": "https://www.france24.com/fr/france/20261209-contenus-p%C3%A9docriminels-g%C3%A9n%C3%A9r%C3%A9s-par-ia-ces-images-ne-sont-pas-inoffensives-parce-que-synth%C3%A9tiques",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 06:15:04 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les contenus pédocriminels générés par intelligence artificielle connaissent une explosion sans précédent, au point de submerger les enquêteurs, confrontés à des vidéos toujours plus réalistes et difficiles à identifier.",
+        "Selon un rapport de la Fondation pour l’enfance, la France est désormais le cinquième pays au monde hébergeant le plus de ces contenus, avec 7 % des images recensées."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9ed500ef020f22649277c90c",
+      "title": "Le RN ne censurera pas le budget de la Sécu vendredi, le Sénat donne son feu vert à celui de l'État",
+      "url": "https://www.france24.com/fr/france/20261209-le-rn-ne-censurera-pas-le-budget-de-la-s%C3%A9cu-vendredi-le-s%C3%A9nat-donne-son-feu-vert-%C3%A0-celui-de-l-%C3%A9tat",
+      "sourcePublishedAt": "Wed, 09 Dec 2026 00:25:36 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Rassemblement national accorde un sursis au gouvernement.",
+        "La formation d’extrême droite, dont le vote est pivot pour une censure, a confirmé mercredi qu’il ne votera pas vendredi les premières motions de gauche contre le projet de loi de financement de la Sécurité sociale (PLFSS).",
+        "Il se réserve toutefois la possibilité de le faire par la suite."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -10067,6 +10929,52 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Des champions de leur discipline ont déjà réussi à accéder au pouvoir, au Libéria, au Pakistan ou encore en Hongrie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "85e5d527704ec1204390090a",
+      "title": "Mariage : la fin du devoir conjugal ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
+      "sourcePublishedAt": "Tue, 08 Dec 2026 23:24:27 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "priorite-nationale",
+          "theme": "immigration",
+          "keywords": [
+            "doivent",
+            "nationale"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "proportionnelle",
+          "theme": "institutions",
+          "keywords": [
+            "deputes",
+            "doivent"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "keywords": [
+            "doivent",
+            "voter"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le 26 novembre dernier, députés et sénateurs se sont accordés sur un texte de compromis en commission mixte paritaire sur le devoir conjugal.",
+        "Ils doivent désormais définitivement voter le texte.",
+        "L'examen à l'Assemblée nationale est prévu ce mercredi 9 décembre."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
