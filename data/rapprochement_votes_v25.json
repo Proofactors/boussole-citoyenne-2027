@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-09T22:28:26+00:00",
+  "generatedAt": "2026-12-11T00:12:39+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "68a56d25cb7ab667218826c110db4a5cfdffcdb809659e585f62494ca3f70293",
+  "votesArchiveSha256": "2ea83cb4844822c28c2b00aa9b5c3c3c10286bf35a1ab4083d8dca5ada37e192",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -715,13 +715,118 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 96,
+        "pour": 109,
         "contre": 85,
-        "abstention": 12,
+        "abstention": 14,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-10",
+          "numero": "10400",
+          "titre": "l'ensemble de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10399",
+          "titre": "l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10398",
+          "titre": "l'amendement n° 16 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10397",
+          "titre": "l'amendement n° 11 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10396",
+          "titre": "l'amendement n° 10 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10395",
+          "titre": "l'ensemble de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10394",
+          "titre": "l'article 8 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10393",
+          "titre": "l'article 7 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10392",
+          "titre": "l'article 6 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10391",
+          "titre": "l'article 5 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10390",
+          "titre": "l'article 4 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10389",
+          "titre": "l'article 3 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10388",
+          "titre": "l'article 2 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10387",
+          "titre": "l'article premier de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-10",
+          "numero": "10386",
+          "titre": "l'amendement n° 1 de Mme Legrain et l'amendement identique suivant à l'article premier de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-09",
           "numero": "10382",
@@ -7608,5 +7713,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "bdf1cf3be90df929574e774d2cd22f34c56b8366854f320222990073efd84669"
+  "actorsArchiveSha256": "9a8ad76f6ddebce72d9b3e777e0c7313f4baf3a370c8262e0dc31dc0cc42b067"
 }

@@ -1,6 +1,6 @@
 {
   "ajouts": [],
-  "derniere_execution": "2026-12-09T22:28:29.888019+00:00",
+  "derniere_execution": "2026-12-11T00:12:41.935366+00:00",
   "signalements_a_source_unique": [
     {
       "id": "champion-olympique-teddy-riner",
@@ -9,6 +9,6 @@
       "exemple": "Présidentielle : le champion olympique de judo Teddy Riner annonce sa candidature"
     }
   ],
-  "documents_analysees": 1873,
+  "documents_analysees": 1916,
   "annonces_distinctes": 1
 }

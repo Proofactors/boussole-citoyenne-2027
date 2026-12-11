@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-09T22:28:03.497727+00:00",
+  "generatedAt": "2026-12-11T00:12:17.215586+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -1259,6 +1259,22 @@
       "motif": "http_officiel_converti_https",
       "versionDiagnostic": 23,
       "nombreCaracteres": 619,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "885a5bcb297c09b846366ef8",
+      "titre": "Argentine et Chili : dans un contexte de bouleversements politiques, quelles perspectives de coopération avec la France ? - rapport d'information n° 788",
+      "url": "http://www.senat.fr/notice-rapport/2025/r25-788-notice.html",
+      "urlEffective": "https://www.senat.fr/notice-rapport/2025/r25-788-notice.html",
+      "publication": "Wed,01 Jul 2026 07:58:57 GMT",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 1963,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -5451,6 +5467,340 @@
           "qualification": "passage candidat, pas preuve de position politique"
         }
       ],
+      "modificationPositions": false
+    },
+    {
+      "id": "0c9e97e456319b3ed04ca254",
+      "titre": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html",
+      "publication": "Wed, 09 Dec 2026 19:16:42 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11898,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux – franceinfo",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "be17ff3edf1a746b08a9b942",
+      "titre": "Le RN voulait-il supprimer en 2024 la niche fiscale des retraités qu'il veut désormais sacraliser sous peine de censurer le gouvernement ?",
+      "url": "https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html",
+      "publication": "Wed, 09 Dec 2026 18:05:42 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11399,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "bc636488c9ad4c7d1a11cb12",
+      "titre": "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html",
+      "publication": "Wed, 09 Dec 2026 17:37:57 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8701,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "317fc8d473defb4abad65147",
+      "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
+      "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
+      "urlEffective": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
+      "publication": "Wed, 09 Dec 2026 17:05:41 GMT",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 4460,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "2a8de02f1b476f2ae5618182",
+      "titre": "Plafonner l'abattement fiscal des retraités à 1 000 euros n'est \"pas si stupide que ça\", estime la Fédération nationale des associations de retraités",
+      "url": "https://www.franceinfo.fr/economie/budget/plafonner-l-abattement-fiscal-des-retraites-a-1-000-euros-n-est-pas-si-stupide-que-ca-estime-la-federation-nationale-des-associations-de-retraites_8321889.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/plafonner-l-abattement-fiscal-des-retraites-a-1-000-euros-n-est-pas-si-stupide-que-ca-estime-la-federation-nationale-des-associations-de-retraites_8321889.html",
+      "publication": "Wed, 09 Dec 2026 16:43:58 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8852,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "2df8b970ecaff4a82bd9dbf0",
+      "titre": "Le coût des catastrophes naturelles en France estimé à 7,3 milliards d'euros en 2026, un \"record\", annonce le gouvernement",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html",
+      "publication": "Wed, 09 Dec 2026 16:31:09 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 5701,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "948aab16f22baa97614a5f5e",
+      "titre": "Les deux motions de censure contre le gouvernement de Sébastien Lecornu seront débattues vendredi matin, les ministres réunis en séminaire en amont",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-les-deux-motions-de-censure-seront-debattues-vendredi-matin-un-seminaire-gouvernemental-organise-en-amont-des-debats_8321835.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-les-deux-motions-de-censure-seront-debattues-vendredi-matin-un-seminaire-gouvernemental-organise-en-amont-des-debats_8321835.html",
+      "publication": "Wed, 09 Dec 2026 16:09:27 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8621,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "b3d5fa9c445f7ce34d1b0a63",
+      "titre": "Abaissement à 1 000 euros du plafond de l'abattement fiscal des retraites : qui seraient les perdants et les gagnants ?",
+      "url": "https://www.franceinfo.fr/economie/retraite/abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal-des-retraites-qui-seraient-les-perdants-et-les-gagnants_8321709.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/retraite/abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal-des-retraites-qui-seraient-les-perdants-et-les-gagnants_8321709.html",
+      "publication": "Wed, 09 Dec 2026 16:00:23 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10052,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6bcdd8da1aca70c8b9396343",
+      "titre": "Pourquoi les dates de la présidentielle risquent de ne satisfaire personne",
+      "url": "https://www.franceinfo.fr/elections/pourquoi-les-dates-de-la-presidentielle-risquent-de-ne-satisfaire-personne_8321712.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/pourquoi-les-dates-de-la-presidentielle-risquent-de-ne-satisfaire-personne_8321712.html",
+      "publication": "Wed, 09 Dec 2026 15:09:15 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9668,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "63226bfa66c53cf837cab223",
+      "titre": "Motions de censure : le Rassemblement national laisse planer la menace",
+      "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261209-motions-de-censure-le-rassemblement-national-laisse-planer-la-menace",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261209-motions-de-censure-le-rassemblement-national-laisse-planer-la-menace",
+      "publication": "Wed, 09 Dec 2026 15:05:38 GMT",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 4037,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "ba64559f7da3742298eeb87d",
+      "titre": "\"Ce n'est absolument pas du marchandage\", assure le député RN Laurent Jacobelli à propos du vote du budget",
+      "url": "https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html",
+      "publication": "Wed, 09 Dec 2026 14:41:24 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8655,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5dc9870b5919b70fe9e957b6",
+      "titre": "\"Ce n'est absolument pas du marchandage\", assure le député RN Laurent Jacobelli à propos du vote du budget",
+      "url": "https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html",
+      "publication": "Wed, 09 Dec 2026 14:41:24 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8655,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3f94538afe12f0f5d8b06482",
+      "titre": "Le personnel diplomatique taliban bientôt à l'ambassade afghane à Paris",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-le-personnel-diplomatique-taliban-bient%C3%B4t-%C3%A0-l-ambassade-afghane-%C3%A0-paris",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261209-le-personnel-diplomatique-taliban-bient%C3%B4t-%C3%A0-l-ambassade-afghane-%C3%A0-paris",
+      "publication": "Wed, 09 Dec 2026 14:16:27 GMT",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2293,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "470cbdcde16b3c973f4a5e14",
+      "titre": "France - Taliban : liaisons dangereuses ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261209-france-taliban-liaisons-dangereuses",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261209-france-taliban-liaisons-dangereuses",
+      "publication": "Wed, 09 Dec 2026 14:10:54 GMT",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3479,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "7d851f828c9fe4753f6883ab",
+      "titre": "Mobilisation des étudiants :\"Plus rien ne justifie désormais qu'un seul campus soit bloqué\", dit le président de France Universités, après les annonces du gouvernement",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-etudiants-plus-rien-ne-justifie-desormais-qu-un-seul-campus-soit-bloque-dit-le-president-de-france-universites-apres-les-annonces-du-gouvernement_8321664.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-etudiants-plus-rien-ne-justifie-desormais-qu-un-seul-campus-soit-bloque-dit-le-president-de-france-universites-apres-les-annonces-du-gouvernement_8321664.html",
+      "publication": "Wed, 09 Dec 2026 14:02:31 +0100",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9389,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "fedf1b723b15ad119d1294f7",
+      "titre": "Présidentielle 2027 : la Russie multiplie les infox pour discréditer les candidats pro-Ukraine",
+      "url": "https://www.france24.com/fr/france/20261209-pr%C3%A9sidentielle-2027-france-la-russie-multiplie-les-infox-pour-discr%C3%A9diter-les-candidats-pro-ukraine-d%C3%A9sinformation",
+      "urlEffective": "https://www.france24.com/fr/france/20261209-pr%C3%A9sidentielle-2027-france-la-russie-multiplie-les-infox-pour-discr%C3%A9diter-les-candidats-pro-ukraine-d%C3%A9sinformation",
+      "publication": "Wed, 09 Dec 2026 14:00:41 GMT",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10363,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "Dans le détail, ces fausses informations prêtent à Édouard Philippe l'achat d'une villa d'une valeur de 15 millions d'euros en Italie et la location d'un coffre-fort dans un bunker suisse pour y entreposer des objets de luxe.",
+          "motsCommuns": [
+            "euros",
+            "millions"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "99e964e553fe9431a5eb3234",
+      "titre": "Politique française : 49.3 déclenché par Sébastien Lecornu à l'Assemblée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-politique-fran%C3%A7aise-49-3-d%C3%A9clench%C3%A9-par-s%C3%A9bastien-lecornu-%C3%A0-l-assembl%C3%A9e",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261209-politique-fran%C3%A7aise-49-3-d%C3%A9clench%C3%A9-par-s%C3%A9bastien-lecornu-%C3%A0-l-assembl%C3%A9e",
+      "publication": "Wed, 09 Dec 2026 13:30:45 GMT",
+      "analyseLe": "2026-12-11T00:12:17.215586+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2118,
+      "tentatives": 1,
+      "passages": [],
       "modificationPositions": false
     },
     {
@@ -21366,10 +21716,10 @@
     }
   ],
   "statistiques": {
-    "documents": 981,
-    "textesLus": 975,
+    "documents": 999,
+    "textesLus": 993,
     "pdfLus": 0,
-    "passagesCandidats": 273,
+    "passagesCandidats": 276,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,

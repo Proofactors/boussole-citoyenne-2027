@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T22:28:02.074091+00:00",
-  "total": 1873,
+  "generatedAt": "2026-12-11T00:12:15.947440+00:00",
+  "total": 1916,
   "statistiques": {
     "a_examiner_en_priorite": 60,
-    "a_qualifier": 731,
-    "signal_non_qualifie": 1082
+    "a_qualifier": 750,
+    "signal_non_qualifie": 1106
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -1482,6 +1482,24 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Proposition de loi relative à la présence de distributeurs automatiques de billets dans les communes : texte N° 207 résultat des travaux de la commission le 1er décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "885a5bcb297c09b846366ef8",
+      "title": "Argentine et Chili : dans un contexte de bouleversements politiques, quelles perspectives de coopération avec la France ? - rapport d'information n° 788",
+      "url": "http://www.senat.fr/notice-rapport/2025/r25-788-notice.html",
+      "sourcePublishedAt": "Wed,01 Jul 2026 07:58:57 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport d'information n° 788 de M.",
+        "Cédric PERRIN, Mmes Marie-Arlette CARLOTTI, Catherine DUMAS, Gisèle JOURDA, MM.",
+        "Édouard COURTIAL et Pierre MÉDEVIELLE, fait au nom de la commission des affaires étrangères, de la défense et des forces armées : Argentine et Chili : dans un contexte de bouleversements politiques, quelles perspectives de coopération avec la France ?"
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -13880,6 +13898,145 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "335b58b03af4a9d32f4be2a5",
+      "title": "Budget 2027 - texte N° 263",
+      "url": "http://www.senat.fr/leg/pjl26-263.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 18:49:08 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Projet de loi de finances pour 2027 : texte N° 263 résultat des travaux de la commission le 9 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6ec20de4495a7f94cac5dc89",
+      "title": "Financements innovants, emplois de demain et futur de la mobilité : la délégation à la prospective lance ses travaux et nomme ses rapporteurs",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/financements-innovants-emplois-de-demain-et-futur-de-la-mobilite.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 17:03:01 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Communiqué de presse du 10/12/2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f30d3ce3d5ff4e2227431b7d",
+      "title": "Résilience et cybersécurité : un accord de CMP qui ouvre la voie à la transposition des directives REC, NIS 2 et DORA",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/resilience-et-cybersecurite-accord-de-cmp.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 16:47:19 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Communiqué de presse du 10/12/2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3e60ca5d1f7066e5c2bbdc04",
+      "title": "Bureau du Sénat du jeudi 10 décembre 2026",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/bureau-du-senat-du-jeudi-10-decembre-2026.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 14:27:12 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Communiqué de presse du 10/12/2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b2e259240dae9f9aed9bed11",
+      "title": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - rapport n° 246",
+      "url": "http://www.senat.fr/rap/l26-246/l26-246.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 11:05:58 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 246 de Mme Frédérique PUISSAT, sénateur et M.",
+        "Christophe NAEGELEN, député, fait au nom de la commission mixte paritaire, sur la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (8 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f60a278abaa529bcdb7b4aea",
+      "title": "« Mamans solos » : un allègement fiscal au titre des pensions alimentaires reçues",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/mamans-solos-un-allegement-fiscal-au-titre-des-pensions-alimentaires-recues.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 08:26:33 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Communiqué de presse du 10/12/2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9a188b321c8e5ac39f5befc2",
+      "title": "Garantir la gratuité des parkings des hôpitaux publics - texte de la commission N° 258",
+      "url": "http://www.senat.fr/leg/ppl26-258.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 02:03:33 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "keywords": [
+            "temps",
+            "travail"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Proposition de loi visant à garantir la gratuité des parkings des hôpitaux publics pour les patients, les visiteurs et les personnels sur leur temps de travail : texte de la commission N° 258 déposé le 9 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6076759e5b3e7388f46c9187",
+      "title": "Renforcement de l'attractivité de l'épargne salariale - texte de la commission N° 250",
+      "url": "http://www.senat.fr/leg/ppl26-250.html",
+      "sourcePublishedAt": "Thu,10 Dec 2026 02:03:33 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle : texte de la commission N° 250 déposé le 8 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "5a7262d1a266dbb1045ce678",
       "title": "Les fusions de communes - Étude de législation comparée n° 363",
       "url": "http://www.senat.fr/notice-rapport/2026/lc363-notice.html",
@@ -17782,6 +17939,572 @@
       "extraitsRSS": [
         "L'idée, portée par l'ancien Premier ministre Gabriel Attal, séduit plusieurs de ses concurrents.",
         "Mais alors qu'Edouard Philippe refuse toujours d'y participer, les modalités d'un éventuel scrutin restent encore floues."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0052a355a5c1e2a431b0015a",
+      "title": "Le Code du travail \"protège surtout le chômage\", estime David Lisnard dans \"L'Heure de vérité\" sur France 2",
+      "url": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 23:56:07 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat de la droite libérale a proposé de réécrire le Code du travail et d'instaurer \"un contrat de travail unique\", issu de la fusion du CDI et du CDD."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1aa92747331b9ee32274d9fb",
+      "title": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable partenaire\"",
+      "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 23:54:24 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Je forme le vœu que s'ouvre un nouveau chapitre de la relation entre la France et Israël, au service de la paix et de la sécurité pour tous\", a déclaré le président français."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "28296c8ce85d1e0f142e9628",
+      "title": "\"Une erreur troublante\" : les messages antisémites relayés sur des comptes de Jean-Luc Mélenchon interrogent",
+      "url": "https://www.franceinfo.fr/politique/melenchon/une-erreur-troublante-les-messages-antisemites-relayes-sur-des-comptes-de-jean-luc-melenchon-interrogent_8324286.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 23:36:31 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les révélations de Mediapart bousculent la campagne de Jean-Luc Mélenchon.",
+        "Le site a retrouvé six messages antisémites ou complotistes relayés sur deux comptes Facebook du candidat, l’un officiel, l’autre personnel.",
+        "L’équipe du chef de file Insoumis évoque des erreurs de partage, tandis que ses adversaires montent au créneau, y compris à gauche."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e49cb19067ff9661336c4833",
+      "title": "Percée de David Lisnard, polémique à gauche… Une nouvelle semaine de bataille pour l'Élysée",
+      "url": "https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 22:15:24 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Troisième dans la plupart des sondages, la percée de David Lisnard fait réagir au centre et à droite, tandis qu'à gauche, la bataille continue entre Raphaël Glucksmann et Jean-Luc Mélenchon.",
+        "Retour sur cette nouvelle semaine de campagne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "26b4ea725eadade38bcd36f5",
+      "title": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+      "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 21:56:10 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Au coude-à-coude avec Jean-Luc Mélenchon derrière Marine Le Pen dans les sondages pour la présidentielle française, le maire de Cannes David Lisnard a défendu jeudi sur France 2 un programme très libéral, avec 200 milliards d'euros de dépenses publiques en moins sur le quinquennat et une désindexation \"partielle et provisoire\" des retraites au-dessus de 2 200 euros."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "abca021c1c75efc89cc70140",
+      "title": "VIDEO. David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
+      "url": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 21:53:01 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Sur ce point, le candidat libéral se considère \"plus efficace\" que sa rivale du Rassemblement nationale, Marine Le Pen, à qui il avait reproché d'avoir renoncé à des mesures similaires."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ddd69d3652bd6d2edf073757",
+      "title": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 20:57:18 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'effort budgétaire prévu pour 2027 va être porté à 58 milliards d'euros, contre 54 milliards initialement prévus."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d4d10a11dad34caaa022efd0",
+      "title": "La France possède-t-elle le Code du travail le plus volumineux au monde ?",
+      "url": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 20:52:19 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Avec ses quelque 4 000 pages, le Code du travail français est régulièrement comparé à celui de la Suisse, qui en compterait moins de 100, selon David Lisnard.",
+        "La cellule \"Vrai ou Faux\" de franceinfo s'est penchée sur cette comparaison."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "78f15f193e29d533d0eebf6a",
+      "title": "Guerre du futur : l'avertissement de Macron... Les informés du jeudi 10 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/guerre-du-futur-l-avertissement-de-macron-les-informes-du-jeudi-10-decembre-2026_8300553.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 20:30:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Tous les soirs, les informés débattent de l'actualité autour d'Hadrien Bect."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9b3cbeb0a83bc2c094a04579",
+      "title": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 20:29:00 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Cette date sera retenue si aucune question prioritaire de constitutionnalité n'est transmise au Conseil constitutionnel la semaine prochaine à l'issue de l'audience dédiée."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "be28d5872aa977ca78a179eb",
+      "title": "Rima Hassan annonce saisir la Cour européenne des droits de l'homme après le classement sans suite de sa plainte contre Laurent Nuñez",
+      "url": "https://www.franceinfo.fr/politique/la-france-insoumise/la-plainte-de-rima-hassan-contre-laurent-nunez-apres-des-fuites-lors-de-sa-garde-a-vue-classee-sans-suite_8323848.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 18:43:47 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-europe-05",
+          "theme": "europe",
+          "keywords": [
+            "droits",
+            "europeenne"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Des médias avaient fait état de la découverte d'une petite quantité de drogue de synthèse dans le sac de l'eurodéputée LFI lors de sa garde à vue en avril, une information démentie par la suite."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3223e5910e25c91486b21f89",
+      "title": "\"Sale juif, sale Arabe\" : Sabyl Ghoussoub dénonce la montée du racisme en France",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 18:04:35 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'invité de notre podcast \"Avec Judith\" cette semaine est Sabyl Ghoussoub, écrivain franco-libanais.",
+        "Né à Paris dans une famille libanaise marquée par la guerre civile, il raconte les silences de ses parents, son rapport à Beyrouth et la place de l’écriture dans sa vie.",
+        "Il revient aussi sur la montée du racisme qu'il observe actuellement en France."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "84d88d63a474df9e1018ec52",
+      "title": "Le Parlement adopte une proposition de loi pour soutenir la filière cinématographique française réformant notamment l'encadrement des cartes d'accès illimité",
+      "url": "https://www.franceinfo.fr/culture/cinema/le-parlement-adopte-une-proposition-de-loi-pour-soutenir-la-filiere-cinematographique-francaise-reformant-notamment-l-encadrement-des-cartes-d-acces-illimite_8323728.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 17:48:11 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le texte, adopté il y a près de trois ans par le Sénat, vient d'être validé à l'Assemblée.",
+        "La ministre de la Culture promet une entrée en vigueur rapide."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ef99940c882e3c0c08674588",
+      "title": "INFO FRANCEINFO. Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
+      "url": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 17:45:13 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le groupe de Marine Le Pen a déposé deux amendements au projet de loi de finances pour 2027 pour préserver l'abattement de 10% sur les pensions ou amoindrir les effets du plafonnement souhaité par le gouvernement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "139b6588b25e434ee6b4809e",
+      "title": "Enquête de Mediapart : Jean-Luc Mélenchon a-t-il partagé des posts antisémites sur ses réseaux sociaux ?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/enquete-de-mediapart-jean-luc-melenchon-a-t-il-partage-des-posts-antisemites-sur-ses-reseaux-sociaux_8323647.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 17:02:43 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Selon Mediapart, Jean-Luc Mélenchon aurait relayé sur ses comptes Facebook des messages à caractère antisémite ou complotiste.",
+        "Le leader de la France Insoumise se défend et évoque des \"erreurs\" de modération."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e6eafbf46f4c4390f4882502",
+      "title": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 16:40:35 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Interrogée par Mediapart, La France insoumise assure que ces publications provenant de comptes antisémites ou complotistes ont été relayées par \"erreur\" ces derniers mois, de manière \"involontaire\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "82ec0f0e979db3320caffbc6",
+      "title": "\"Successions 2027\". Rien ne sert de courir, épisode 4",
+      "url": "https://www.franceinfo.fr/replay-magazine/france-2/13h15/successions-2027-rien-ne-sert-de-courir-episode-4_8318904.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 16:35:43 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Cette série propose une immersion dans le quotidien de personnalités politiques jusqu'en 2027, date de la prochaine élection présidentielle.",
+        "Elles confient leurs émotions et leurs stratégies..."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fd566bf2c459104fba2bf2ce",
+      "title": "Que disent les posts antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon ?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/que-disent-les-posts-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323626.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 16:04:34 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Six publications antisémites, complotistes ou issues de comptes d'extrême droite ont été repartagées sur les réseaux sociaux du candidat insoumis, selon les informations de Mediapart.",
+        "La France insoumise plaide des erreurs de manipulations."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d69931c3742d6b66330cbe71",
+      "title": "Jean-Vincent Placé condamné à huit mois sous bracelet électronique pour agressions sexuelles sur deux femmes, l'ancien élu écologiste fait appel",
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/jean-vincent-place-condamne-a-huit-mois-sous-bracelet-pour-agressions-sexuelles-sur-deux-femmes-l-ancien-elu-ecologiste-fait-appel_8323644.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 14:53:12 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le tribunal a souligné le caractère \"constant\", \"réitéré\" et \"corroboré\" des témoignages recueillis au cours de l'enquête visant l'ancien secrétaire d'Etat écologiste."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7de0aca9c8f3ee4dcc23a87c",
+      "title": "Les souvenirs de Ginette Kolinka, rescapée de la Shoah, morte à 101 ans",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-les-souvenirs-de-ginette-kolinka-rescap%C3%A9e-de-la-shoah-morte-%C3%A0-101-ans",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 14:26:25 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rescapée d’Auschwitz-Birkenau, Ginette Kolinka est morte le 9 décembre à l’âge de 101 ans.",
+        "Restée silencieuse pendant cinquante ans, elle avait ensuite consacré sa vie à témoigner : conférences dans les écoles, rencontres avec des associations et échanges avec les jeunes.",
+        "Son combat : raconter l’horreur de la déportation des Juifs pour que personne n’oublie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f43d8c17589a518ce134b9fe",
+      "title": "ÉDITO. Présidentielle 2027 : voter le 2 mai, est-ce bien raisonnable dans le climat de tension actuel ?",
+      "url": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-voter-le-2-mai-est-ce-bien-raisonnable-dans-le-climat-de-tension-actuel_8323578.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 13:53:25 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Gouvernement, candidats, syndicats...",
+        "Pour une fois, tout le monde, ou presque, semble s'accorder pour considérer qu'un deuxième tour d'élection présidentielle au lendemain du 1er mai est une mauvaise idée.",
+        "Seule LFI défend le maintien de la date du 2 mai."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ecbac4a0f3e15b06dbe71b80",
+      "title": "800 kilomètres à pied pour dire stop au racisme",
+      "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier/20261210-800-kilom%C3%A8tres-%C3%A0-pied-pour-dire-stop-au-racisme",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 13:33:34 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Que veut dire marcher pour l'égalité en 2026 ?",
+        "Depuis le 23 novembre, des marcheurs relient Marseille à Trappes et La Verrière, deux villes frappées par un attentat raciste meurtrier.",
+        "Ils ont parcouru près de 300 kilomètres à pied, à la rencontre des habitants."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "76987ccd318d1e62bcf7d52e",
+      "title": "REPLAY : le discours d'Emmanuel Macron à l'occasion des 150 ans des l'École de Guerre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-le-discours-d-emmanuel-macron-%C3%A0-l-occasion-des-150-ans-des-l-%C3%A9cole-de-guerre",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 11:20:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Revivez la prise de parole du président français Emmanuel Macron qui s'est adressé aux officiers ce jeudi 10 décembre 2026 à l'occasion des 150 ans de l'École de Guerre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fad9af26cf4e3e612a39c15e",
+      "title": "\"Bon courage\" : les sympathisants d'Edouard Philippe profitent d'une séance de dédicaces pour soutenir leur candidat",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/bon-courage-les-sympathisants-d-edouard-philippe-profitent-d-une-seance-de-dedicaces-pour-soutenir-leur-candidat_8323209.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 11:06:50 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "edouard-philippe"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Candidat Horizons à l'élection présidentielle, Edouard Philippe organisait mercredi, à Paris, la première séance de dédicaces pour son livre \"Le pari de la vérité\", avec plusieurs centaines de sympathisants."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3e36fc6465fac92def25f858",
+      "title": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 10:14:27 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les dates de l'élection présidentielle de 2027 pourraient être avancées d'une semaine, les 11 et 25 avril au lieu des 18 avril et 2 mai initialement prévus.",
+        "Face aux contestations, le gouvernement relance les consultations avec les partis politiques pour tenter de trouver un consensus, une décision définitive étant attendue fin janvier ou début février."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0820e1f7c689aeca6193f539",
+      "title": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
+      "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 09:57:21 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les adhérents Les Écologistes votent de jeudi à dimanche sur le projet d'accord de coalition conclu entre leur direction et La France insoumise.",
+        "S'il est approuvé, Marine Tondelier retirera sa candidature et soutiendra officiellement Jean-Luc Mélenchon à l'élection présidentielle de 2027.",
+        "L'accord prévoit aussi une alliance lors des prochaines législatives avec l'attribution de 95 circonscriptions aux écologistes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "72e229a6e266e7aaa360e488",
+      "title": "Après le nucléaire, l'IA ouvre un \"nouvel âge\" de la guerre, affirme Emmanuel Macron",
+      "url": "https://www.france24.com/fr/france/20261210-direct-emmanuel-macron-%C3%A9cole-guerre-discours-probablement-annonces-arm%C3%A9e-francaise-d%C3%A9fense",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 09:34:48 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "budget-defense",
+          "theme": "europe",
+          "keywords": [
+            "budget",
+            "defense"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "À l'occasion des 150 ans de l'École de guerre, Emmanuel Macron a livré, jeudi, à Paris un \"discours stratégique\" sur la défense à l'heure de l'IA et des drones.",
+        "Il a appelé à accentuer \"l'effort existentiel\" de transformation des armées face à la \"révolution technologique\" en cours.",
+        "Cela nécessiterait une nouvelle augmentation substantielle du budget de la défense, a-t-il prévenu."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7a0b1824115f7d8657d49b09",
+      "title": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires",
+      "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 08:37:07 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire de Cannes, en progression dans les sondages, va être interrogé sur son programme.",
+        "Ses opposants espèrent que l'inspiration libérale de celui-ci apparaisse au grand jour et le rende moins populaire auprès des électeurs."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a6e6379a099fad23a84266bb",
+      "title": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d’intelligence artificielle pour les aider à faire leur choix",
+      "url": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 08:08:12 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Cette étude souligne que l'IA ne remplace pas les sources traditionnelles d'informations pendant la campagne et se classe 13e source sur 14 pour suivre la présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5b8a27a6edef1fd6338195ce",
+      "title": "Mediapart accuse Mélenchon d'avoir relayé des messages antisémites sur Facebook",
+      "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 00:29:02 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Mediapart affirme mercredi qu'au moins six messages antisémites ou complotistes ont été partagés sur les deux comptes Facebook du candidat à la présidentielle française Jean-Luc Mélenchon.",
+        "L'équipe du prétendant insoumis plaide des \"erreurs\"."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -36634,6 +37357,78 @@
       "extraitsRSS": [
         "Face à la multiplication des insultes, des menaces et des agressions sur fond de mobilisation lycéenne depuis près de deux mois, les chefs d'établissement sont appelés à se rassembler vendredi.",
         "La dernière mobilisation nationale comparable remonte à 2006, selon le secrétaire général du SNPDEN-Unsa, principal syndicat des chefs d'établissement, à l'initiative de cet appel."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "43a9c9c10defa287ddcbee42",
+      "title": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 11 Dec 2026 01:11:42 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat de droite libérale, qui rivalise désormais avec Jean-Luc Mélenchon dans les sondages en vue de la présidentielle, participait à sa première grande émission de campagne jeudi soir."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "36163f78864df53bac5e4017",
+      "title": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 11 Dec 2026 01:08:54 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat de droite libérale, qui rivalise désormais avec Jean-Luc Mélenchon dans les sondages en vue de la présidentielle, participait à sa première grande émission de campagne jeudi soir."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c023a11c7e42371758afbd64",
+      "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+      "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 11 Dec 2026 00:13:54 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2993fb716431fa665bf88927",
+      "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+      "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 11 Dec 2026 00:13:54 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
