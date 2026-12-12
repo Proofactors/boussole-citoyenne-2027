@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-12T00:31:36.094404+00:00",
+  "generatedAt": "2026-12-12T23:06:48.033354+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -11162,6 +11162,289 @@
       "modificationPositions": false
     },
     {
+      "id": "d7d4677f753df613f41a4958",
+      "titre": "Les milliardaires, l'État et Dieu : l'ère du \"capitalisme d'influence\" ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20261208-les-milliardaires-l-%C3%A9tat-et-dieu-l-%C3%A8re-du-capitalisme-d-influence",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20261208-les-milliardaires-l-%C3%A9tat-et-dieu-l-%C3%A8re-du-capitalisme-d-influence",
+      "publication": "Tue, 08 Dec 2026 11:04:10 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3735,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "7587ed809ef207b8190b8e88",
+      "titre": "Budget de la Sécurité sociale : \"Toutes les retraites seront indexées à 100%\" sur l'inflation en cas de 49.3 mais l'abattement sera plafonné à 1 000 euros, annonce le ministre du Travail",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-toutes-les-retraites-seront-indexees-a-100-sur-l-inflation-en-cas-de-49-3-mais-l-abattement-sera-plafonne-a-1-000-euros-annonce-le-ministre-du-travail_8319531.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-toutes-les-retraites-seront-indexees-a-100-sur-l-inflation-en-cas-de-49-3-mais-l-abattement-sera-plafonne-a-1-000-euros-annonce-le-ministre-du-travail_8319531.html",
+      "publication": "Tue, 08 Dec 2026 10:04:24 +0100",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8099,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "2c1f9ad92cef899eb3d506a3",
+      "titre": "Budget de la sécu : Lecornu engage un 49.3, l'opposition de gauche dépose des motions de censure",
+      "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+      "urlEffective": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+      "publication": "Tue, 08 Dec 2026 09:47:49 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9234,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "be8d2ea8477bfd4c16fa6c78",
+      "titre": "La France obtient de la Commission européenne le financement de son programme nucléaire",
+      "url": "https://www.france24.com/fr/france/20261208-co%C3%BBt-financement-prix-ce-que-contient-nouveau-programme-nucl%C3%A9aire-epr2-france",
+      "urlEffective": "https://www.france24.com/fr/france/20261208-co%C3%BBt-financement-prix-ce-que-contient-nouveau-programme-nucl%C3%A9aire-epr2-france",
+      "publication": "Tue, 08 Dec 2026 09:23:08 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8371,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "52c7b629747d66e5c0e30592",
+      "titre": "Rencontre entre Giorgia Meloni et Marine Le Pen : \"J'ouvre le réseau européen qui est le mien (...) pour multiplier justement les alliances possibles\", confie Marion Maréchal",
+      "url": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html",
+      "publication": "Tue, 08 Dec 2026 09:10:29 +0100",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 17663,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "03ed611e6549650cf9c07eb4",
+      "titre": "EDITO. Attaquer la presse est une vieille ficelle des politiques mais la violence verbale de Jean-Luc Mélenchon est inédite",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html",
+      "publication": "Tue, 08 Dec 2026 08:22:17 +0100",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10264,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3b5603a8e67d0885d3ba40b5",
+      "titre": "Le budget de la Sécurité sociale à nouveau étudié à l'Assemblée, avec la menace d'un recours au 49.3",
+      "url": "https://www.franceinfo.fr/economie/budget/le-budget-de-la-securite-sociale-a-nouveau-etudie-a-l-assemblee-avec-la-menace-d-un-recours-au-49-3_8319426.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/le-budget-de-la-securite-sociale-a-nouveau-etudie-a-l-assemblee-avec-la-menace-d-un-recours-au-49-3_8319426.html",
+      "publication": "Tue, 08 Dec 2026 08:13:59 +0100",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8892,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "33b637c3564f27f635e77abb",
+      "titre": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html",
+      "publication": "Tue, 08 Dec 2026 08:08:57 +0100",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9124,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6b5b84cba357e29678297986",
+      "titre": "Vincent Bolloré affronte le procès pour corruption qu'il tente d'éviter depuis près d'une décennie",
+      "url": "https://www.france24.com/fr/france/20261208-vincent-bollore-affronte-le-proces-pour-corruption-qu-il-tente-d-%C3%A9viter-depuis-pres-une-decennie",
+      "urlEffective": "https://www.france24.com/fr/france/20261208-vincent-bollore-affronte-le-proces-pour-corruption-qu-il-tente-d-%C3%A9viter-depuis-pres-une-decennie",
+      "publication": "Tue, 08 Dec 2026 06:03:33 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12366,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "9fea28b359a9dffa6d6a2f83",
+      "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+      "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+      "publication": "Tue, 08 Dec 2026 05:57:29 +0100",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12375,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "nucleaire",
+          "theme": "ecologie",
+          "passageSource": "Dans une tribune publiée par Le Figaro en 2021, Marine Le Pen défendait la construction de nouveaux EPR, la modernisation du parc actuel et des \"travaux de recherche visant à doter la France de réacteurs à neutrons rapides à moyen terme\" .",
+          "motsCommuns": [
+            "nouveaux",
+            "reacteurs"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "nucleaire",
+          "theme": "ecologie",
+          "passageSource": "Dans une tribune publiée par L'Opinion en 2021, David Lisnard proposait aussi de prolonger la durée de vie des réacteurs nucléaires jusqu'à 60 ans, d'engager une première série de construction de six EPR de nouvelle génération ou encore de déployer des mini-réacteurs afin de renouveler le parc actuel.",
+          "motsCommuns": [
+            "nucleaires",
+            "reacteurs"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "raphael-glucksmann"
+          ],
+          "questionId": "nucleaire",
+          "theme": "ecologie",
+          "passageSource": "\"Nous prolongerons et sécuriserons les réacteurs nucléaires existants\", détaille aussi le projet écologique (PDF) de Raphaël Glucksmann.",
+          "motsCommuns": [
+            "nucleaires",
+            "reacteurs"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe"
+          ],
+          "questionId": "nucleaire",
+          "theme": "ecologie",
+          "passageSource": "Edouard Philippe veut construire huit nouveaux réacteurs EPR",
+          "motsCommuns": [
+            "construire",
+            "nouveaux",
+            "reacteurs"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "bruno-retailleau"
+          ],
+          "questionId": "nucleaire",
+          "theme": "ecologie",
+          "passageSource": "Bruno Retailleau souhaite également construire de nouveaux réacteurs.",
+          "motsCommuns": [
+            "construire",
+            "nouveaux",
+            "reacteurs"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
       "id": "72f186a63ec568044e56fcf0",
       "titre": "Propos d'Édouard Philippe sur les casseurs : \"Peut-être que ça a été maladroit\", reconnaît l'élue Horizons Marie-Agnès Poussier-Winsback, qui estime que \"c'est beaucoup trop de polémique pour ces mots\"",
       "url": "https://www.franceinfo.fr/politique/edouard-philippe/propos-d-edouard-philippe-sur-les-casseurs-peut-etre-que-ca-a-ete-maladroit-reconnait-l-elue-horizons-marie-agnes-poussier-winsback-qui-estime-que-c-est-beaucoup-trop-de-polemique-pour-ces-mots_8266460.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -13818,6 +14101,134 @@
       "motif": null,
       "versionDiagnostic": 23,
       "nombreCaracteres": 2495,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "068f7641b90a3844348c8e5d",
+      "titre": "Quelles valeurs en 2050 ? Les valeurs dans le champ social - rapport d'information n° 733",
+      "url": "http://www.senat.fr/notice-rapport/2025/r25-733-notice.html",
+      "urlEffective": "https://www.senat.fr/notice-rapport/2025/r25-733-notice.html",
+      "publication": "Thu,11 Jun 2026 12:21:56 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 1717,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "335b58b03af4a9d32f4be2a5",
+      "titre": "Budget 2027 - texte N° 263",
+      "url": "http://www.senat.fr/leg/pjl26-263.html",
+      "urlEffective": "https://www.senat.fr/leg/pjl26-263.html",
+      "publication": "Thu,10 Dec 2026 18:49:08 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 538,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6ec20de4495a7f94cac5dc89",
+      "titre": "Financements innovants, emplois de demain et futur de la mobilité : la délégation à la prospective lance ses travaux et nomme ses rapporteurs",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/financements-innovants-emplois-de-demain-et-futur-de-la-mobilite.html",
+      "urlEffective": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/financements-innovants-emplois-de-demain-et-futur-de-la-mobilite.html",
+      "publication": "Thu,10 Dec 2026 17:03:01 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 1863,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "f30d3ce3d5ff4e2227431b7d",
+      "titre": "Résilience et cybersécurité : un accord de CMP qui ouvre la voie à la transposition des directives REC, NIS 2 et DORA",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/resilience-et-cybersecurite-accord-de-cmp.html",
+      "urlEffective": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/resilience-et-cybersecurite-accord-de-cmp.html",
+      "publication": "Thu,10 Dec 2026 16:47:19 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2668,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3e60ca5d1f7066e5c2bbdc04",
+      "titre": "Bureau du Sénat du jeudi 10 décembre 2026",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/bureau-du-senat-du-jeudi-10-decembre-2026.html",
+      "urlEffective": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/bureau-du-senat-du-jeudi-10-decembre-2026.html",
+      "publication": "Thu,10 Dec 2026 14:27:12 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 5115,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "b2e259240dae9f9aed9bed11",
+      "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - rapport n° 246",
+      "url": "http://www.senat.fr/rap/l26-246/l26-246.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-246/l26-246.html",
+      "publication": "Thu,10 Dec 2026 11:05:58 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 666,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "f60a278abaa529bcdb7b4aea",
+      "titre": "« Mamans solos » : un allègement fiscal au titre des pensions alimentaires reçues",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/mamans-solos-un-allegement-fiscal-au-titre-des-pensions-alimentaires-recues.html",
+      "urlEffective": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/mamans-solos-un-allegement-fiscal-au-titre-des-pensions-alimentaires-recues.html",
+      "publication": "Thu,10 Dec 2026 08:26:33 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3129,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6076759e5b3e7388f46c9187",
+      "titre": "Renforcement de l'attractivité de l'épargne salariale - texte de la commission N° 250",
+      "url": "http://www.senat.fr/leg/ppl26-250.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-250.html",
+      "publication": "Thu,10 Dec 2026 02:03:33 GMT",
+      "analyseLe": "2026-12-12T23:06:48.033354+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 545,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -22025,10 +22436,10 @@
     }
   ],
   "statistiques": {
-    "documents": 1017,
-    "textesLus": 1011,
+    "documents": 1035,
+    "textesLus": 1029,
     "pdfLus": 0,
-    "passagesCandidats": 277,
+    "passagesCandidats": 283,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,

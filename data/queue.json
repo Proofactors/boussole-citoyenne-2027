@@ -31866,5 +31866,400 @@
     "review": null,
     "detectedAt": "2026-12-12T00:31:29.049597+00:00",
     "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "fb27edc7f05394a37d6650e3": {
+    "id": "fb27edc7f05394a37d6650e3",
+    "status": "a_examiner",
+    "feed": "senat-textes",
+    "title": "Environnement numérique responsable pour les enfants (EU Kids act) - texte N° 230",
+    "url": "http://www.senat.fr/leg/ppr26-230.html",
+    "sourcePublishedAt": "Sat,12 Dec 2026 02:03:48 GMT",
+    "excerpt": "Proposition de résolution sur la proposition de règlement du Parlement européen et du Conseil relatif à un environnement numérique responsable et digne de confiance dans l'UE pour les enfants (EU KIDS ACT) - COM(2026) 681 final : texte N° 230 de Mme Catherine MORIN-DESAILLY et M. Pierre OUZOULIAS, déposé au Sénat le 3 décembre 2026",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:38.067091+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "3e881c3f24be1c5b4eaa916c": {
+    "id": "3e881c3f24be1c5b4eaa916c",
+    "status": "a_examiner",
+    "feed": "senat-rapports",
+    "title": "Cohésion républicaine par la lutte contre le racisme et l'antisémitisme - rapport n° 251",
+    "url": "http://www.senat.fr/rap/l26-251/l26-251.html",
+    "sourcePublishedAt": "Sat,12 Dec 2026 02:03:48 GMT",
+    "excerpt": "Rapport n° 251 de M. Jean-Baptiste BLANC, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme (9 décembre 2026)",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.427816+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "f0c2ec6b8adc1a321a341d4c": {
+    "id": "f0c2ec6b8adc1a321a341d4c",
+    "status": "a_examiner",
+    "feed": "senat-rapports",
+    "title": "Résilience des infrastructures critiques et renforcement de la cybersécurité - rapport n° 266",
+    "url": "http://www.senat.fr/rap/l26-266/l26-266.html",
+    "sourcePublishedAt": "Sat,12 Dec 2026 02:03:48 GMT",
+    "excerpt": "Rapport n° 266 de MM. Damien MICHALLET, sénateur et Éric BOTHOREL, député, fait au nom de la commission mixte paritaire, sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (10 décembre 2026)",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.429395+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "06ca1e26d0cdae503c16dfeb": {
+    "id": "06ca1e26d0cdae503c16dfeb",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Gérard Filoche, figure du PS puis de la gauche de la gauche, est mort à l'âge de 80 ans",
+    "url": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 21:30:13 +0100",
+    "excerpt": "\"Sa disparition endeuille la gauche\", écrit sa famille, qui a annoncé la nouvelle.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.622535+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "99b09f310c644ad1b7851565": {
+    "id": "99b09f310c644ad1b7851565",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins",
+    "url": "https://www.franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 23:51:39 +0100",
+    "excerpt": "En déplacement à Mayotte, Marine Le Pen met en avant ses positions sur l’immigration et la sécurité, tandis que Jean-Luc Mélenchon, présent en Martinique, défend son programme sur la vie chère et l’environnement. À distance, les deux candidats cherchent à mobiliser des électeurs ultramarins dont le vote pèse de plus en plus dans leur stratégie politique.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.624613+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "637f69bde36d4e511cc23363": {
+    "id": "637f69bde36d4e511cc23363",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "David Lisnard : \"C'est la droite de François Fillon qu'il est en train de reconstruire\", assure Carl Meeus, rédacteur en chef du Figaro Magazine",
+    "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-c-est-la-droite-de-francois-fillon-qu-il-est-en-train-de-reconstruire-assure-carl-meeus-redacteur-en-chef-du-figaro-magazine_8327004.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 19:57:49 +0100",
+    "excerpt": "Laurent Joffrin, directeur du quotidien le Libre journal, et Carl Meeus, rédacteur en chef du Figaro Magazine, étaient les invités du Duel de franceinfo ce samedi 12 décembre. Ils sont notamment revenus sur la percée de David Lisnard dans la campagne présidentielle.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.626568+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "334e3d320fa66964c923a63b": {
+    "id": "334e3d320fa66964c923a63b",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
+    "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 19:24:50 +0100",
+    "excerpt": "De ses attaques contre BFMTV à ses invectives contre plusieurs titres de la presse écrite, Jean-Luc Mélenchon multiplie les sorties hostiles envers les médias. Le leader de La France insoumise dénonce régulièrement leur traitement de l’actualité et la concentration des médias entre les mains de quelques grands groupes, au risque d’entretenir la défiance envers les journalistes.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.628751+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "5f69e3572c6a26e1c1f6f55d": {
+    "id": "5f69e3572c6a26e1c1f6f55d",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron",
+    "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 17:20:02 +0100",
+    "excerpt": "À quelques mois de la fin de son quinquennat, Emmanuel Macron était à l'Ecole de guerre, à Paris, jeudi, pour exposer sa vision de la défense française pour les dix prochaines années.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "dissuasion-europeenne",
+      "ukraine",
+      "frexit",
+      "defense-europeenne",
+      "contribution-ue"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.630371+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "73be3ddbda45f2be19187d30": {
+    "id": "73be3ddbda45f2be19187d30",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Ça peut donner une forme de mauvaise conscience\" : le résultat du vote des Ecologistes sur l'alliance avec Jean-Luc Mélenchon attendu dimanche matin, en pleine nouvelle polémique visant LFI",
+    "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 17:41:57 +0100",
+    "excerpt": "Les militants verts votent sur le ralliement à la campagne du leader insoumis et l'abandon de la candidature de Marine Tondelier. Mais le scrutin est percuté par les révélations de posts antisémites ou complotistes relayés sur les comptes Facebook de Jean-Luc Mélenchon.",
+    "personalitiesSuggested": [
+      "marine-tondelier"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.632341+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "228910d0a5c32ab254b8b2a8": {
+    "id": "228910d0a5c32ab254b8b2a8",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Le Code du travail est-il un boulet pour les entreprises ?",
+    "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 17:19:08 +0100",
+    "excerpt": "David Lisnard, candidat Nouvelle Énergie à l’élection présidentielle, pointe souvent le Code du travail. Selon lui, il pèse sur les entreprises et sur l’innovation. La France est-elle vraiment la championne du monde des règles inutiles ? Les équipes de France Télévisions ont vérifié.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [
+      "primaute-ue"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.634092+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "8432b0b266d138b2ddd110c9": {
+    "id": "8432b0b266d138b2ddd110c9",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Présidentielle 2027 : la bataille des Outre-mer",
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/presidentielle-2027-la-bataille-des-outre-mer_8326680.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 16:36:54 +0100",
+    "excerpt": "L’outre-mer est une étape stratégique à quatre mois de la présidentielle. Tandis qu’Emmanuel Macron est aux Antilles pour une tournée-bilan, Jean-Luc Mélenchon, lui, est en Martinique et est attendu en Guadeloupe. Quant à Marine Le Pen, elle a choisi Mayotte, dans l’océan Indien, pour faire campagne.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.635813+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "da01b93d44e071f8004e296c": {
+    "id": "da01b93d44e071f8004e296c",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Avec David Lisnard, \"Nous allons transformer l'État\" promet Hervé Novelli, coordinateur du projet présidentiel de David Lisnard",
+    "url": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 12:16:18 +0100",
+    "excerpt": "Le \"cœur du projet\" de David Lisnard pour la présidentielle de 2027 est \"la réforme de la gouvernance du pays\", explique Hervé Novelli, coordinateur du projet présidentiel de David Lisnard et invité du \"8h30 franceinfo\" samedi 12 décembre. Ce projet comporte notamment des suppressions de postes de fonctionnaires, des suppressions de normes inutiles, une simplification du droit du travail, détaille-t-il.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.638055+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "5e870f2b61615aaa84216134": {
+    "id": "5e870f2b61615aaa84216134",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "L'hommage national à Ginette Kolinka, rescapée d'Auschwitz, aura lieu jeudi 17 décembre aux Invalides",
+    "url": "https://www.franceinfo.fr/politique/l-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-aura-lieu-jeudi-17-decembre-aux-invalides_8326428.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 10:27:19 +0100",
+    "excerpt": "La cérémonie sera présidée par Emmanuel Macron. Ginette Kolinka, née Cherkasky, avait été arrêtée en mars 1944 à Avignon, à l'âge de 19 ans, par la Gestapo, avant d'être déportée dans le camp d'extermination d'Auschwitz, en Pologne.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.639659+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "805abe5f22203323e6405c5f": {
+    "id": "805abe5f22203323e6405c5f",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
+    "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 09:49:17 +0100",
+    "excerpt": "L'ancien député et ancien ministre de Nicolas Sarkozy, coordinateur du projet présidentiel de David Lisnard, était l'invité de franceinfo samedi. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.641302+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "b1468431f07d7300e339e8e1": {
+    "id": "b1468431f07d7300e339e8e1",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
+    "url": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 09:30:33 +0100",
+    "excerpt": "Eric Chenut se dit \"extrêmement en colère\" à propos de la surtaxe sur les complémentaires santé, prévue dans le projet de loi de financement de la Sécurité sociale pour 2027.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "primaute-ue",
+      "extension-immigration-05"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.642857+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "f13c913e936ecccb99101518": {
+    "id": "f13c913e936ecccb99101518",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+    "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 13 Dec 2026 00:00:59 +0100",
+    "excerpt": "La journaliste s'est lancée dans la course à la présidentielle. Elle réunit ses soutiens à Paris samedi, s'indignant contre \"la disparition du bien commun\".",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.644360+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "d532a7d21e640e5e6f973445": {
+    "id": "d532a7d21e640e5e6f973445",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
+    "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 08:19:08 +0100",
+    "excerpt": "Arrivé à Fort-de-France samedi, le candidat insoumis entend notamment convaincre les abstentionnistes, dans des territoires où le sentiment d'être délaissé par l'État est fort.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.645893+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "d48e567b5e636b02857e2463": {
+    "id": "d48e567b5e636b02857e2463",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "En difficulté dans les sondages, Edouard Philippe pressé de questions sur le financement de sa campagne",
+    "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/en-difficulte-dans-les-sondages-edouard-philippe-presse-de-questions-sur-le-financement-de-sa-campagne_8303952.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 07:50:27 +0100",
+    "excerpt": "L'ancien Premier ministre, premier candidat déclaré à l'élection présidentielle de 2027, a indiqué avoir contracté un prêt personnel pour financer sa campagne.",
+    "personalitiesSuggested": [
+      "edouard-philippe"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:40.647298+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a736922bcfee9b33efeffbda": {
+    "id": "a736922bcfee9b33efeffbda",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"Ça peut donner une forme de mauvaise conscience\" : le résultat du vote des Ecologistes sur l'alliance avec Jean-Luc Mélenchon attendu dimanche matin, en pleine nouvelle polémique visant LFI",
+    "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 17:41:57 +0100",
+    "excerpt": "Les militants verts votent sur le ralliement à la campagne du leader insoumis et l'abandon de la candidature de Marine Tondelier. Mais le scrutin est percuté par les révélations de posts antisémites ou complotistes relayés sur les comptes Facebook de Jean-Luc Mélenchon.",
+    "personalitiesSuggested": [
+      "marine-tondelier"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:41.317438+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "5b847133c84c1a308229cf95": {
+    "id": "5b847133c84c1a308229cf95",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
+    "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 09:49:17 +0100",
+    "excerpt": "L'ancien député et ancien ministre de Nicolas Sarkozy, coordinateur du projet présidentiel de David Lisnard, était l'invité de franceinfo samedi. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:41.319145+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "e504ccf7b1ce3fbb89c18cb1": {
+    "id": "e504ccf7b1ce3fbb89c18cb1",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "En difficulté dans les sondages, Edouard Philippe pressé de questions sur le financement de sa campagne",
+    "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/en-difficulte-dans-les-sondages-edouard-philippe-presse-de-questions-sur-le-financement-de-sa-campagne_8303952.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 07:50:27 +0100",
+    "excerpt": "L'ancien Premier ministre, premier candidat déclaré à l'élection présidentielle de 2027, a indiqué avoir contracté un prêt personnel pour financer sa campagne.",
+    "personalitiesSuggested": [
+      "edouard-philippe"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:41.320609+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "7dbad770ddca10a68ee11b33": {
+    "id": "7dbad770ddca10a68ee11b33",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
+    "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 10:55:40 GMT",
+    "excerpt": "Arrivée samedi à Mayotte, Marine Le Pen entame une tournée en outre-mer, durant laquelle elle a mis l'accent sur l'immigration. La candidate d'extrême droite à la présidentielle a défendu ses propositions : fin du droit du sol, menace de couper l'aide au développement des Comores et \"zéro régularisation\".",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:41.694570+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "f8d9aa0a4f6a1b6f28fdecaf": {
+    "id": "f8d9aa0a4f6a1b6f28fdecaf",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "\"Pas à la hauteur\" : aux Antilles, Macron fait son mea culpa et promet de nouveaux moyens",
+    "url": "https://www.france24.com/fr/france/20261212-pas-%C3%A0-la-hauteur-aux-antilles-macron-fait-son-mea-culpa-et-promet-de-nouveaux-moyens",
+    "sourcePublishedAt": "Sat, 12 Dec 2026 07:00:53 GMT",
+    "excerpt": "Emmanuel Macron a entamé vendredi sa tournée-bilan aux Antilles en Martinique, qu'il poursuit samedi en Guadeloupe. Face aux crises persistantes, notamment celles des sargasses et de l'accès à l'eau, le président a reconnu que les résultats de ses deux mandats n'étaient \"pas à la hauteur\" et annoncé de nouvelles mesures, notamment contre le narcotrafic.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:41.696579+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a5ee7e71135aa7e61e34730d": {
+    "id": "a5ee7e71135aa7e61e34730d",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "En France, des manifestations dans plusieurs villes pour \"débrancher CNews\"",
+    "url": "https://www.france24.com/fr/france/20261211-en-france-des-manifestations-pour-d%C3%A9brancher-cnews-dans-plusieurs-villes",
+    "sourcePublishedAt": "Fri, 11 Dec 2026 23:35:38 GMT",
+    "excerpt": "Des associations antiracistes, antifascistes et féministes ont manifesté dimanche à Marseille et Paris samedi après-midi pour demander de \"débrancher\" CNews, symbole à leurs yeux de la montée des discours de rejet et de haine, ce que la chaîne réfute.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-12T23:06:41.698240+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
   }
 }
