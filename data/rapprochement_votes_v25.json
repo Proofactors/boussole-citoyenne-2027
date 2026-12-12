@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-11T00:12:39+00:00",
+  "generatedAt": "2026-12-12T00:32:00+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "2ea83cb4844822c28c2b00aa9b5c3c3c10286bf35a1ab4083d8dca5ada37e192",
+  "votesArchiveSha256": "dff917398f3f9d499be39540596c5e68bba6456941be808a3d646f6a9e6eeb3a",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -381,6 +381,20 @@
       },
       "scrutins": [
         {
+          "date": "2026-12-11",
+          "numero": "10420",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-11",
+          "numero": "10419",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
           "date": "2026-12-03",
           "numero": "10335",
           "titre": "l'amendement n° 60 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
@@ -547,20 +561,6 @@
           "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (première lecture).",
           "vote": "contre",
           "acteurRef": "PA722142"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9203",
-          "titre": "l'ensemble de la proposition de loi créant un corps de fonctionnaires de catégorie B pour les accompagnants d’élèves en situation de handicap (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA722142"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9202",
-          "titre": "l'article premier de la proposition de loi créant un corps de fonctionnaires de catégorie B pour les accompagnants d’élèves en situation de handicap (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA722142"
         }
       ]
     },
@@ -715,13 +715,27 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 109,
+        "pour": 111,
         "contre": 85,
         "abstention": 14,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-11",
+          "numero": "10420",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-11",
+          "numero": "10419",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-10",
           "numero": "10400",
@@ -2231,7 +2245,7 @@
       ],
       "decompte": {
         "pour": 314,
-        "contre": 321,
+        "contre": 304,
         "abstention": 61,
         "non-votant": 0,
         "conflit": 0
@@ -6989,125 +7003,6 @@
           "titre": "le sous-amendement n° 61 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9220",
-          "titre": "le sous-amendement n° 60 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9219",
-          "titre": "le sous-amendement n° 59 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9218",
-          "titre": "le sous-amendement n° 58 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9217",
-          "titre": "le sous-amendement n° 57 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9216",
-          "titre": "le sous-amendement n° 56 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9215",
-          "titre": "le sous-amendement n° 55 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9214",
-          "titre": "le sous-amendement n° 54 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9213",
-          "titre": "le sous-amendement n° 53 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9212",
-          "titre": "le sous-amendement n° 52 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9211",
-          "titre": "le sous-amendement n° 51 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9210",
-          "titre": "le sous-amendement n° 50 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9209",
-          "titre": "le sous-amendement n° 49 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9208",
-          "titre": "le sous-amendement n° 48 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9207",
-          "titre": "le sous-amendement n° 47 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9206",
-          "titre": "le sous-amendement n° 46 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9205",
-          "titre": "le sous-amendement n° 45 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9204",
-          "titre": "le sous-amendement n° 44 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
         }
       ]
     },
@@ -7220,6 +7115,13 @@
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-11",
+          "numero": "10420",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
         {
           "date": "2026-12-09",
           "numero": "10383",
@@ -7688,13 +7590,6 @@
           "titre": "la première partie du projet de loi de finances pour 2027 (première lecture).",
           "vote": "contre",
           "acteurRef": "PA609332"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9203",
-          "titre": "l'ensemble de la proposition de loi créant un corps de fonctionnaires de catégorie B pour les accompagnants d’élèves en situation de handicap (première lecture).",
-          "vote": "pour",
-          "acteurRef": "PA609332"
         }
       ]
     },
@@ -7713,5 +7608,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "9a8ad76f6ddebce72d9b3e777e0c7313f4baf3a370c8262e0dc31dc0cc42b067"
+  "actorsArchiveSha256": "848e68c5a54ee4d43a4cf61ee9f5d2ad5b82f433c293d037db2e2bca612bec6b"
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 35,
   "sources": {
     "jean-luc-melenchon": {
-      "sha256": "62e7b954d305321abf235cf373148ef8368ae76b70568c9a9722182f1a6ec62f",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "22488fb5ffd6670c7e21ff9f51fb68f1174b01ac8dc1c49f84f2ca4033143c8a",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://melenchon2027.fr/programme/livre",
       "nature": "programme_2027_publie"
     },
@@ -16,23 +16,23 @@
       "nature": "projet_de_parti_2026"
     },
     "juan-branco": {
-      "sha256": "6794ea0894ccebfeed5350ad615ac176db0ef8d26a150074c3cc892ffd3229d1",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "06696a80a88a90526c4a7e69ed33d6cbc2ec905a9e14bc189dc4a193bb8af01f",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://www.ruches.org/le-projet",
       "nature": "programme_2027_publie"
     },
     "nicolas-dupont-aignan": {
-      "sha256": "7d8a8af0eede5a32143100bef096e3f7308e925434ee358924590316d7c9029b",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "4a3b67e0921df67d07180e1cb8ed9a8ec47d9f7ca4a23e26213dc3e583710aff",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/",
       "nature": "propositions_2027_partielles"
     },
     "francis-lalanne": {
-      "sha256": "9bf6de99afeccc6b48dc7c5c95aee23dd02497fbe70a685b73a4878983485e44",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "c210c7bf09435aae12805a6bd74b7235c824cbc6778607df2564d1ad86a50c48",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://dieudolalanne2027.com/programme/",
       "nature": "programme_2027_partiel"
     },
@@ -44,44 +44,44 @@
       "nature": "documents_anterieurs_non_valides_2027"
     },
     "bruno-retailleau": {
-      "sha256": "3530c5829c2713c4d145e807b60783f387cf76ac3eab6d00704a02eeaf657481",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "39185470f0640cd427c9b6c3a2cfadd4d6bbf5dd32877c0736b32d2b4a7fbb81",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://republicains.fr/actualites/2026/01/07/nos-propositions-sur-le-travail-et-la-competitivite/",
       "nature": "propositions_officielles"
     },
     "edouard-philippe": {
-      "sha256": "a23fe8d49ef55e7ac414314499b4cc6db6265a783042a8cbd30860cd9233c07e",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "cef75a34188b9277825db66eb2c5fea6469765c9ae69c1f1e8cfa46cea4bacaf",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://horizonsleparti.fr/le-pole-idees/",
       "nature": "propositions_officielles"
     },
     "gabriel-attal": {
-      "sha256": "b06e29ddaadacfeef24a5801f3527bdd1a506554fd3b57847f72554c3b742424",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "8287bb886070d83d2386445dbc29d74175b135a5e03884f45748c060ac3c814d",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://parti-renaissance.fr/petitions/refonder-notre-systeme-de-retraite",
       "nature": "propositions_officielles"
     },
     "raphael-glucksmann": {
-      "sha256": "63816bc4d2d79e11f2b9889436541f268d92082ba7041d4005006cbe84549221",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "78bb70e486fe840025c18a43c106d26008344094a010cdd273a52cdb928a5dd2",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://glucks2027.fr/revolution-ecologique/",
       "nature": "propositions_2027_partielles"
     },
     "clara-egger": {
-      "sha256": "438cb85b6301a7de4c798430310141b358b4e740a46ec4aa7987622b7ed09ace",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "1b4e4c7009a939a6cbaa012c7f893f9c1c042fadac2755050089afeb0b413a84",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://solutiondemocratique.fr/programme-presidentielle/",
       "nature": "programme_2027_publie"
     },
     "david-lisnard": {
-      "sha256": "bf185e63e45c18f5942df6275e9d0f8e5697b5dfe9babc65b0fed86735e663bc",
-      "date_derniere_verification": "2026-12-11T00:12:58+00:00",
-      "date_changement": "2026-12-11T00:12:58+00:00",
+      "sha256": "d6b6a4544f05ea8e55c04c45a5845d113fe97bcf3432c0b3375647a39397217c",
+      "date_derniere_verification": "2026-12-12T00:32:21+00:00",
+      "date_changement": "2026-12-12T00:32:21+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/",
       "nature": "programme_2027_publie"
     }
