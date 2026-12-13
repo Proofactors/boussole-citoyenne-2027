@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-12T23:06:48.033354+00:00",
+  "generatedAt": "2026-12-13T22:51:37.338287+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -14234,6 +14234,22 @@
       "modificationPositions": false
     },
     {
+      "id": "9a188b321c8e5ac39f5befc2",
+      "titre": "Garantir la gratuité des parkings des hôpitaux publics - texte de la commission N° 258",
+      "url": "http://www.senat.fr/leg/ppl26-258.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-258.html",
+      "publication": "Thu,10 Dec 2026 02:03:33 GMT",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 563,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
       "id": "5a7262d1a266dbb1045ce678",
       "titre": "Les fusions de communes - Étude de législation comparée n° 363",
       "url": "http://www.senat.fr/notice-rapport/2026/lc363-notice.html",
@@ -16227,6 +16243,325 @@
       "motif": null,
       "versionDiagnostic": 23,
       "nombreCaracteres": 9985,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "99bf52329e1af8e00f9c946b",
+      "titre": "Après ses propos hostiles à l'Allemagne et ses projets de renforcement de son armée, Jean-Luc Mélenchon est à Berlin pour présenter son livre",
+      "url": "https://www.franceinfo.fr/politique/melenchon/les-relations-compliquees-de-jean-luc-melenchon-avec-l-allemagne_8301105.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/melenchon/les-relations-compliquees-de-jean-luc-melenchon-avec-l-allemagne_8301105.html",
+      "publication": "Thu, 26 Nov 2026 12:15:58 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9749,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "troupes-ukraine",
+          "theme": "europe",
+          "passageSource": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
+          "motsCommuns": [
+            "accord",
+            "ukraine"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "7298d7234c2046af0347ceea",
+      "titre": "Ouverture du procès d'Émilie König, \"l'égérie du jihad\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261126-ouverture-du-proc%C3%A8s-de-l-%C3%A9g%C3%A9rie-du-jihad",
+      "urlEffective": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261126-ouverture-du-proc%C3%A8s-de-l-%C3%A9g%C3%A9rie-du-jihad",
+      "publication": "Thu, 26 Nov 2026 12:02:28 GMT",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 3966,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "0e9b0fdd5ce735662a582e3e",
+      "titre": "Les informés du matin du jeudi 26 novembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-jeudi-26-novembre-2026_8278505.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-jeudi-26-novembre-2026_8278505.html",
+      "publication": "Thu, 26 Nov 2026 12:00:30 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7692,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "a757cfb23ad5301e2285bc3c",
+      "titre": "Nouveaux éléments de preuves sur les écrits antisémites attribués à Jordan Bardella",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/nouveaux-elements-de-preuves-sur-les-ecrits-antisemites-attribues-a-jordan-bardella_8301165.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jordan-bardella/nouveaux-elements-de-preuves-sur-les-ecrits-antisemites-attribues-a-jordan-bardella_8301165.html",
+      "publication": "Thu, 26 Nov 2026 11:29:54 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7096,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "830c422ba1be7cce8f4b5064",
+      "titre": "Propos antisémites de Jordan Bardella : Le Monde et Médiapart révèlent de nouveaux éléments",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-de-jordan-bardella-le-monde-et-m%C3%A9diapart-r%C3%A9v%C3%A8lent-de-nouveaux-%C3%A9l%C3%A9ments",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-de-jordan-bardella-le-monde-et-m%C3%A9diapart-r%C3%A9v%C3%A8lent-de-nouveaux-%C3%A9l%C3%A9ments",
+      "publication": "Thu, 26 Nov 2026 11:14:20 GMT",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2744,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "a27c91bc3d6a8c24d458fef9",
+      "titre": "Benoît Payan appelle Raphaël Glucksmann \"à se dépasser\" et \"à rassembler le plus largement possible\"",
+      "url": "https://www.franceinfo.fr/elections/benoit-payan-appelle-raphael-glucksmann-a-se-depasser-et-a-rassembler-le-plus-largement-possible_8301006.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/benoit-payan-appelle-raphael-glucksmann-a-se-depasser-et-a-rassembler-le-plus-largement-possible_8301006.html",
+      "publication": "Thu, 26 Nov 2026 10:38:40 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8582,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "f1dbc6e74ecab5361b4ef931",
+      "titre": "Benoît Payan appelle Raphaël Glucksmann \"à se dépasser\" et \"à rassembler le plus largement possible\"",
+      "url": "https://www.franceinfo.fr/elections/benoit-payan-appelle-raphael-glucksmann-a-se-depasser-et-a-rassembler-le-plus-largement-possible_8301006.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/benoit-payan-appelle-raphael-glucksmann-a-se-depasser-et-a-rassembler-le-plus-largement-possible_8301006.html",
+      "publication": "Thu, 26 Nov 2026 10:38:40 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8582,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "8cdfe103d00e98badef57edf",
+      "titre": "Les policiers appelés à se rassembler ce jeudi : \"Il y a un petit sentiment qu'on flatte la hiérarchie et pas les flics de base\", note le sociologue Michel Wieviorka",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-policiers-appeles-a-se-rassembler-ce-jeudi-il-y-a-un-petit-sentiment-qu-on-flatte-la-hierarchie-et-pas-les-flics-de-base-note-le-sociologue-michel-wieviorka_8301036.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-policiers-appeles-a-se-rassembler-ce-jeudi-il-y-a-un-petit-sentiment-qu-on-flatte-la-hierarchie-et-pas-les-flics-de-base-note-le-sociologue-michel-wieviorka_8301036.html",
+      "publication": "Thu, 26 Nov 2026 10:31:41 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 12855,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6e3150479abc001f89103ed9",
+      "titre": "Écrits antisémites attribués à Jordan Bardella : \"On a l'impression que tout coule sur le RN\", regrette le maire de Marseille",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-on-a-l-impression-que-tout-coule-sur-le-rn-regrette-le-maire-de-marseille_8301003.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-on-a-l-impression-que-tout-coule-sur-le-rn-regrette-le-maire-de-marseille_8301003.html",
+      "publication": "Thu, 26 Nov 2026 09:59:18 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8613,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "56229bbbd587508c576c9a2d",
+      "titre": "Écrits antisémites attribués à Jordan Bardella : \"On a l'impression que tout coule sur le RN\", regrette le maire de Marseille",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-on-a-l-impression-que-tout-coule-sur-le-rn-regrette-le-maire-de-marseille_8301003.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-on-a-l-impression-que-tout-coule-sur-le-rn-regrette-le-maire-de-marseille_8301003.html",
+      "publication": "Thu, 26 Nov 2026 09:59:18 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8613,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "3ed7c65a1645024ff782db09",
+      "titre": "Présidentielle 2027 : depuis la Mayenne, Raphaël Glucksmann dévoile son projet de \"Conseil des territoires\" pour donner plus de pouvoir aux élus locaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-depuis-la-mayenne-raphael-glucksmann-devoile-son-projet-de-conseil-des-territoires-pour-donner-plus-de-pouvoir-aux-elus-locaux_8300955.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-depuis-la-mayenne-raphael-glucksmann-devoile-son-projet-de-conseil-des-territoires-pour-donner-plus-de-pouvoir-aux-elus-locaux_8300955.html",
+      "publication": "Thu, 26 Nov 2026 09:31:17 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9319,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "raphael-glucksmann"
+          ],
+          "questionId": "extension-societe-03",
+          "theme": "societe",
+          "passageSource": "\"On a essayé pendant des années et des années un système vertical où les territoires étaient méprisés\" , affirme Raphaël Glucksmann qui souhaite redonner du pouvoir aux élus locaux en les concertant davantage.",
+          "motsCommuns": [
+            "davantage",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "d9f0408f1c8532e90e029c23",
+      "titre": "Présidentielle 2027 : depuis la Mayenne, Raphaël Glucksmann dévoile son projet de \"Conseil des territoires\" pour donner plus de pouvoir aux élus locaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-depuis-la-mayenne-raphael-glucksmann-devoile-son-projet-de-conseil-des-territoires-pour-donner-plus-de-pouvoir-aux-elus-locaux_8300955.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-depuis-la-mayenne-raphael-glucksmann-devoile-son-projet-de-conseil-des-territoires-pour-donner-plus-de-pouvoir-aux-elus-locaux_8300955.html",
+      "publication": "Thu, 26 Nov 2026 09:31:17 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9319,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "raphael-glucksmann"
+          ],
+          "questionId": "extension-societe-03",
+          "theme": "societe",
+          "passageSource": "\"On a essayé pendant des années et des années un système vertical où les territoires étaient méprisés\" , affirme Raphaël Glucksmann qui souhaite redonner du pouvoir aux élus locaux en les concertant davantage.",
+          "motsCommuns": [
+            "davantage",
+            "pouvoir"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "0ba5d506fbb088d4a9c41423",
+      "titre": "Présidentielle 2027 : \"Je compte continuer à déranger ce petit théâtre\", déclare David Lisnard",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/presidentielle-2027-je-compte-continuer-a-deranger-ce-petit-theatre-declare-david-lisnard_8300889.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/david-lisnard/presidentielle-2027-je-compte-continuer-a-deranger-ce-petit-theatre-declare-david-lisnard_8300889.html",
+      "publication": "Thu, 26 Nov 2026 08:51:49 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9428,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "db44fe388741c5957d690e92",
+      "titre": "Écrits antisémites : accablé par de nouveaux éléments, Jordan Bardella conteste formellement",
+      "url": "https://www.france24.com/fr/france/20261126-%C3%A9crits-antis%C3%A9mites-de-nouveaux-%C3%A9l%C3%A9ments-accablent-jordan-bardella",
+      "urlEffective": "https://www.france24.com/fr/france/20261126-%C3%A9crits-antis%C3%A9mites-de-nouveaux-%C3%A9l%C3%A9ments-accablent-jordan-bardella",
+      "publication": "Thu, 26 Nov 2026 06:58:38 GMT",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8546,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "9cd45992784ca2ff6112f6c5",
+      "titre": "\"C'est la confirmation de mon identité politique\" : comment David Lisnard compte utiliser son image de maire pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/c-est-la-confirmation-de-mon-identite-politique-comment-david-lisnard-compte-utiliser-son-image-de-maire-pour-la-presidentielle_8296046.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/c-est-la-confirmation-de-mon-identite-politique-comment-david-lisnard-compte-utiliser-son-image-de-maire-pour-la-presidentielle_8296046.html",
+      "publication": "Thu, 26 Nov 2026 05:56:53 +0100",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 14007,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "48087415918fa42902048577",
+      "titre": "Le procès d'Émilie König, propagandiste du jihad, s'ouvre devant la cour d'assises spéciale de Paris",
+      "url": "https://www.france24.com/fr/france/20261126-le-proc%C3%A8s-d-%C3%A9milie-k%C3%B6nig-propagandiste-du-jihad-s-ouvre-devant-la-cour-d-assises-sp%C3%A9ciale-de-paris",
+      "urlEffective": "https://www.france24.com/fr/france/20261126-le-proc%C3%A8s-d-%C3%A9milie-k%C3%B6nig-propagandiste-du-jihad-s-ouvre-devant-la-cour-d-assises-sp%C3%A9ciale-de-paris",
+      "publication": "Thu, 26 Nov 2026 05:31:24 GMT",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8342,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -18586,13 +18921,13 @@
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261112-france-le-pays-devient-il-le-nouvel-eldorado-des-data-centers",
       "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261112-france-le-pays-devient-il-le-nouvel-eldorado-des-data-centers",
       "publication": "Thu, 12 Nov 2026 16:12:15 GMT",
-      "analyseLe": "2026-11-23T08:44:47.458444+00:00",
+      "analyseLe": "2026-12-13T22:51:37.338287+00:00",
       "lecture": "indisponible",
       "formatDetecte": "indisponible",
-      "motif": "http_404",
+      "motif": "http_403",
       "versionDiagnostic": 23,
       "nombreCaracteres": 0,
-      "tentatives": 2,
+      "tentatives": 3,
       "passages": [],
       "modificationPositions": false
     },
@@ -22436,16 +22771,15 @@
     }
   ],
   "statistiques": {
-    "documents": 1035,
-    "textesLus": 1029,
+    "documents": 1052,
+    "textesLus": 1046,
     "pdfLus": 0,
-    "passagesCandidats": 283,
+    "passagesCandidats": 286,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,
-      "http_404": 1,
-      "reseau_TimeoutError": 1,
-      "http_403": 3
+      "http_403": 4,
+      "reseau_TimeoutError": 1
     }
   },
   "publicationAutomatiquePositions": false
