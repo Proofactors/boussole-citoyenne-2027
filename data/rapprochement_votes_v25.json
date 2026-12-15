@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-13T22:52:05+00:00",
+  "generatedAt": "2026-12-15T03:38:56+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "36ab0b016e0638dec88b3925859a824dc80fda42a19d9036ef623641dea63c42",
+  "votesArchiveSha256": "f63191d539687b5c5d52283908c3f081bfb480a7e405dd6821a0aad3532e8d6d",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -15,13 +15,34 @@
         "PA720614"
       ],
       "decompte": {
-        "pour": 5,
+        "pour": 8,
         "contre": 1,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-14",
+          "numero": "10427",
+          "titre": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA720614"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10426",
+          "titre": "l'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA720614"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10425",
+          "titre": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA720614"
+        },
         {
           "date": "2026-12-09",
           "numero": "10383",
@@ -102,13 +123,27 @@
         "PA722190"
       ],
       "decompte": {
-        "pour": 14,
+        "pour": 16,
         "contre": 10,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-14",
+          "numero": "10427",
+          "titre": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10426",
+          "titre": "l'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
         {
           "date": "2026-12-09",
           "numero": "10383",
@@ -373,13 +408,48 @@
         "PA722142"
       ],
       "decompte": {
-        "pour": 7,
+        "pour": 12,
         "contre": 19,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-14",
+          "numero": "10425",
+          "titre": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10424",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10423",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10422",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10421",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
         {
           "date": "2026-12-11",
           "numero": "10420",
@@ -715,13 +785,34 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 111,
+        "pour": 114,
         "contre": 85,
         "abstention": 14,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-14",
+          "numero": "10424",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10422",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10421",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-11",
           "numero": "10420",
@@ -2244,13 +2335,20 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 314,
-        "contre": 304,
+        "pour": 315,
+        "contre": 297,
         "abstention": 61,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-14",
+          "numero": "10427",
+          "titre": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
         {
           "date": "2026-12-09",
           "numero": "10383",
@@ -6954,55 +7052,6 @@
           "titre": "le sous-amendement n° 68 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
           "vote": "contre",
           "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9227",
-          "titre": "le sous-amendement n° 67 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9226",
-          "titre": "le sous-amendement n° 66 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9225",
-          "titre": "le sous-amendement n° 65 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9224",
-          "titre": "le sous-amendement n° 64 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9223",
-          "titre": "le sous-amendement n° 63 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9222",
-          "titre": "le sous-amendement n° 62 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
-        },
-        {
-          "date": "2026-10-29",
-          "numero": "9221",
-          "titre": "le sous-amendement n° 61 de M. Bernhardt à l'amendement n° 2 de M. Tryzna à l'article premier de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
-          "vote": "contre",
-          "acteurRef": "PA1567"
         }
       ]
     },
@@ -7108,13 +7157,41 @@
         "PA609332"
       ],
       "decompte": {
-        "pour": 36,
+        "pour": 40,
         "contre": 27,
         "abstention": 5,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-14",
+          "numero": "10427",
+          "titre": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10424",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10423",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
+        {
+          "date": "2026-12-14",
+          "numero": "10422",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
         {
           "date": "2026-12-11",
           "numero": "10420",
@@ -7608,5 +7685,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "3f2b7136d2be8a478f24942536e58e88a4afa70098ce99feaf97bc18e7b1a3d9"
+  "actorsArchiveSha256": "e9f1d7db944ee1041d95f94793c684f727803960b40bf2c61aa8b1f907516d2f"
 }

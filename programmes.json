@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date_generation": "2026-12-13T22:52:27+00:00",
+  "date_generation": "2026-12-15T03:39:14+00:00",
   "avertissement": "Référencement des programmes officiels, non validation de toutes leurs mesures. Aucune position politique n’est inférée.",
   "sources": [
     {
@@ -12,8 +12,8 @@
       "statut_editorial": "programme_2027_publie",
       "note_editoriale": "Texte officiel en ligne de la 5e édition de L’Avenir en commun, publié le 6 novembre 2026. La page d’index renvoie aux chapitres : la couverture exhaustive nécessite le suivi de ces pages.",
       "statut": "programme_officiel_reference",
-      "date_verification": "2026-12-13T22:52:07+00:00",
-      "empreinte_sha256": "8e5b9672bc40b6ac3c3c9081608c0acb1f098872b77bdb07c4eee24b49f844f1",
+      "date_verification": "2026-12-15T03:38:59+00:00",
+      "empreinte_sha256": "36807026f968845355bd9ab5462e628483e869556e1cd2690d72348b2d9546a7",
       "aperçu": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle Aller au contenu Accueil Programme Découvrir le programme L’Avenir en"
     },
     {
@@ -25,7 +25,7 @@
       "statut_editorial": "programme_2027_publie",
       "note_editoriale": "Pour une prospérité écologique, document officiel des Écologistes, juillet 2026; programme du parti, non validation de candidature.",
       "statut": "indisponible",
-      "date_verification": "2026-12-13T22:52:08+00:00",
+      "date_verification": "2026-12-15T03:39:00+00:00",
       "empreinte_sha256": null,
       "diagnostic": "ValueError: Document trop volumineux"
     },
@@ -38,8 +38,8 @@
       "statut_editorial": "programme_2027_publie",
       "note_editoriale": "La Voie : 845 mesures présentées en 24 thèmes",
       "statut": "programme_officiel_reference",
-      "date_verification": "2026-12-13T22:52:11+00:00",
-      "empreinte_sha256": "087dc430656b88310c353441ac5f96c9a6064b8eba1854dd8de2ad2c9f477e4a",
+      "date_verification": "2026-12-15T03:39:02+00:00",
+      "empreinte_sha256": "3b40cfc2d1d31122b9248870ef0bffd3ffd5206fe824ea0cf89612dc1109c6dc",
       "aperçu": "La Voie — Programme de Juan Branco pour 2027 Le Mouvement Branco 2027 Ressources Contact L’application Faire un don Connexion Le Mouvement Un mouvement citoyen organisé en cellules"
     },
     {
@@ -51,8 +51,8 @@
       "statut_editorial": "propositions_2027_partielles",
       "note_editoriale": "Présentation du projet économique 2027 le 12 novembre 2026; document thématique non programme intégral.",
       "statut": "programme_officiel_reference",
-      "date_verification": "2026-12-13T22:52:14+00:00",
-      "empreinte_sha256": "09c6908d9642a354ca2a39e44012f7cc74d2e7caa3dd8aba5494dbbc62625907",
+      "date_verification": "2026-12-15T03:39:04+00:00",
+      "empreinte_sha256": "4af7c6afdbb0ebc2d62afe293e0e7c38524dcc2cb915e7b96e34095a20fa304f",
       "aperçu": "Présentation du projet économique 2027 - DUPONT-AIGNAN 2027 Skip to content Skip to footer DUPONT-AIGNAN 2027 Aider Donner Actualités Parrainages Projet Réseaux sociaux Nicolas Dup"
     },
     {
@@ -64,8 +64,8 @@
       "statut_editorial": "programme_2027_partiel",
       "note_editoriale": "Le Projet 2027 : propositions organisées en rubriques",
       "statut": "programme_officiel_reference",
-      "date_verification": "2026-12-13T22:52:15+00:00",
-      "empreinte_sha256": "07513b48e3adb24a86dee479e030ca4dfc01a2512112ea0e7075a475b55cbd11",
+      "date_verification": "2026-12-15T03:39:05+00:00",
+      "empreinte_sha256": "3a6a2e7c618f38a08c689dc88687f71182b5feeb1c72bbbd0256b6a04d788c44",
       "aperçu": "Programme - Dieudonné et Francis Lalanne : Campagne présidentielle 2027 ☀ Dieudo Lalanne 2027 — Pour une France Libre, Souveraine et Solaire ☀ ☀ DIEUDO LALANNE 2027 Accueil La Tour"
     },
     {
@@ -77,7 +77,7 @@
       "statut_editorial": "documents_anterieurs_non_valides_2027",
       "note_editoriale": "Livrets antérieurs : la rubrique RN les rattache à la présidentielle 2022",
       "statut": "indisponible",
-      "date_verification": "2026-12-13T22:52:15+00:00",
+      "date_verification": "2026-12-15T03:39:06+00:00",
       "empreinte_sha256": null,
       "diagnostic": "HTTPError: HTTP Error 307: Temporary Redirect"
     },
@@ -90,8 +90,8 @@
       "statut_editorial": "propositions_officielles",
       "note_editoriale": "Propositions thématiques : pas un programme 2027 intégral",
       "statut": "page_officielle_a_examiner",
-      "date_verification": "2026-12-13T22:52:16+00:00",
-      "empreinte_sha256": "51074f35fca2be7b179c3d9d40370958426e424b5cb642f7f85bec7e5d44a3f1",
+      "date_verification": "2026-12-15T03:39:06+00:00",
+      "empreinte_sha256": "8b3f1bf55fbe9883502a8470ef754745a81c0b671e82924d6940fdb7f0673e49",
       "aperçu": "Nos propositions sur le travail et la compétitivité - Les Républicains Skip to the content Qui sommes-nous ? Votre Fédération Nos propositions Actualités Je donne J'adhère Qui somm"
     },
     {
@@ -103,8 +103,8 @@
       "statut_editorial": "propositions_officielles",
       "note_editoriale": "Notes et travaux du pôle Idées : pas un programme 2027 intégral",
       "statut": "page_officielle_a_examiner",
-      "date_verification": "2026-12-13T22:52:17+00:00",
-      "empreinte_sha256": "58b40270adeac4be44556f9f093e2892d07f553bf1d6182aea6ca9c7595dbeec",
+      "date_verification": "2026-12-15T03:39:08+00:00",
+      "empreinte_sha256": "91c65585111345f183936f451ec5faba14cccc2467a0a643f244d721a815c320",
       "aperçu": "Le pôle Idées - Horizons Le parti Le parti Les instances nationales Iéna Commission nationale d’investiture Les parlementaires L’Assemblée des maires Secrétaires nationaux Le pôle "
     },
     {
@@ -116,8 +116,8 @@
       "statut_editorial": "propositions_officielles",
       "note_editoriale": "Propositions thématiques concernant notamment les retraites",
       "statut": "page_officielle_a_examiner",
-      "date_verification": "2026-12-13T22:52:19+00:00",
-      "empreinte_sha256": "27315eadd215f29c264ffc9a9bf3e123743c6437e28e43910399b81e50cffd80",
+      "date_verification": "2026-12-15T03:39:09+00:00",
+      "empreinte_sha256": "e2797964f6de0525921eb27c024a631fbc5487d26f281805c085cdb492843bba",
       "aperçu": "Bâtissons un nouveau modèle de retraite Le parti Nos départements Nos événements Mon espace J'adhère Votre signature a été confirmée Bâtissons un nouveau modèle de retraite Âge de "
     },
     {
@@ -129,8 +129,8 @@
       "statut_editorial": "propositions_2027_partielles",
       "note_editoriale": "Livret thématique (24 pages), annoncé le 9 novembre 2026 ; ne constitue pas le programme présidentiel complet.",
       "statut": "page_officielle_a_examiner",
-      "date_verification": "2026-12-13T22:52:20+00:00",
-      "empreinte_sha256": "db1d0943b88fc84068cf291871fa1e5d3d2d285466ab43d6c3a9f521fcffb787",
+      "date_verification": "2026-12-15T03:39:09+00:00",
+      "empreinte_sha256": "b8f660d68c7c9a89cf0f423bc5b2a4c1f1933b2615e93e9e5dabf50a4f5c26bf",
       "aperçu": "Révolution écologique : les premiers 100 jours – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027 Aller au contenu Accueil Les 100 jours Simulateur de salaire Conta"
     },
     {
@@ -142,8 +142,8 @@
       "statut_editorial": "programme_2027_publie",
       "note_editoriale": "Programme présidentiel 2027 présenté par Solution Démocratique, 5 novembre 2026.",
       "statut": "programme_officiel_reference",
-      "date_verification": "2026-12-13T22:52:22+00:00",
-      "empreinte_sha256": "2028668f6674598f3f425c49966fe646ba46ec0edc354166d3d15234faa7c2be",
+      "date_verification": "2026-12-15T03:39:11+00:00",
+      "empreinte_sha256": "f315b2d2990429295dd51ab78aec5e21510536af07db84369dc0d8167bb8505a",
       "aperçu": "Programme présidentielle 2027 Solution Démocratique (C. Egger) Aller au contenu Accueil Programme Qui sommes-nous ? Adhérez Faites un don 🛒 Rechercher : Rechercher Rechercher Accue"
     },
     {
@@ -155,8 +155,8 @@
       "statut_editorial": "programme_2027_publie",
       "note_editoriale": "Le programme de Nouvelle Énergie pour 2027 (document de parti).",
       "statut": "programme_officiel_reference",
-      "date_verification": "2026-12-13T22:52:25+00:00",
-      "empreinte_sha256": "6c0aa299d974a40505ab1a381724a4b045ceeea985d555793b4bf2d6770a8db3",
+      "date_verification": "2026-12-15T03:39:13+00:00",
+      "empreinte_sha256": "973675c678e46fee8c24ae1b6ff4b1113a273287e7cda93114d2e8c95913d096",
       "aperçu": "Le programme pour 2027 | Nouvelle Énergie Aller au contenu Réglages d’affichage Mon compte Agenda Nous contacter J’adhère Découvrir notre parti Programme Actualités Donnez J’adhère"
     }
   ]

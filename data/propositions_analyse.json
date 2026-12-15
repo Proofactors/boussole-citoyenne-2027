@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T22:51:33.698421+00:00",
-  "total": 2001,
+  "generatedAt": "2026-12-15T03:38:36.964885+00:00",
+  "total": 2045,
   "statistiques": {
-    "a_examiner_en_priorite": 63,
-    "a_qualifier": 788,
-    "signal_non_qualifie": 1150
+    "a_examiner_en_priorite": 67,
+    "a_qualifier": 804,
+    "signal_non_qualifie": 1174
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -7043,6 +7043,38 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Rapport n° 176 de Mme Christine LAVARDE, rapporteur général, fait au nom de la commission des finances, sur le projet de loi de finances de fin de gestion pour 2026 (17 novembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "367ae5c5a960e5076478240f",
+      "title": "Transparence et soutenabilité du financement ferroviaire ultramarin - texte N° 183",
+      "url": "http://www.senat.fr/leg/ppl26-183.html",
+      "sourcePublishedAt": "Tue,15 Dec 2026 02:03:46 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à renforcer la transparence et la soutenabilité du financement des infrastructures ferroviaires ultramarines : texte N° 183 de Mme Audrey BÉLIM, déposé au Sénat le 20 novembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1c17507a16677675822d816e",
+      "title": "Renforcement de l'attractivité de l'épargne salariale - rapport n° 249",
+      "url": "http://www.senat.fr/rap/l26-249/l26-249.html",
+      "sourcePublishedAt": "Tue,15 Dec 2026 02:03:46 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 249 de Mmes Frédérique PUISSAT, sénateur et Sylvie BONNET, députée, fait au nom de la commission mixte paritaire, sur la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle (8 décembre 2026)"
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -21801,6 +21833,34 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "c1677696c6d166ba5765fa0e",
+      "title": "À Mayotte, Marine Le Pen multiplie les promesses et met un coup de pression à Emmanuel Macron",
+      "url": "https://www.france24.com/fr/france/20261213-%C3%A0-mayotte-marine-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-%C3%A0-macron",
+      "sourcePublishedAt": "Sun, 13 Dec 2026 18:47:40 GMT",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "priorite-nationale",
+          "theme": "immigration",
+          "keywords": [
+            "aides",
+            "sociales"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Marine Le Pen a promis dimanche lors d'une réunion publique sur l'île de Mayotte de mettre \"un terme aux aides sociales accordées aux migrants\" et d'empêcher l'afflux d'immigrés en provenance des Comores, notamment grâce à des moyens renforcés de surveillance."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "4760aae62d300f6b928d2c23",
       "title": "Antilles : Emmanuel Macron achève sa tournée à Saint-Martin, neuf ans après l'ouragan Irma",
       "url": "https://www.france24.com/fr/france/20261213-antilles-emmanuel-macron-ach%C3%A8ve-sa-tourn%C3%A9e-%C3%A0-saint-martin-neuf-ans-apr%C3%A8s-l-ouragan-irma",
@@ -28139,6 +28199,71 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "0612ba8ca30bc7e720b6ab31",
+      "title": "Budget 2027 - rapport n° 262",
+      "url": "http://www.senat.fr/rap/l26-262/l26-262.html",
+      "sourcePublishedAt": "Mon,14 Dec 2026 16:17:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 262 de Mme Christine LAVARDE, rapporteur général et M.",
+        "Philippe JUVIN, rapporteur général, fait au nom de la commission mixte paritaire, sur le projet de loi de finances pour 2027 (9 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fa9e95ee9b1e6d5a94a509a4",
+      "title": "Faciliter la création et le fonctionnement des communes nouvelles - texte N° 243",
+      "url": "http://www.senat.fr/leg/ppl26-243.html",
+      "sourcePublishedAt": "Mon,14 Dec 2026 16:04:22 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles : texte N° 243 transmis au Sénat le 7 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "47fc14c659cdb9915a14f2fb",
+      "title": "Accord France - Fidji - rapport n° 255",
+      "url": "http://www.senat.fr/rap/l26-255/l26-255.html",
+      "sourcePublishedAt": "Mon,14 Dec 2026 09:13:51 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 255 de Mme Hélène CONWAY-MOURET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République des Fidji concernant la coopération en matière de défense et le statut des forces (9 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "229d29ce32174996c9ed7c45",
+      "title": "Accord France - INTERPOL - rapport n° 253",
+      "url": "http://www.senat.fr/rap/l26-253/l26-253.html",
+      "sourcePublishedAt": "Mon,14 Dec 2026 08:59:42 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 253 de Mme Élisabeth DOINEAU, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi Accord France - INTERPOL (9 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "00175ed79af9c0eb9d0097cf",
       "title": "Diverses dispositions relatives au secteur nucléaire - rapport n° 223",
       "url": "http://www.senat.fr/rap/l26-223/l26-223.html",
@@ -30739,6 +30864,757 @@
         "L'élection du secrétaire général de l'Organisation internationale de la Francophonie a été reportée d'un an lundi à Phnom Penh, au Cambodge.",
         "Après deux mandats de Louise Mushikiwabo, la République démocratique du Congo, qui accuse le Rwanda de soutenir le groupe armé rebelle du M23 dans ses provinces de l'Est, s'opposait à une reconduction de la Rwandaise à la tête de l'OIF.",
         "Emmanuel Macron a salué un \"compromis\" à l'issue du vote."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "defd59e88f7b10af00949ab4",
+      "title": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 23:41:13 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "gabriel-attal"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat de Renaissance à l'élection présidentielle affirme au \"Figaro\" qu'il a \"toutes les raisons de poursuivre\" sa campagne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e975ada3c41551c7d6373be9",
+      "title": "Au coude-à-coude dans les sondages, David Lisnard et Jean-Luc Mélenchon se livrent un duel à distance",
+      "url": "https://www.franceinfo.fr/elections/au-coude-a-coude-dans-les-sondages-david-lisnard-et-jean-luc-melenchon-se-livrent-un-duel-a-distance_8329392.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 22:24:06 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Selon les sondages, David Lisnard et Jean-Luc Mélenchon sont les deux candidats qui pourraient affronter Marine Le Pen au second tour de la présidentielle 2027.",
+        "Les deux hommes s'attaquent par meetings interposés."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4ac744d1f76053db14b159db",
+      "title": "\"David Lisnard n'est pas d'extrême droite\" : Rémi Godeau, directeur de la rédaction de L'Opinion",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-n-est-pas-d-extreme-droite-remi-godeau-directeur-de-la-redaction-de-l-opinion_8329365.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 21:41:48 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rémi Godeau est directeur de la rédaction de L'Opinion.",
+        "Dans l'émission \"C Ce Soir\" du 14 décembre 2026, il affirme que David Lisnard \"n'est pas d'extrême droite\" et qu'il s'agit même de \"sa force\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8c0762e7afe8bca8f4caf14f",
+      "title": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
+      "url": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 20:37:19 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La secrétaire nationale des Ecologistes, dont le parti soutient désormais le candidat LFI à la présidentielle, appelle son allié à prononcer une parole qui \"vienne du cœur, des tripes\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4e8dfaf090f20e178336bc46",
+      "title": "En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 19:58:15 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le maire de Cannes dit vouloir s'inspirer des Pays-Bas pour confier les remboursements de soins de santé à des organismes privés."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2724d94a8b7a7189390e8fd5",
+      "title": "David Lisnard, le trouble-fête ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 19:58:11 GMT",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "tva-energie",
+          "theme": "travail",
+          "keywords": [
+            "energie",
+            "premiere"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "David Lisnard peut-il s’imposer comme le troisième homme de cette présidentielle ?",
+        "Le maire de Cannes a franchi une première étape dimanche à Lyon, en réunissant près de 15 000 militants lors de son premier grand meeting de campagne.",
+        "Quelques jours plus tôt, il s’était soumis à un premier grand test médiatique dans L’Heure de vérité sur France 2."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e8568ed08c63df99b6bf3d19",
+      "title": "La famille de Ginette Kolinka envisage de ne pas se rendre à l'hommage national si des représentants du RN sont présents, le parti d'extrême droite maintient sa participation",
+      "url": "https://www.franceinfo.fr/politique/la-famille-de-ginette-kolinka-s-oppose-a-la-presence-de-representants-du-rn-lors-de-l-hommage-national-preside-par-emmanuel-macron_8329149.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 19:57:06 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La famille de cette rescapée d'Auschwitz, inlassable passeuse de mémoire de l'enfer des camps nazis, s'oppose à la présence d'élus du Rassemblement national lors de cette cérémonie présidée par Emmanuel Macron, jeudi aux Invalides."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bc8ee8258778bf5fd193bb99",
+      "title": "CNews : 650 000 euros d'amende pour des séquences sur Gaza et l'Ukraine",
+      "url": "https://www.franceinfo.fr/monde/russie/cnews-650-000-euros-d-amende-pour-des-sequences-sur-gaza-et-l-ukraine_8329272.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 19:57:05 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La chaîne CNews se voit imposer une amende de 650 000 euros ainsi que la lecture d’un communiqué à l’antenne.",
+        "C’est une décision de l’Arcom publiée le 14 décembre, l’organe de régulation de la communication audiovisuelle et numérique.",
+        "Elle estime que le média a manqué plusieurs de ses obligations sur trois sujets distincts traités en plateau : la guerre en Ukraine, Gaza, et Bally Bagayoko, maire de Saint-Denis."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ec3b8a764c03c658081312b4",
+      "title": "TEMOIGNAGE. \"Ce serait vraiment un outrage à sa mémoire\" : la belle-fille de Ginette Kolinka se dit fermement opposée à la présence du RN à l'hommage national",
+      "url": "https://www.franceinfo.fr/politique/temoignage-ce-serait-vraiment-un-outrage-a-sa-memoire-la-belle-fille-de-ginette-kolinka-se-dit-fermement-opposee-a-la-presence-du-rn-a-l-hommage-national_8329257.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 19:53:11 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"J'espère que ces personnes auront un minimum de décence, même si j'en doute\", a ajouté Hélène Kolinka, lundi sur franceinfo.",
+        "La cérémonie doit avoir lieu jeudi matin aux Invalides à Paris.",
+        "Des représentants du Rassemblement national prévoient de s'y rendre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "98251ad48816c83602c5b8e8",
+      "title": "Baisse de l'abattement pour les retraités, suppression de postes dans la fonction publique… Comment le gouvernement compte-t-il faire des économies dans le budget 2027 ?",
+      "url": "https://www.franceinfo.fr/economie/budget/baisse-de-l-abattement-pour-les-retraites-suppression-de-postes-dans-la-fonction-publique-comment-le-gouvernement-compte-t-il-faire-des-economies-dans-le-budget-2027_8329005.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 17:58:16 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Pour limiter les dépenses publiques, l'exécutif a décidé de revoir plusieurs avantages fiscaux et prestations sociales à la baisse.",
+        "A l'exception des ministères qui ont récemment connu des crises, tous les autres devront fonctionner avec un budget réduit."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6c6564d47600cf8730706faa",
+      "title": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+      "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 17:13:43 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'Arcom a sanctionné, lundi, la chaîne CNews, qui écope de deux amendes pour un montant total de 650 000 euros.",
+        "Le régulateur de l'audiovisuel reproche notamment des manquements à l'\"honnêteté\" dans des émissions avec Xenia Fedorova et des propos incitant à la \"haine\" dans des séquences sur Gaza.",
+        "La chaîne a annoncé déposer un recours au conseil d'État."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3c9982e714b257485181f86f",
+      "title": "France : le french cancan attendu au patrimoine culturel immatériel (PCI) national",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-le-french-cancan-attendu-au-patrimoine-culturel-immat%C3%A9riel-pci-national",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 16:42:52 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le french cancan a longtemps été considéré comme scandaleux, mais deux cents ans après sa naissance, cette danse endiablée est proche d'une reconnaissance officielle.",
+        "Le ministère de la Culture a en effet initié une démarche d'inscription au patrimoine culturel immatériel (PCI) national, dans le cadre d'un plan de soutien au cabaret."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ae95bab0073a0a19da3b84a3",
+      "title": "La file d'attente pour la signature du livre de David Lisnard",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/la-file-d-attente-pour-la-signature-du-livre-de-david-lisnard_8328978.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 16:16:13 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Plusieurs centaines de personnes sont venues se faire dédicacer le livre de David Lisnard à Sainte-Foy-lès-Lyon ce lundi 14 décembre 2026."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d2c1e460c2ffbf6d6416b435",
+      "title": "Outre-mer : des promesses puis l'oubli ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261214-outre-mer-des-promesses-puis-l-oubli",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 15:47:10 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jean-Luc Mélenchon aux Antilles, Marine Le Pen à La Réunion après Mayotte, Jordan Bardella en déplacement aux Antilles il y a quinze jours, Raphaël Glucksmann attendu en début d'année...",
+        "les candidats à l'élection présidentielle de 2027 se pressent outre-mer, entre stratégie électorale et prise de conscience des défis ultramarins.",
+        "Pourquoi y aller maintenant ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0ed7af621f25d757877494f0",
+      "title": "Présidentielle 2027 : bras de fer entre les candidats en Outre-mer",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-bras-de-fer-entre-les-candidats-en-outre-mer",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 15:44:39 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Arrivée samedi 12 décembre à Mayotte pour parler avant tout d'immigration, Le Pen a accusé son rival Mélenchon de vouloir \"larguer\" l'Outre-mer, ce dernier allant au contact des électeurs aux Antilles, où il avait connu des records en 2022.",
+        "Peu de risque pour la dirigeante d'extrême droite d'être mal reçue dans ce département qui l'avait portée largement en tête en 2022 avec 43 % des voix au premier tour, son meilleur score.",
+        "Les précisions de Flore Simon, journaliste politique à France 24."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bee55fdb3dc98d40d689382d",
+      "title": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
+      "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/david-lisnard-gagne-en-popularite-grace-aux-reseaux-sociaux_8328903.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 15:28:50 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "David Lisnard est partout sur les réseaux sociaux… Et comme il veut devenir candidat à la présidentielle, certains se demandent pourquoi on en parle autant.",
+        "Et selon une étude, plus d’un million de contenus ont parlé de lui en ligne entre novembre et décembre.",
+        "La vignette de cette vidéo est générée par IA par l'équipe de campagne de David Lisnard."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cf7b38e367bdb7b288d8adf1",
+      "title": "Hommage national à Ginette Kolinka : la présence annoncée du RN suscite à nouveau des critiques",
+      "url": "https://www.france24.com/fr/france/20261214-hommage-national-ginette-kolinka-presence-rassemblement-national-polemique-extreme-droite",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 15:22:26 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'hommage à Ginette Kolinka, l'une des dernières rescapées du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans, aura lieu jeudi aux Invalides.",
+        "Alors qu'elle ne cessait de s'exprimer contre les dangers de l'extrême droite, le RN a annoncé sa participation.",
+        "Une présence très critiquée comme lors de la cérémonie organisée après l'attentat raciste de Trappes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "87b9806b3f77ca42c804b39a",
+      "title": "Budget 2027 en France : le pas de deux avec le Rassemblement National continue",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-budget-2027-en-france-le-pas-de-deux-avec-le-rassemblement-national-continue",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 14:34:49 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "eolien",
+          "theme": "ecologie",
+          "keywords": [
+            "nouveaux",
+            "projets"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "extension-ecologie-07",
+          "theme": "ecologie",
+          "keywords": [
+            "nouveaux",
+            "projets"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "keywords": [
+            "heures",
+            "quatre"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Sébastien Lecornu a surmonté lundi 14 décembre quatre motions de censure pour faire passer ses projets de budgets pour 2027, le Premier ministre profitant de nouveaux 49.3 pour peaufiner les deux textes qui devraient être adoptés définitivement vendredi 18 décembre.",
+        "Sans surprise, sans le soutien du RN, les députés ont largement rejeté les motions de censure en cinq heures.",
+        "Les précisions de Jean-Philippe Moinet, directeur de la Revue Civique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "436ea9b1c42177467689772b",
+      "title": "Duralex : employés et clients soulagés par le prêt de quatre millions d'euros annoncé par l'État pour redresser la verrerie",
+      "url": "https://www.franceinfo.fr/economie/entreprises/duralex-employes-et-clients-soulages-par-le-pret-de-quatre-millions-d-euros-annonce-par-l-etat-pour-redresser-la-verrerie_8328795.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 14:28:40 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "keywords": [
+            "euros",
+            "millions"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "C'est un espoir pour les 155 salariés de Duralex, la fameuse verrerie placée en redressement judiciaire : l'entreprise va bénéficier d'un prêt de quatre millions d'euros accordé par l'État.",
+        "Une somme indispensable pour assurer la pérennité du groupe."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9918aba210cfebfb4a487ba7",
+      "title": "Présidentielle 2027 en France : la bataille des candidats en Outre-mer",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-en-france-la-bataille-des-candidats-en-outre-mer",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 14:22:39 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Arrivée samedi 12 décembre à Mayotte pour parler avant tout d'immigration sur une terre acquise à sa cause, la candidate à la présidentielle Marine Le Pen a accusé son rival Jean-Luc Mélenchon de vouloir \"larguer\" l'Outre-mer, ce dernier allant au contact des électeurs aux Antilles, où il avait connu des records en 2022."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0ddd18aaff2eb01b25b3555f",
+      "title": "ÉDITO. Le ralliement à Jean-Luc Mélenchon fracture Les Écologistes",
+      "url": "https://www.franceinfo.fr/politique/melenchon/edito-le-ralliement-a-jean-luc-melenchon-fracture-les-ecologistes_8328783.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 13:58:08 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Après le vote ce week-end des militants écologistes, Marine Tondelier a retiré sa candidature à la présidentielle pour rallier Jean-Luc Mélenchon, provoquant le départ de quelques figures du parti ainsi que de plusieurs dizaines d'élus locaux."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f1c0b0c8993e7535eec67d25",
+      "title": "Mélenchon/Lisnard : le duel est lancé",
+      "url": "https://www.franceinfo.fr/politique/melenchon/melenchon-lisnard-le-duel-est-lance_8328729.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 13:07:36 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Mélenchon en campagne à la Martinique lance le duel avec D.",
+        "Lisnard lui même en meeting à Lyon."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "982c8dce9825c542f72c8d60",
+      "title": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+      "url": "https://www.franceinfo.fr/elections/david-lisnard-veut-reduire-la-depense-publique-de-200-mds-d-euros-an-gabirel-zucman-professeur-d-economie-a-l-ens_8328687.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 12:38:34 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "keywords": [
+            "depense",
+            "reduire"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "keywords": [
+            "euros",
+            "zucman"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "L'économiste Gabriel Zucman revient dans le 8.30 franceinfo sur l’une des annonces phares de David Lisnard, après son meeting à Lyon.",
+        "Le maire de Cannes veut réduire la dépense publique de 200 mds d’euros/an…"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9126f8b4a20877321a8569ef",
+      "title": "Selon Yaël Braun-Pivet, Emmanuel Macron réfléchirait à une réforme constitutionnelle incluant la règle d'or, le statut de l'autonomie de la Corse et la nomination des procureurs",
+      "url": "https://www.franceinfo.fr/politique/selon-yael-braun-pivet-emmanuel-macron-reflechirait-a-une-reforme-constitutionnelle-incluant-la-regle-d-or-le-statut-de-l-autonomie-de-la-corse-et-la-nomination-des-procureurs_8328672.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 12:32:14 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-institutions-07",
+          "theme": "institutions",
+          "keywords": [
+            "constitutionnelle",
+            "revision"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Emmanuel Macron n'avait évoqué que la règle d'or budgétaire comme sujet de révision constitutionnelle à faire adopter d'ici la fin du quinquennat par le Congrès"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "09a428fb809d788ea46b0488",
+      "title": "France : Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-s%C3%A9bastien-lecornu-face-%C3%A0-quatre-motions-de-censures-d%C3%A9pos%C3%A9es-par-la-gauche",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 12:15:48 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Premier ministre Sébastien Lecornu, a fustigé lundi 14 décembre le \"bal des faux-culs\" et les \"chantages à la censure de la classe politique, lors de l'examen des motions déposées par la gauche contre le budget de la Sécurité sociale, ciblant notamment le \"cynisme\" de La France insoumise.",
+        "Les précisions de James André, grand reporter à France 24."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "563797894bd207c4c1bd7517",
+      "title": "France : après 126 ans d'existence, la RATP met fin au ticket de métro en carton",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-apr%C3%A8s-126-ans-d-existence-la-ratp-met-fin-au-ticket-de-m%C3%A9tro-en-carton",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 12:10:15 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À Paris, le ticket de transport en carton de la RATP tire sa révérence lundi 14 décembre, pour laisser la place définitivement aux passes Navigo et applications, qui multiplient les formules d'achat et d'abonnement, avec des hausses de tarifs prévues en 2027.",
+        "Vieux de 126 ans, les tickets de métro parisien ont jusqu'au 14 janvier pour être transférés sur les smartphones des usagers."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2969b29c165801fafc34990f",
+      "title": "Budget 2027 : \"Le gouvernement tiendra l’objectif de 5% de déficit\", assure David Amiel, ministre des Comptes publics",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/budget-2027-le-gouvernement-tiendra-l-objectif-de-5-de-deficit-assure-david-amiel-ministre-des-comptes-publics_8328009.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 11:50:01 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-fiscalite-06",
+          "theme": "fiscalite",
+          "keywords": [
+            "publics",
+            "reduction"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "David Amiel, ministre de l’Action et des Comptes publics, était l’invité du Grand Enjeu sur franceinfo, dimanche 13 décembre.",
+        "Il est notamment revenu sur le recours au 49.3, les concessions faites au Rassemblement national et l’objectif de réduction du déficit public à 5% du PIB en 2027."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8aa8eb8273c1ff2b2ad864ce",
+      "title": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 11:49:36 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "L’intelligence artificielle fait son entrée dans la course à la présidence, marquée par la prolifération de vidéos détournées sur les réseaux sociaux.",
+        "Cette technologie a-t-elle un impact sur la propagation d'idées politiques spécifiques ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "41aff862cb0ed298d59a1110",
+      "title": "Près de 30 ans après la disparition de Marion Wagon, son père lance un appel à Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/pres-de-30-ans-apres-la-disparition-de-marion-wagon-son-pere-lance-un-appel-a-emmanuel-macron_8319903.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 11:49:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La petite fille a disparu en 1996 à Agen, à l'âge de 10 ans.",
+        "Depuis, Michel Wagon court après la vérité.",
+        "Il a lancé dimanche un appel au président de la République pour faire avancer l'enquête."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9e1f1fc2c80826b33a322740",
+      "title": "Présidentielle 2027 : le candidat de droite libérale David Lisnard, cible LFI",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 11:48:10 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat de la droite libérale à la présidentielle, David Lisnard a fustigé dimanche 13 décembre les \"néofascistes\" de LFI et ciblé Jean-Luc Mélenchon devant 15 000 personnes à Lyon.",
+        "Jean-Luc Mélenchon a répondu depuis la Martinique au maire de Cannes qui l'avait ciblé quelques heures plus tôt, en l'accusant de vouloir \"tout détruire autour de lui\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9c9c691f14b7c9114228646f",
+      "title": "Sommet du G20 en Floride : \"Vladimir Poutine n'est pas présent physiquement pour éviter une humiliation\", estime Frédéric Encel, essayiste",
+      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 11:42:46 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invité de \"La Matinale\" ce lundi 14 décembre, Frédéric Encel, professeur à Sciences Po Paris, analyse les enjeux du G20 qui s'ouvre à Doral, en Floride.",
+        "Un rendez-vous auquel Vladimir Poutine a été convié, en visioconférence, contrairement au président ukrainien.",
+        "Selon lui, le chef du Kremlin souhaite éviter de se voir \"tancer, à juste titre, pour sa guerre hautement criminelle en Ukraine\" par les dirigeants présents, et notamment le Premier ministre britannique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d0565cb3f24dd9f4287e8dfe",
+      "title": "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard",
+      "url": "https://www.france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 11:32:21 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Actuellement en déplacement aux Antilles, le candidat à l'élection présidentielle de La France insoumise, Jean-Luc Mélenchon, a répondu dimanche soir à David Lisnard, qui avait qualifié les insoumis de \"néofascistes\" quelques heures plus tôt lors de son meeting à Lyon et affirmé que \"la Nouvelle-Calédonie est et restera française\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a3906d588955fc811298654e",
+      "title": "Disparition de Marion Wagon : Emmanuel Macron répond à l'appel du père de la fillette pour débloquer l'enquête",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-emmanuel-macron-repond-a-l-appel-du-pere-de-la-fillette-pour-debloquer-l-enquete_8328519.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 11:01:16 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le père de la petite Marion Wagon, disparue dans le Lot-et-Garonne en 1996, en appelle à Emmanuel Macron pour faire avancer l'enquête, qui a connu plusieurs rebondissements ces dernières semaines.",
+        "Il demande au chef de l'Etat que l'ADN de sa fille puisse être comparé au fichier national des empreintes génétiques."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bf8646db29664613def62f18",
+      "title": "\"Ce ne sera pas simple\" : avant de se rendre au sommet du G20, Emmanuel Macron se fait peu d'illusions sur une avancée en Ukraine",
+      "url": "https://www.franceinfo.fr/monde/g20/ce-ne-sera-pas-simple-pour-son-dernier-g20-emmanuel-macron-se-fait-peu-d-illusions-sur-une-avancee-en-ukraine_8328402.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 10:43:07 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le président américain accueille lundi un sommet du G20 en Floride.",
+        "Mais si la Russie est conviée, ce n'est pas le cas du président ukrainien malgré les demandes du chef d'État français."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4c54c8f31af263f496c9b339",
+      "title": "Les informés du matin du lundi 14 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-lundi-14-decembre-2026_8306304.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 09:59:26 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les informés débattent de l'actualité autour d'Agathe Lambret et Renaud Dély."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "462306e813132b53105f81a4",
+      "title": "Budgets : l'Assemblée rejette quatre motions de censure, les volets \"recettes\" adoptés",
+      "url": "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi",
+      "sourcePublishedAt": "Mon, 14 Dec 2026 02:17:41 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les quatre motions de censure déposées par la gauche sur les parties \"recettes\" du budget de la Sécurité sociale et de celui de l'État ont été rejetées lundi, faute de soutien du RN.",
+        "Ces volets sont donc considérés comme adoptés.",
+        "Dans la foulée, Sébastien Lecornu a engagé la responsabilité du gouvernement sur la partie \"dépenses\" du budget de l'État."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -38487,6 +39363,24 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Des associations antiracistes, antifascistes et féministes ont manifesté dimanche à Marseille et Paris samedi après-midi pour demander de \"débrancher\" CNews, symbole à leurs yeux de la montée des discours de rejet et de haine, ce que la chaîne réfute."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8e83ca706006209af914e642",
+      "title": "Présidentielle 2027 : les Outre-mer, simple réservoir de voix ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261211-pr%C3%A9sidentielle-2027-les-outre-mer-simple-r%C3%A9servoir-de-voix",
+      "sourcePublishedAt": "Fri, 11 Dec 2026 22:45:06 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Plusieurs candidats à l'élection présidentielle se sont rendus, ou ont prévu de se rendre prochainement, dans les territoires d'outre-mer pour courtiser les électeurs.",
+        "Mais se soucient-ils vraiment de ce qui se passe sur place ?",
+        "Le point avec Françoise Vergès, historienne, politologue, militante féministe et ancienne présidente du Comité pour la mémoire de l'esclavage."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",

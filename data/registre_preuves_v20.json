@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-13T22:51:37.338287+00:00",
+  "generatedAt": "2026-12-15T03:38:38.666195+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -7152,6 +7152,38 @@
       "motif": "http_officiel_converti_https",
       "versionDiagnostic": 23,
       "nombreCaracteres": 6933,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "367ae5c5a960e5076478240f",
+      "titre": "Transparence et soutenabilité du financement ferroviaire ultramarin - texte N° 183",
+      "url": "http://www.senat.fr/leg/ppl26-183.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-183.html",
+      "publication": "Tue,15 Dec 2026 02:03:46 GMT",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 603,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "1c17507a16677675822d816e",
+      "titre": "Renforcement de l'attractivité de l'épargne salariale - rapport n° 249",
+      "url": "http://www.senat.fr/rap/l26-249/l26-249.html",
+      "urlEffective": "https://www.senat.fr/rap/l26-249/l26-249.html",
+      "publication": "Tue,15 Dec 2026 02:03:46 GMT",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 669,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -19582,6 +19614,962 @@
       "modificationPositions": false
     },
     {
+      "id": "b7ceb6f9a02453f246dca292",
+      "titre": "Accusations d'antisémitisme : Jordan Bardella a porté plainte pour faux et usage de faux",
+      "url": "https://www.france24.com/fr/france/20261112-france-accusations-antisemitisme-jordan-bardella-a-porte-plainte-pour-faux-et-usage-de-faux",
+      "urlEffective": "https://www.france24.com/fr/france/20261112-france-accusations-antisemitisme-jordan-bardella-a-porte-plainte-pour-faux-et-usage-de-faux",
+      "publication": "Thu, 12 Nov 2026 11:50:13 GMT",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 4760,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "22c517f83d9bc84344a07a82",
+      "titre": "Italie : des milliers d'écoles visées par des alertes à la bombe",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261112-italie-des-milliers-d-%C3%A9coles-vis%C3%A9es-par-des-alertes-%C3%A0-la-bombe",
+      "urlEffective": "https://www.france24.com/fr/vid%C3%A9o/20261112-italie-des-milliers-d-%C3%A9coles-vis%C3%A9es-par-des-alertes-%C3%A0-la-bombe",
+      "publication": "Thu, 12 Nov 2026 10:19:43 GMT",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 2800,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "4d7063dca03068db4f1b7b0e",
+      "titre": "DIRECT. Présidentielle 2027 : suivez l'interview de Gabriel Attal, premier des huit candidats interrogés dans le cadre de l'opération \"Nos services publics\", à 10h10",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/direct-presidentielle-2027-education-sante-transports-suivez-les-interviews-de-huit-candidats-dans-le-cadre-de-l-operation-nos-services-publics_8276135.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/direct-presidentielle-2027-education-sante-transports-suivez-les-interviews-de-huit-candidats-dans-le-cadre-de-l-operation-nos-services-publics_8276135.html",
+      "publication": "Thu, 12 Nov 2026 09:17:34 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9890,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "isf",
+          "theme": "fiscalite",
+          "passageSource": "• Marine Tondelier propose de davantage taxer certains héritages.",
+          "motsCommuns": [
+            "davantage",
+            "taxer"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "superprofits",
+          "theme": "fiscalite",
+          "passageSource": "• Marine Tondelier propose de davantage taxer certains héritages.",
+          "motsCommuns": [
+            "davantage",
+            "taxer"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "marine-tondelier"
+          ],
+          "questionId": "extension-fiscalite-02",
+          "theme": "fiscalite",
+          "passageSource": "• Marine Tondelier propose de davantage taxer certains héritages.",
+          "motsCommuns": [
+            "davantage",
+            "heritages"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "eric-zemmour"
+          ],
+          "questionId": "peines-planchers",
+          "theme": "securite",
+          "passageSource": "Eric Zemmour propose aussi \"des peines planchers\" afin \"d'imposer un minimum de peines à un délinquant\".",
+          "motsCommuns": [
+            "peines",
+            "planchers"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe"
+          ],
+          "questionId": "retraite-62",
+          "theme": "retraites",
+          "passageSource": "\"Je commence à en avoir assez de ces aristocrates\" , lance-t-il à l'égard d'Edouard Philippe et de ceux qui appellent à reculer l'âge légal de départ à la retraite.",
+          "motsCommuns": [
+            "depart",
+            "legal",
+            "retraite"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe"
+          ],
+          "questionId": "retraite-65",
+          "theme": "retraites",
+          "passageSource": "\"Je commence à en avoir assez de ces aristocrates\" , lance-t-il à l'égard d'Edouard Philippe et de ceux qui appellent à reculer l'âge légal de départ à la retraite.",
+          "motsCommuns": [
+            "depart",
+            "legal",
+            "retraite"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "5910d6c046d426379dbd4861",
+      "titre": "\"Nous devons aller vers des solutions beaucoup plus radicales\", affirme Bruno Le Maire à propos des augmentations de salaires",
+      "url": "https://www.franceinfo.fr/politique/nous-devons-aller-vers-des-solutions-beaucoup-plus-radicales-affirme-bruno-le-maire-a-propos-des-augmentations-de-salaires_8278877.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/nous-devons-aller-vers-des-solutions-beaucoup-plus-radicales-affirme-bruno-le-maire-a-propos-des-augmentations-de-salaires_8278877.html",
+      "publication": "Thu, 12 Nov 2026 09:15:21 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 13573,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "La réforme des retraites de Marine Le Pen décryptée : un départ à 60 ans mais à quelles conditions et à quel prix ?",
+          "motsCommuns": [
+            "depart",
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "bc29b7fa1309e0113200510b",
+      "titre": "Le gouvernement va annoncer un nouveau plan de relance de l'agriculture, après un été caniculaire",
+      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-gouvernement-va-annoncer-un-nouveau-plan-de-relance-de-l-agriculture-apres-un-ete-caniculaire_8278871.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-gouvernement-va-annoncer-un-nouveau-plan-de-relance-de-l-agriculture-apres-un-ete-caniculaire_8278871.html",
+      "publication": "Thu, 12 Nov 2026 09:04:23 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9264,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "marine-le-pen"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "La réforme des retraites de Marine Le Pen décryptée : un départ à 60 ans mais à quelles conditions et à quel prix ?",
+          "motsCommuns": [
+            "depart",
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "597adb18a485122b3bfe8c55",
+      "titre": "EDITO. Qu'on l'adore ou qu'on la déteste, tout le monde a son idée sur la Fonction publique",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-qu-on-l-adore-ou-qu-on-la-deteste-tout-le-monde-a-son-idee-sur-la-fonction-publique_8258090.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-qu-on-l-adore-ou-qu-on-la-deteste-tout-le-monde-a-son-idee-sur-la-fonction-publique_8258090.html",
+      "publication": "Thu, 12 Nov 2026 08:37:42 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10485,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "bruno-retailleau",
+            "raphael-glucksmann",
+            "fabien-roussel"
+          ],
+          "questionId": "ecole-privee",
+          "theme": "societe",
+          "passageSource": "Même chose quand Raphaël Glucksmann envisage de recruter dans les secteurs qui en ont le plus besoin, hôpitaux, écoles, justice, comme Fabien Roussel qui vise 500 000 fonctionnaires en plus, alors que Bruno Retailleau à droite propose d’en supprimer 150 000 pour en finir avec la bureaucratie.",
+          "motsCommuns": [
+            "ecoles",
+            "supprimer"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "gabriel-attal"
+          ],
+          "questionId": "abroger-2023",
+          "theme": "retraites",
+          "passageSource": "Des concepts qui hérissent le poil du bloc central et de la droite qui préfèrent, par exemple, une baisse des dépenses de la Sécurité sociale et une réforme des retraites, tout en prenant le virage de l'intelligence artificielle, selon Gabriel Attal.",
+          "motsCommuns": [
+            "reforme",
+            "retraites"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "1d0be0bf7a12a3ef63e9e6c0",
+      "titre": "11-Novembre : des commémorations au parfum de campagne présidentielle",
+      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/11-novembre-des-commemorations-au-parfum-de-campagne_8278802.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/11-novembre-des-commemorations-au-parfum-de-campagne_8278802.html",
+      "publication": "Thu, 12 Nov 2026 08:22:07 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9693,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6d60d4726ccdb767c5a858f8",
+      "titre": "\"Agir pour la France\" : les propos glaçants de l'auteur de l'attentat raciste de Trappes",
+      "url": "https://www.france24.com/fr/france/20261112-agir-pour-la-france-garde-%C3%A0-vue-propos-gla%C3%A7ants-auteur-attentat-trappes",
+      "urlEffective": "https://www.france24.com/fr/france/20261112-agir-pour-la-france-garde-%C3%A0-vue-propos-gla%C3%A7ants-auteur-attentat-trappes",
+      "publication": "Thu, 12 Nov 2026 06:49:05 GMT",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7107,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5af93a5174c3e7d87da60846",
+      "titre": "\"Il a une image de gagnant\" : quel candidat à la présidentielle a le plus à craindre de la candidature de Teddy Riner ?",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/il-a-une-image-de-gagnant-quel-candidat-a-la-presidentielle-a-le-plus-a-craindre-de-la-candidature-de-teddy-riner_8277656.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/il-a-une-image-de-gagnant-quel-candidat-a-la-presidentielle-a-le-plus-a-craindre-de-la-candidature-de-teddy-riner_8277656.html",
+      "publication": "Thu, 12 Nov 2026 06:04:59 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 17130,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "gabriel-attal"
+          ],
+          "questionId": "capitalisation",
+          "theme": "retraites",
+          "passageSource": "Pourtant, au regard de ses premiers mots et de ses premières propositions dévoilées dans Le Parisien et dans sa déclaration de candidature , le judoka s'aventure sur le même tatami politique que Gabriel Attal, entre la \"part de capitalisation\" dans le système des retraites , la réduction des charges sociales pour rapprocher le salaire net du brut ou encore le positionnement revendiqué \"ni de gauche, ni de droite\" .",
+          "motsCommuns": [
+            "capitalisation",
+            "systeme"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "9e664685cbb507d511de3a4d",
+      "titre": "Quand ? Avec qui ? Comment ? A droite et au centre, l'idée d'une primaire fait encore débat à six mois de la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/quand-avec-qui-comment-a-droite-et-au-centre-l-idee-d-une-primaire-fait-encore-debat-a-six-mois-de-la-presidentielle_8277515.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/quand-avec-qui-comment-a-droite-et-au-centre-l-idee-d-une-primaire-fait-encore-debat-a-six-mois-de-la-presidentielle_8277515.html",
+      "publication": "Thu, 12 Nov 2026 06:04:08 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 14235,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "rsa-conditionne",
+          "theme": "travail",
+          "passageSource": "\"Renaissance, le MoDem, Horizons, UDI, le Parti radical, Les Républicains ou encore Nouvelle Energie [le parti de David Lisnard] doivent définir ensemble les conditions de participation, de parrainage d'élus ou de militants et les modalités pour que les Français y prennent part, soit en étant adhérent d'une formation, soit en adhérant à la primaire elle-même.\"",
+          "motsCommuns": [
+            "conditions",
+            "formation"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "extension-travail-08",
+          "theme": "travail",
+          "passageSource": "\"Renaissance, le MoDem, Horizons, UDI, le Parti radical, Les Républicains ou encore Nouvelle Energie [le parti de David Lisnard] doivent définir ensemble les conditions de participation, de parrainage d'élus ou de militants et les modalités pour que les Français y prennent part, soit en étant adhérent d'une formation, soit en adhérant à la primaire elle-même.\"",
+          "motsCommuns": [
+            "conditions",
+            "doivent"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "extension-immigration-03",
+          "theme": "immigration",
+          "passageSource": "\"Renaissance, le MoDem, Horizons, UDI, le Parti radical, Les Républicains ou encore Nouvelle Energie [le parti de David Lisnard] doivent définir ensemble les conditions de participation, de parrainage d'élus ou de militants et les modalités pour que les Français y prennent part, soit en étant adhérent d'une formation, soit en adhérant à la primaire elle-même.\"",
+          "motsCommuns": [
+            "conditions",
+            "doivent"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "cac7bd203b716076ef40f7b0",
+      "titre": "Quand ? Avec qui ? Comment ? A droite et au centre, l'idée d'une primaire fait encore débat à six mois de la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/quand-avec-qui-comment-a-droite-et-au-centre-l-idee-d-une-primaire-fait-encore-debat-a-six-mois-de-la-presidentielle_8277515.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/presidentielle/quand-avec-qui-comment-a-droite-et-au-centre-l-idee-d-une-primaire-fait-encore-debat-a-six-mois-de-la-presidentielle_8277515.html",
+      "publication": "Thu, 12 Nov 2026 06:04:08 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 14235,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "rsa-conditionne",
+          "theme": "travail",
+          "passageSource": "\"Renaissance, le MoDem, Horizons, UDI, le Parti radical, Les Républicains ou encore Nouvelle Energie [le parti de David Lisnard] doivent définir ensemble les conditions de participation, de parrainage d'élus ou de militants et les modalités pour que les Français y prennent part, soit en étant adhérent d'une formation, soit en adhérant à la primaire elle-même.\"",
+          "motsCommuns": [
+            "conditions",
+            "formation"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "extension-travail-08",
+          "theme": "travail",
+          "passageSource": "\"Renaissance, le MoDem, Horizons, UDI, le Parti radical, Les Républicains ou encore Nouvelle Energie [le parti de David Lisnard] doivent définir ensemble les conditions de participation, de parrainage d'élus ou de militants et les modalités pour que les Français y prennent part, soit en étant adhérent d'une formation, soit en adhérant à la primaire elle-même.\"",
+          "motsCommuns": [
+            "conditions",
+            "doivent"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "extension-immigration-03",
+          "theme": "immigration",
+          "passageSource": "\"Renaissance, le MoDem, Horizons, UDI, le Parti radical, Les Républicains ou encore Nouvelle Energie [le parti de David Lisnard] doivent définir ensemble les conditions de participation, de parrainage d'élus ou de militants et les modalités pour que les Français y prennent part, soit en étant adhérent d'une formation, soit en adhérant à la primaire elle-même.\"",
+          "motsCommuns": [
+            "conditions",
+            "doivent"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "0052a355a5c1e2a431b0015a",
+      "titre": "Le Code du travail \"protège surtout le chômage\", estime David Lisnard dans \"L'Heure de vérité\" sur France 2",
+      "url": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html",
+      "publication": "Thu, 10 Dec 2026 23:56:07 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9260,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "extension-europe-05",
+          "theme": "europe",
+          "passageSource": "“J’assume de dire qu’on va réécrire le droit pour le rendre plus opérationnel (...) L’excès de réglementation et de normes va à l’encontre de la protection”, explique David Lisnard, pour justifier son geste de “broyer” le Code du travail.",
+          "motsCommuns": [
+            "normes",
+            "protection"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "depense",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "euros",
+            "zucman"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "1aa92747331b9ee32274d9fb",
+      "titre": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable partenaire\"",
+      "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html",
+      "publication": "Thu, 10 Dec 2026 23:54:24 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10649,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "depense",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "euros",
+            "zucman"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "28296c8ce85d1e0f142e9628",
+      "titre": "\"Une erreur troublante\" : les messages antisémites relayés sur des comptes de Jean-Luc Mélenchon interrogent",
+      "url": "https://www.franceinfo.fr/politique/melenchon/une-erreur-troublante-les-messages-antisemites-relayes-sur-des-comptes-de-jean-luc-melenchon-interrogent_8324286.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/melenchon/une-erreur-troublante-les-messages-antisemites-relayes-sur-des-comptes-de-jean-luc-melenchon-interrogent_8324286.html",
+      "publication": "Thu, 10 Dec 2026 23:36:31 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10504,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "depense",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "euros",
+            "zucman"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "e49cb19067ff9661336c4833",
+      "titre": "Percée de David Lisnard, polémique à gauche… Une nouvelle semaine de bataille pour l'Élysée",
+      "url": "https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html",
+      "publication": "Thu, 10 Dec 2026 22:15:24 +0100",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11524,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "edouard-philippe",
+            "gabriel-attal",
+            "bruno-retailleau"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "Voilà le surnom que certains de ses supporters commencent à lui donner sur les réseaux sociaux, à force de distancer ses concurrents dans les sondages, Gabriel Attal, Bruno Retailleau et Édouard Philippe.",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "depense",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "euros",
+            "zucman"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "26b4ea725eadade38bcd36f5",
+      "titre": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+      "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "urlEffective": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "publication": "Thu, 10 Dec 2026 21:56:10 GMT",
+      "analyseLe": "2026-12-15T03:38:38.666195+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7886,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "passageSource": "À voir aussi Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+          "motsCommuns": [
+            "reseaux",
+            "sociaux"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "Concernant l'abattement fiscal de 10 % des retraités, dont le gouvernement veut abaisser le plafond à 1 000 euros, David Lisnard a jugé que ce dispositif \"ne peut pas se faire comme ça\" car \"c'est un impôt en plus\".",
+          "motsCommuns": [
+            "euros",
+            "impot"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "extension-securite-08",
+          "theme": "securite",
+          "passageSource": "Interrogé sur ses projets concernant la Sécurité sociale, que certains l'accusent de vouloir privatiser, David Lisnard a expliqué vouloir \"veiller à ce qu'on la sauve\", en s'inspirant du modèle des Pays-Bas où l'assurance santé est gérée par des sociétés d'assurance privées.",
+          "motsCommuns": [
+            "privees",
+            "securite"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
       "id": "dfcbbd6f1a4739c74ea21827",
       "titre": "Présidentielle 2027 : des députés communistes lâchent Fabien Roussel au profit de Jean-Luc Mélenchon",
       "url": "https://www.franceinfo.fr/politique/parti-communiste-francais/presidentielle-2027-des-deputes-communistes-lachent-fabien-roussel-au-profit-de-jean-luc-melenchon_8269967.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -22771,10 +23759,10 @@
     }
   ],
   "statistiques": {
-    "documents": 1052,
-    "textesLus": 1046,
+    "documents": 1070,
+    "textesLus": 1064,
     "pdfLus": 0,
-    "passagesCandidats": 286,
+    "passagesCandidats": 320,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,
