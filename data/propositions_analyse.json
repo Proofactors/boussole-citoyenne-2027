@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:57:01.542514+00:00",
-  "total": 2078,
+  "generatedAt": "2026-12-16T17:58:05.123403+00:00",
+  "total": 2128,
   "statistiques": {
-    "a_examiner_en_priorite": 67,
-    "a_qualifier": 816,
-    "signal_non_qualifie": 1195
+    "a_examiner_en_priorite": 68,
+    "a_qualifier": 833,
+    "signal_non_qualifie": 1227
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -792,6 +792,153 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Proposition de loi visant à sanctuariser la liberté des artistes et à renforcer l'effectivité des libertés de création, de diffusion et de programmation artistiques et culturelles : texte N° 169 de Mme Sylvie ROBERT et plusieurs de ses collègues, déposé au Sénat le 12 novembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8f362b6acbba4c032a06fa1e",
+      "title": "Budget 2027 - rapport n° 284",
+      "url": "http://www.senat.fr/rap/r26-284/r26-284.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 17:05:11 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 284 de Mme Christine LAVARDE, rapporteur général, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 (16 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ac48d72448290da9a94af9cf",
+      "title": "Budget 2027 - texte N° 283",
+      "url": "http://www.senat.fr/leg/pjl26-283.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 17:01:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Projet de loi de finances pour 2027 : texte N° 283 transmis au Sénat le 16 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7954404fe660dee83d72e135",
+      "title": "Refuser l'extension du marché européen du carbone SEQE - texte N° 242",
+      "url": "http://www.senat.fr/leg/ppr26-242.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 17:01:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de résolution en application de l'article 73 quinquies C du Règlement, visant à refuser l'extension du marché européen du carbone (SEQE) créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz : texte N° 242 de Mme Sylvie JOSSERAND et plusieurs de ses collègues, déposé au Sénat le 5 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0ea7e435802a34fafef4a7bd",
+      "title": "L'accès aux soins en Guadeloupe - rapport d'information n° 278",
+      "url": "http://www.senat.fr/notice-rapport/2026/r26-278-notice.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 17:01:54 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport d'information n° 278 de M.",
+        "Jean SOL, Mmes Marie-Do AESCHLIMANN, Anne-Marie NÉDÉLEC, M.",
+        "Olivier HENNO, Mme Marion CANALÈS et M."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fce691027ce9e94eba022e9b",
+      "title": "Financement de la sécurité sociale pour 2027 - texte N° 281",
+      "url": "http://www.senat.fr/leg/pjl26-281.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 14:40:17 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Projet de loi de financement de la sécurité sociale pour 2027 : texte N° 281 transmis au Sénat le 16 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "eed6f4195d152586cf7200a3",
+      "title": "Adaptation et modernisation des dispositions du CGCT en Polynésie française - texte de la commission N° 277",
+      "url": "http://www.senat.fr/leg/pjl26-277.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 14:40:17 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Projet de loi ratifiant l'ordonnance n° 2026-438 du 3 juin 2026 portant adaptation et modernisation des dispositions du code général des collectivités territoriales applicables en Polynésie française : texte de la commission N° 277 déposé le 16 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e516342f28e187b2ffd7e652",
+      "title": "Simplifier l'ouverture des débits de boissons en zone rurale - rapport n° 272",
+      "url": "http://www.senat.fr/rap/l26-272/l26-272.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 14:40:17 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 272 de Mme Anne-Sophie ROMAGNY, sénatrice et M.",
+        "Guillaume KASBARIAN, député, fait au nom de la commission mixte paritaire, sur la proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale (15 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b4bf765edfd221013b2e9d99",
+      "title": "Financement de la sécurité sociale pour 2027 - rapport n° 282",
+      "url": "http://www.senat.fr/rap/l26-282/l26-282.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 14:40:17 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Olivier HENNO, rapporteur général, fait au nom de la commission des affaires sociales, sur le projet de loi de financement de la sécurité sociale pour 2027 (16 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b7e43ca6f7290d8cefcd3fee",
+      "title": "Explosion d'une usine d'armement en Serbie : le groupe d'amitié France-Balkans occidentaux exprime sa solidarité",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/16-12-2026/explosion-dune-usine-darmement-en-serbie-le-ga-france-balkans-occidentaux-exprime-sa-solidarite.html",
+      "sourcePublishedAt": "Wed,16 Dec 2026 11:08:38 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Communiqué de presse du 16/12/2026"
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -4417,6 +4564,785 @@
       "extraitsRSS": [
         "L'ancien Premier ministre n'en finit pas de dégringoler dans les sondages, qui ne lui prédisent désormais plus une accession au second tour.",
         "Ses soutiens s'inquiètent d'une campagne \"convenue\" et ses rivaux accentuent la pression pour lui imposer une primaire, qu'il refuse catégoriquement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "235f4312cd862548769328f2",
+      "title": "VRAI OU FAUX. Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 17:51:46 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Etienne Blanc a été accusé lundi par le parti de Gabriel Attal d'avoir tenu des \"propos révisionnistes\" sur le régime de Vichy dans les colonnes du \"JDD\" en 2021.",
+        "David Lisnard a réaffirmé mardi son soutien à son porte-parole."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "69b63ddf5826cd35156f594e",
+      "title": "DIRECT. Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 17:35:59 +0000",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Par ce mouvement d'humeur rarissime, ils entendent manifester leur hostilité aux arbitrages du Premier ministre sur le budget, notamment l'effort demandé aux collectivités locales."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b7b143f80453377ee402031b",
+      "title": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 17:17:28 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Bientôt fixée sur le calendrier de l'examen de son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN, la candidate du Rassemblement national a estimé que les Français seraient \"scandalisés\" en cas d'exécution de sa peine d'un an sous bracelet électronique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d3f993726ef993dd91601c20",
+      "title": "Marine Le Pen en cassation : retour sur l'affaire des parlementaires européens",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 17:02:15 GMT",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "primaute-ue",
+          "theme": "europe",
+          "keywords": [
+            "droit",
+            "europeen"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "vote-etrangers",
+          "theme": "institutions",
+          "keywords": [
+            "droit",
+            "europeens"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Marine Le Pen a été condamnée le 7 juillet 2026 en appel à un an de bracelet électronique pour avoir fait rémunérer par le Parlement européen des assistants d'eurodéputés FN (devenu RN).",
+        "La transmission de sa question prioritaire de constitutionnalité (QPC) au Conseil constitutionnel éclaircirait d'un coup l'avenir judiciaire et politique de Marine Le Pen.",
+        "Les précisions de John Christopher Rolland, maître de conférences en droit public à l'Université Paris Nanterre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1e20fd462e8244fb9cab7446",
+      "title": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 16:56:47 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La candidate du Rassemblement national à la présidentielle, Marine Le Pen, a estimé mercredi 16 décembre sur BFMTV qu'Emmanuel Macron \"ne comprend rien ni à ce qu'est la Nation, ni à ce qu'est la République\" quand il demande à son parti d'extrême droite d'avoir la \"décence\" de ne pas participer à l'hommage national rendu à Ginette Kolinka, une des dernières rescapées du plus grand camp d'extermination, celui d'Auschwitz-Birkenau."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "43c114ac4e7fb5f6201861b2",
+      "title": "Le Pen tente le tout pour le tout : dans l'attente de la décision de la Cour de cassation",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-le-pen-tente-le-tout-pour-le-tout-dans-l-attente-de-la-d%C3%A9cision-de-la-cour-de-cassation",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 16:53:02 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Marine Le Pen a assuré mercredi 16 décembre être prête à \"faire campagne un boulet au pied, avec les mains liées dans le dos\" si son pourvoi en cassation devait était rejeté d'ici le premier tour de la présidentielle.",
+        "La Cour de cassation doit décider si elle renvoie la question prioritaire de constitutionnalité posée par Le Pen dans le dossier des assistants parlementaires du FN devant le Conseil constitutionnel."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9142b259bc8ec725ebe60695",
+      "title": "\"Honorer quelqu'un, c'est respecter sa volonté\", estime Haïm Korsia à propos de la venue du RN à l'hommage national à Ginette Kolinka",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/haim-korsia-grand-rabbin-de-france_8331843.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 16:51:09 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Haïm Korsia, grand-rabbin de France, regrette la polémique sur la présence du RN lors de l’hommage à Ginette Kolinka, jeudi 17 décembre aux Invalides.",
+        "Et regrette, surtout, que le RN fasse la sourde oreille aux demandes de la famille Kolinka."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a5b6089a4977d8c124289fdc",
+      "title": "Marche antiraciste : rencontre avec le père Delorme, figure de la mobilisation de 1983",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-marche-antiraciste-rencontre-avec-le-p%C3%A8re-delorme-figure-de-la-mobilisation-de-1983",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 16:37:51 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Engagés dans une marche de 800 kilomètres contre le racisme, les marcheurs de 2026 font étape à Givors, au sud de Lyon.",
+        "Ils y rencontrent le père Christian Delorme, le \"curé des Minguettes\" et co-initiateur de la Marche pour l'égalité et contre le racisme de 1983."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f29f275a4f09a9d8d9f6e506",
+      "title": "Hommage à Ginette Kolinka : le RN qui clame son droit d'être représenté, est mis sous pression",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 16:05:24 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La famille de Ginette Kolinka a fait savoir qu'elle ne souhaitait pas que le Rassemblement national participe à l'hommage national prévu jeudi 17 décembre.",
+        "Pourtant, le parti d'extrême droite assure qu'il sera présent."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d918a467c687e5427a55a780",
+      "title": "Noël : les catalogues de jeux pour enfants envahissent les magasins",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-no%C3%ABl-les-catalogues-de-jeux-pour-enfants-envahissent-les-magasins",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 15:46:11 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-retraites-06",
+          "theme": "retraites",
+          "keywords": [
+            "education",
+            "enfants"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "pensions-indexation",
+          "theme": "retraites",
+          "keywords": [
+            "autant",
+            "toujours"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "À l'approche de Noël, les catalogues de jouets arrivent dans les maisons, ayant toujours un grand succès autant chez les enfants que chez les parents.",
+        "Les pages de ces catalogues conservent tout de même, pour des raisons commerciales, des stéréotypes de genre bien appuyés malgré l'existence d'une charte pour une représentation mixte des jouets.",
+        "Les explications d'Aurélie Djavadi, cheffe de la rubrique Éducation à The Conversation France."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "35268d65f1e031edee0a1255",
+      "title": "Hommage à Ginette Kolinka : les limites de la \"dédiabolisation\" du RN ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261216-hommage-%C3%A0-ginette-kolinka-les-limites-de-la-d%C3%A9diabolisation-du-rn",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 15:23:39 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La France s'apprête à rendre un hommage à Ginette Kolinka, rescapée du camp d’extermination d’Auschwitz-Birkenau et passeuse de mémoire de la Shoah.",
+        "Sa famille a fait savoir qu'elle s'opposait à la présence du Rassemblement national à la cérémonie.",
+        "Mais Marine Le Pen a confirmé que des députés de son parti seraient bien présents."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "55a92500c17b8dc09cb1dee4",
+      "title": "Hommage à Ginette Kolinka : le RN présent malgré l'opposition de sa famille",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-le-rn-pr%C3%A9sent-malgr%C3%A9-l-opposition-de-sa-famille",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 15:19:24 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le grand rabbin de France, Haïm Korsia, a appelé mercredi 16 décembre le Rassemblement national à faire \"un pas de retrait\" en renonçant à assister à l'hommage national rendu jeudi à Ginette Kolinka, conformément au souhait de la famille de cette rescapée d'Auschwitz.",
+        "Selon lui, l'opposition des proches de Ginette Kolinka à la présence du RN \"correspond aux valeurs que portait\" l'ancienne déportée.",
+        "Les précisions de Vincent Duclert, historien et chercheur à l'EHESS à Paris."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b3f972f500990597fcfeb1f8",
+      "title": "Présidentielle 2027 : la France menacée par la multiplication des ingérences russes",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 15:16:42 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À six mois de la présidentielle, les ingérences russes visant des candidats s'intensifient en France même si elles restent peu visibles.",
+        "Le gouvernement rappelle qu'il a récemment présenté un projet de loi, mais une partie de la gauche demande aussi de cibler les plateformes comme TikTok ou X.",
+        "Les précisions de Joséphine Staron, d'Antoine Izambard,et de Chine Labbée."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6953fd81ad7140479665a659",
+      "title": "ÉDITO. Ginette Kolinka : pourquoi le RN veut-il s'imposer à l'hommage national ?",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/edito-ginette-kolinka-pourquoi-le-rn-veut-il-s-imposer-a-l-hommage-national_8331924.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 14:43:49 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Un hommage national sera rendu jeudi aux Invalides à Ginette Kolinka, rescapée du camp d’Auschwitz-Birkenau, et le Rassemblement national y participera, malgré le refus de la famille."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a0406dc8a5ccc88eacb4fada",
+      "title": "Présidentielle française 2027 : une élection sous influence ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261216-pr%C3%A9sidentielle-fran%C3%A7aise-2027-une-%C3%A9lection-sous-influence",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 14:35:22 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le président russe, Vladimir Poutine, qui est régulièrement accusé d’attiser la guerre dite hybride contre les Européens, n’en demeure pour autant pas le seul acteur.",
+        "En cette journée spéciale sur France 24, nous tentons de comprendre les enjeux, les outils et les finalités de cette nouvelle façon de faire la guerre qui s'accélère, entre désinformation, cyberattaques, opérations de déstabilisation et ingérences électorales."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8a96ae870a7062d7f1edfa96",
+      "title": "Ce qu'il peut se passer au tribunal pour Marine Le Pen",
+      "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ce-qu-il-peut-se-passer-au-tribunal-pour-marine-le-pen_8331867.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 14:00:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Cour de cassation, constitution, condamnation : le parcours judiciaire de Marine Le Pen n'est pas toujours simple à comprendre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7841bf54c86c954e61835179",
+      "title": "Guerre hybride : une menace qui inquiète le gouvernement français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-une-menace-qui-inqui%C3%A8te-le-gouvernement-fran%C3%A7ais",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 13:55:53 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-08",
+          "theme": "societe",
+          "keywords": [
+            "obligations",
+            "sanctions"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Alors que les cyberattaques se multiplient en France, l’Assemblée à adoptée, mardi 15 décembre, la loi résilience sur le renforcement de la cybersécurité.",
+        "Retardé depuis deux ans, le texte multiplie par dix le nombre d’entités régulées et impose des sanctions financières en cas de manquement aux obligations de prévention, sans prévoir de financements supplémentaires."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e36dab09741b9b4c4a940e1e",
+      "title": "Guerre en Ukraine : Zelensky sollicite le soutien européen pour renforcer la défense du pays",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-zelensky-sollicite-le-soutien-europ%C3%A9en-pour-renforcer-la-d%C3%A9fense-du-pays",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 13:49:42 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "ukraine",
+          "theme": "europe",
+          "keywords": [
+            "renforcer",
+            "ukraine"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Au moins sept personnes ont été tuées mardi 15 décembre au soir dans une attaque de missiles balistiques russes ayant visé la capitale ukrainienne, Kiev, provoquant également des coupures de chauffage.",
+        "Face aux blocages de l'aide américaine, Zelensky compte sur l'aide des Européens.",
+        "Arrivant à Paris ce mercredi 16 décembre, le président ukrainien compte discuter d'une \"coalition antibalistique\" avec Emmanuel Macron."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "655bea8d38782aa1dbdbb153",
+      "title": "Boxe : Imane Khelif de retour sur le ring, sa première victoire en professionnel",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-de-retour-sur-le-ring-sa-premi%C3%A8re-victoire-en-professionnel",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 13:45:43 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Plus de deux ans après son titre olympique, la boxeuse algérienne Imane Khelif a retrouvé le ring mardi 15 décembre à Paris avec une victoire par arrêt de l'arbitre contre la Française Elsa Hemat à l'occasion de son premier combat chez les professionnels.",
+        "Lors d'une soirée intitulée \"She's back\" (\"Elle est de retour\") à la Maison de la Mutualité, un millier de personnes sont venues assister aux débuts pros de la boxeuse de 27 ans, devenue une icône dans son pays depuis les Jeux de Paris 2024."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cb80c87a19bbe76b9a83798d",
+      "title": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 12:45:35 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat à l'Élysée David Lisnard, toujours en progression dans les sondages, \"démontre que l'élection présidentielle n'est pas jouée\", estime Manuel Valls.",
+        "Concernant Raphaël Glucksmann, il \"aime la clarté de sa position vis-à-vis de LFI\".",
+        "Il est aussi question des outre-mer, son dernier portefeuille quand il était au gouvernement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "377ca1a0ee11cc13fd94cf79",
+      "title": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 12:40:42 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que le budget pourrait être adopté sans censure, avec l'appui du Rassemblement national, le ministre Laurent Panifous l'assure, dans le \"7.40\" du mercredi 16 décembre : \"Il n'y a pas eu de négociations\" avec le parti de Marine Le Pen.",
+        "Il en appelle désormais \"à la responsabilité individuelle de chaque député\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "aeb526bfca95efc731f0bd57",
+      "title": "Le budget de l'État adopté à l'Assemblée nationale après l'échec des motions de censure",
+      "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 11:54:24 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'Assemblée nationale a adopté, mercredi, le projet de budget de l'État pour 2027, en rejetant des motions de censure de gauche qui répondaient à l'utilisation du 49.3 de Sébastien Lecornu sur ce texte."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b8cd0060090494426702591d",
+      "title": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 11:42:23 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que la Cour de cassation se penche ce mercredi sur le recours de la candidate dans l'affaire des assistants parlementaires, le politologue et maître de conférences en droit public à l’université, explique les enjeux de l'examen des questions prioritaires de constitutionnalité de Marine Le Pen ce mercredi 16 décembre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4c819f95f49cf6864c2e6a3b",
+      "title": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+      "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 11:20:27 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La famille assistera à l'hommage national à Ginette Kolinka, malgré la présence du RN, a annoncé l'Élysée mercredi.",
+        "Le parti d'extrême droite a confirmé qu'il serait bien représenté lors de la cérémonie, contrairement à la volonté des proches et la position de l'une des dernières rescapées du camp d'extermination d'Auschwitz-Birkenau."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d1912b6758840225688e1eda",
+      "title": "Examen des QPC dans le pourvoi de Marine Le Pen : les trois scénarios possibles pour la candidate RN à l'Élysée",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 10:49:55 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Une journée décisive se joue pour Marine Le Pen ce mercredi 16 décembre.",
+        "La Cour de cassation doit examiner les questions prioritaires de constitutionnalité déposées par la candidate du Rassemblement national à la présidentielle.",
+        "Elle concerne l'affaire des assistants d'eurodéputés du Front national."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "04b4e5341ed08e7d3b1c2813",
+      "title": "Hommage national à Ginette Kolinka : l'appel d'Emmanuel Macron au Rassemblement national",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-l-appel-d-emmanuel-macron-au-rassemblement-national_8331567.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 10:29:09 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Malgré la polémique, le Rassemblement national défend sa présence à l'hommage national à Ginette Kolinka.",
+        "Emmanuel Macron juge \"légitime\" l'invitation du RN, mais appelle tout de même à la \"décence\".",
+        "Marine Le Pen a confirmé que son parti maintenait sa participation, en dépit de l'opposition de la famille."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a1e573cc8ab29cd548531823",
+      "title": "Les informés du matin du mercredi 16 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-mercredi-16-decembre-2026_8310294.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 09:49:40 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les informés débattent de l'actualité autour d'Agathe Lambret et Renaud Dély."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "17d8afd08624f6793754c9ed",
+      "title": "Le RN présent à l'hommage national à Ginette Kolinka, antisémitisme, présidentielle... Le \"8h30 franceinfo\" de Haïm Korsia",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/le-rn-present-a-l-hommage-national-a-ginette-kolinka-antisemitisme-presidentielle-le-8h30-franceinfo-de-haim-korsia_8310270.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 09:29:36 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Haïm Korsia, grand rabbin de France, est l'invité du \"8h30 franceinfo\" du 16 décembre 2026."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c406493f291112f4e37732aa",
+      "title": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française, est morte",
+      "url": "https://www.france24.com/fr/france/20261216-lise-graf-deces-derniere-resistante-medaille-seconde-guerre-mondiale",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 09:29:02 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'une des dernières médaillées de la Résistance française, Lise Graf, est morte mardi à l'âge de 104 ans.",
+        "Agente de l’Office of Strategic Services (OSS), chargée notamment de recueillir des renseignements militaires, elle avait été arrêtée par la Gestapo puis emprisonnée à Karlsruhe en Allemagne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7c813be6373861803b6799dc",
+      "title": "Hommage à Ginette Kolinka : \"Monsieur Macron devrait surtout réfléchir à sa responsabilité directe dans le retour de l'antisémitisme\", répond Jean-Philippe Tanguy au président",
+      "url": "https://www.franceinfo.fr/politique/hommage-a-ginette-kolinka-monsieur-macron-devrait-surtout-reflechir-a-sa-responsabilite-directe-dans-le-retour-de-l-antisemitisme-repond-jean-philippe-tanguy-au-president_8331462.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 09:03:27 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alors que le Rassemblement national maintient sa présence à l'hommage national dédié à la rescapée de la Shoah, malgré les réticences de la famille, Emmanuel Macron a appelé le parti d'extrême droite à la \"décence\".",
+        "\"Il devrait se l'appliquer à lui-même, ce qui consisterait à se taire\", répond mercredi 16 décembre, dans les \"4 Vérités\", le député RN de la Somme Jean-Philippe Tanguy."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "125fcc3368c38193878db155",
+      "title": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 09:02:28 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "⚠️ 🔗 Vous pensez cliquer sur le lien d’un article d’un média renommé… et vous tombez en fait sur un site miroir qui diffuse des intox.",
+        "Cette technique de désinformation s’appelle le typosquatting et les candidats à l’élection présidentielle de 2027 en France sont particulièrement ciblés.",
+        "➡️ On vous montre comment repérer le piège."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3ff31767e08a846d04b34099",
+      "title": "EDITO. L'instrumentalisation jugée \"indécente\" de l'hommage national à Ginette Kolinka par Marine Le Pen",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-l-instrumentalisation-jugee-indecente-de-l-hommage-national-a-ginette-kolinka-par-marine-le-pen_8310312.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 08:43:15 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Un hommage national sera rendu jeudi aux Invalides à Ginette Kolinka, rescapée du camp d’Auschwitz-Birkenau, et le Rassemblement national y participera, malgré le refus de la famille."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "82fb24b687d6095337bf725d",
+      "title": "Hommage national à Ginette Kolinka : Emmanuel Macron appelle le RN à \"l'esprit de décence\"",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 08:30:41 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Rassemblement national devrait s’interroger sur sa présence à l’hommage national à Ginette Kolinka, a déclaré Emmanuel Macron mardi 15 décembre.",
+        "“L’esprit de décence et la dignité devraient conduire chacun à réfléchir”, a suggéré le chef de l’État, interrogé en marge du sommet du G20 en Floride."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "84108a766cb469f759f8268f",
+      "title": "À suivre Loïc de la Mornais : Donald Trump fait son \"show\" au G20",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-donald-trump-fait-son-show-au-g20_8331444.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 07:54:40 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans cette quatrième partie, Loïc de la Mornais et ses invités décryptent le G20 en Floride et suivent les interventions d'Emmanuel Macron et de Donald Trump.",
+        "Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c29ab6db74597a7b517ae557",
+      "title": "La majorité des candidats à l'élection présidentielle ont plaidé pour un changement des dates de scrutin, face au ministre de l'Intérieur",
+      "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 07:52:52 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'élection avait été prévue hors des vacances scolaires, les 18 avril et 2 mai, mais certains craignent des débordements lors du 1er-Mai.",
+        "Le ministre de l'Intérieur a réuni les équipes des candidats mardi.",
+        "Tous plaident en tout cas pour une décision rapide."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "55c3ca730ccc94569378612f",
+      "title": "À suivre Loïc de la Mornais : \"J'ai failli perdre mon bébé\", raconte Julie Martinez, élue PS agressée",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-j-ai-failli-perdre-mon-bebe-raconte-julie-martinez-elue-ps-agressee_8331432.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 07:43:31 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans cette troisième partie, Loïc de la Mornais commente l'interview exclusive de Julie Martinez, élue socialiste de Clichy-la-Garenne, enceinte de plusieurs mois et agressée en bas de chez elle le 2 décembre.",
+        "Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5589762114a996cbffb618f5",
+      "title": "Matignon, \"Pour le meilleur… et pour le pire\"",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/matignon-pour-le-meilleur-et-pour-le-pire_8331414.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 07:25:57 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À quelques mois de la présidentielle, France 5 diffuse depuis dimanche 13 décembre un documentaire en deux parties, \"Élysée – Matignon, pour le meilleur et pour le pire\", consacré aux anciens Premiers ministres, qui reviennent sur leur passage à la tête du gouvernement.",
+        "Un film sur lequel revient Laurence Boulet, journaliste culture France Télévisions, dans sa chronique du mardi 15 décembre.",
+        "Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9db12d3e08ec54d42414246e",
+      "title": "À suivre Loïc de la Mornais : le RN a-t-il sa place à l'hommage à Ginette Kolinka ?",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-le-rn-a-t-il-sa-place-a-l-hommage-a-ginette-kolinka_8331372.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 06:56:05 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans cette deuxième partie, Loïc de la Mornais revient sur la polémique autour de la présence du RN à l'hommage national à Ginette Kolinka, passeuse de mémoire et rescapée de la Shoah qui combattait l'extrême droite.",
+        "Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0e11b10f0c3ced4d43970625",
+      "title": "À suivre Loïc de la Mornais : quand Macron décidera-t-il pour fixer les dates de la présidentielle ?",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-quand-macron-decidera-t-il-pour-fixer-les-dates-de-la-presidentielle_8331360.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 06:40:15 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-fiscalite-08",
+          "theme": "fiscalite",
+          "keywords": [
+            "fixer",
+            "retrouver"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Dans cette première partie, Loïc de la Mornais et ses invités se penchent sur le débat autour du calendrier électoral : faut-il déplacer les dates de l'élection présidentielle, avec quel effet ?",
+        "Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8113a15774920f6429aa3f7b",
+      "title": "Présence du RN à l'hommage national à Ginette Kolinka : \"Indécence\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
+      "sourcePublishedAt": "Wed, 16 Dec 2026 05:29:05 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À la une de la presse, ce mercredi 16 décembre, la première déclaration de politique générale, mardi en Allemagne, du ministre-président d’extrême droite de Saxe-Anhalt.",
+        "La polémique, en France, autour de la présence, jeudi, du RN à l’hommage national à Ginette Kolinka, qui avait témoigné inlassablement de la barbarie nazie.",
+        "Le RN, qui a de nouveau rendez-vous ce mercredi avec la justice."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -9790,6 +10716,25 @@
       ],
       "extraitsRSS": [
         "Le texte prévoit de durcir les obligations de sécurité informatique pour de nombreuses entreprises et administrations, et doit renforcer les pouvoirs du \"cyber-pompier\" français."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "babf2e4a89e162221c7a3869",
+      "title": "Audience de Marine Le Pen : une décision de la Cour de cassation attendue en fin de journée",
+      "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
+      "sourcePublishedAt": "Tue, 15 Dec 2026 23:49:38 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La Cour de cassation doit rendre, mercredi, sa décision sur une question prioritaire de constitutionnalité déposée par Marine Le Pen dans l'affaire des assistants d'eurodéputés du Front national.",
+        "Cette énième étape procédurale pour la candidate d'extrême droite à la présidentielle 2027 devrait établir si son pourvoi sera jugé avant ou après l’élection."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",

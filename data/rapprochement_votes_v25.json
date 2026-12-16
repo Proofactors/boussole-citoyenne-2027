@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-16T02:57:26+00:00",
+  "generatedAt": "2026-12-16T17:58:38+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "6d1b7c4107a2ce9cddf8bf62d10b528091784262513195053b51b107751f3d2d",
+  "votesArchiveSha256": "adf9018ff84d86b2a94f1807fdae3a9f0949da6fd282f09a83400d1d17c9bb22",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -422,13 +422,20 @@
         "PA722142"
       ],
       "decompte": {
-        "pour": 12,
+        "pour": 13,
         "contre": 20,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10460",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Stéphane Peu, Mme Mathilde Panot, Mme Cyrielle Chatelain et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
         {
           "date": "2026-12-15",
           "numero": "10429",
@@ -806,13 +813,20 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 109,
+        "pour": 110,
         "contre": 78,
         "abstention": 14,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10460",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Stéphane Peu, Mme Mathilde Panot, Mme Cyrielle Chatelain et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-15",
           "numero": "10429",
@@ -7003,13 +7017,20 @@
         "PA609332"
       ],
       "decompte": {
-        "pour": 40,
+        "pour": 41,
         "contre": 27,
         "abstention": 5,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10460",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Stéphane Peu, Mme Mathilde Panot, Mme Cyrielle Chatelain et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
         {
           "date": "2026-12-14",
           "numero": "10427",
