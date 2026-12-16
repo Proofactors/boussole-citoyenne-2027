@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-15T03:38:56+00:00",
+  "date": "2026-12-16T02:57:27+00:00",
   "scrutinsEchantillon": 1200,
-  "scrutinsArchive": 10427,
+  "scrutinsArchive": 10459,
   "personnalites": 30,
-  "votesIndividuels": 1033,
+  "votesIndividuels": 1011,
   "identifiantsUniques": 9,
   "lignes": [
     {
       "personnalite": "marine-le-pen",
       "id_an": "PA720614",
       "identification": "identifiant_unique",
-      "votes": 9,
+      "votes": 10,
       "positions": 67
     },
     {
@@ -31,7 +31,7 @@
       "personnalite": "gabriel-attal",
       "id_an": "PA722190",
       "identification": "identifiant_unique",
-      "votes": 26,
+      "votes": 27,
       "positions": 41
     },
     {
@@ -80,7 +80,7 @@
       "personnalite": "francois-ruffin",
       "id_an": "PA722142",
       "identification": "identifiant_unique",
-      "votes": 31,
+      "votes": 32,
       "positions": 37
     },
     {
@@ -143,7 +143,7 @@
       "personnalite": "emmanuel-maurel",
       "id_an": "PA842271",
       "identification": "identifiant_unique",
-      "votes": 213,
+      "votes": 201,
       "positions": 41
     },
     {
@@ -171,7 +171,7 @@
       "personnalite": "jerome-guedj",
       "id_an": "PA1567",
       "identification": "identifiant_unique",
-      "votes": 673,
+      "votes": 660,
       "positions": 41
     },
     {

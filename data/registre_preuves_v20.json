@@ -1,6 +1,6 @@
 {
   "schemaVersion": 23,
-  "generatedAt": "2026-12-15T03:38:38.666195+00:00",
+  "generatedAt": "2026-12-16T02:57:03.135884+00:00",
   "notice": "Diagnostic et extraction uniquement. Aucun codage politique automatique.",
   "documents": [
     {
@@ -719,6 +719,54 @@
       "motif": "http_officiel_converti_https",
       "versionDiagnostic": 23,
       "nombreCaracteres": 492,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "c0ed69a6e6053c7f38e9b992",
+      "titre": "Financiarisation des soins et indépendance des professionnels de santé - texte N° 261",
+      "url": "http://www.senat.fr/leg/ppl26-261.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-261.html",
+      "publication": "Wed,16 Dec 2026 02:03:43 GMT",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 614,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "083bcb2314f5c235910c39cd",
+      "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - texte de la commission N° 273",
+      "url": "http://www.senat.fr/leg/ppl26-273.html",
+      "urlEffective": "https://www.senat.fr/leg/ppl26-273.html",
+      "publication": "Wed,16 Dec 2026 02:03:43 GMT",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 624,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "03d2a51944e488c6b06b3dc3",
+      "titre": "Modifier et compléter le Règlement du Sénat - texte N° 274",
+      "url": "http://www.senat.fr/leg/ppr26-274.html",
+      "urlEffective": "https://www.senat.fr/leg/ppr26-274.html",
+      "publication": "Wed,16 Dec 2026 02:03:43 GMT",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": "http_officiel_converti_https",
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 512,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -4438,6 +4486,38 @@
           "qualification": "passage candidat, pas preuve de position politique"
         }
       ],
+      "modificationPositions": false
+    },
+    {
+      "id": "c6ce9c19d7db6d8967649f3a",
+      "titre": "Présidentielle : \"Ensemble, nous pouvons gagner\", affirme Marine Tondelier lors de son premier meeting avec La France insoumise",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html",
+      "publication": "Wed, 16 Dec 2026 03:54:29 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 13120,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "5540943e74df97adfdf9cd34",
+      "titre": "Le député RN Julien Odoul associe la gauche à une \"idéologie pédophile\", les députés PS réclament des sanctions",
+      "url": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html",
+      "publication": "Wed, 16 Dec 2026 00:22:33 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8945,
+      "tentatives": 1,
+      "passages": [],
       "modificationPositions": false
     },
     {
@@ -9862,6 +9942,296 @@
       "motif": null,
       "versionDiagnostic": 23,
       "nombreCaracteres": 13701,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "2e8a5cb0b64ecb5f0a52c784",
+      "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html",
+      "publication": "Tue, 15 Dec 2026 23:42:40 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8892,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "ff70213d98b13bf843679ac5",
+      "titre": "Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html",
+      "publication": "Tue, 15 Dec 2026 23:13:23 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10206,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6defdb96875275f35a1142f8",
+      "titre": "\"Ma grossesse est à haut risque\" : l'élue PS violemment agressée, témoigne pour la première fois.",
+      "url": "https://www.franceinfo.fr/politique/ps/ma-grossesse-est-a-haut-risque-l-elue-ps-vi0lemment-agressee-temoigne-pour-la-premiere-fois_8330925.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/ps/ma-grossesse-est-a-haut-risque-l-elue-ps-vi0lemment-agressee-temoigne-pour-la-premiere-fois_8330925.html",
+      "publication": "Tue, 15 Dec 2026 22:04:08 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 7047,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6b7335cf4bdd7ee23e110c79",
+      "titre": "TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie Julie Martinez, l'élue socialiste violemment agressée à Clichy-la-Garenne",
+      "url": "https://www.franceinfo.fr/faits-divers/temoignage-francetv-je-ne-sais-pas-si-ma-grossesse-pourra-aller-jusqu-au-bout-julie-martinez-l-elue-socialiste-violemment-agressee-a-clichy-la-garenne-se-confie-a-france-2_8330619.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/faits-divers/temoignage-francetv-je-ne-sais-pas-si-ma-grossesse-pourra-aller-jusqu-au-bout-julie-martinez-l-elue-socialiste-violemment-agressee-a-clichy-la-garenne-se-confie-a-france-2_8330619.html",
+      "publication": "Tue, 15 Dec 2026 21:06:41 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10632,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "c6913efeff18507d3865e6b2",
+      "titre": "\"À gauche, on est nombreuses et nombreux à dire à Mélenchon qu'il n'est pas carré sur l'antisémitisme\" : Caroline De Haas, militante de gauche",
+      "url": "https://www.franceinfo.fr/politique/melenchon/a-gauche-on-est-nombreuses-et-nombreux-a-dire-a-melenchon-qu-il-n-est-pas-carre-sur-l-antisemitisme-caroline-de-haas-militante-de-gauche_8330745.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/politique/melenchon/a-gauche-on-est-nombreuses-et-nombreux-a-dire-a-melenchon-qu-il-n-est-pas-carre-sur-l-antisemitisme-caroline-de-haas-militante-de-gauche_8330745.html",
+      "publication": "Tue, 15 Dec 2026 21:00:02 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 6976,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "74f011a5c2fc78700375676d",
+      "titre": "Hommage à Ginette Kolinka : le RN persiste... Les Informés du mardi 15 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/hommage-a-ginette-kolinka-le-rn-persiste-les-informes-du-mardi-15-decembre-2026_8307726.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/hommage-a-ginette-kolinka-le-rn-persiste-les-informes-du-mardi-15-decembre-2026_8307726.html",
+      "publication": "Tue, 15 Dec 2026 20:35:02 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8049,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "4367e98fe46775d38b02a264",
+      "titre": "Une élection présidentielle un peu plus tôt prévu ? Les informés du mardi 15 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/une-election-presidentielle-un-peu-plus-tot-prevu-les-informes-du-mardi-15-decembre-2026_8307729.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/une-election-presidentielle-un-peu-plus-tot-prevu-les-informes-du-mardi-15-decembre-2026_8307729.html",
+      "publication": "Tue, 15 Dec 2026 20:35:02 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 8094,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "bd2703a0da17f7e9391f8db4",
+      "titre": "Une trentaine d'organisations culturelles créent une alliance pour défendre l'audiovisuel public et alertent les candidats à l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/economie/medias/audiovisuel-public/une-trentaine-d-organisations-culturelles-creent-une-alliance-pour-defendre-l-audiovisuel-public-et-alertent-les-candidats-a-l-election-presidentielle_8330784.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/medias/audiovisuel-public/une-trentaine-d-organisations-culturelles-creent-une-alliance-pour-defendre-l-audiovisuel-public-et-alertent-les-candidats-a-l-election-presidentielle_8330784.html",
+      "publication": "Tue, 15 Dec 2026 19:46:03 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9784,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "c0056ab78752446a1c2987df",
+      "titre": "Hommage national à Ginette Kolinka : \"Sur le plan moral, on est heurté\", par la présence du RN, estime Violette Spillebout",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html",
+      "publication": "Tue, 15 Dec 2026 19:45:36 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 11398,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "c7ffa1cbaac62b53d168648b",
+      "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+      "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html",
+      "publication": "Tue, 15 Dec 2026 19:26:37 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9381,
+      "tentatives": 1,
+      "passages": [],
+      "modificationPositions": false
+    },
+    {
+      "id": "6dc30f7d54d12592d9b2ebe6",
+      "titre": "Audiovisuel public : \"Un projet de privatisation, c'est un projet de privations\", alerte Sibyle Veil, la PDG de Radio France",
+      "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/audiovisuel-public-un-projet-de-privatisation-c-est-un-projet-de-privations-alerte-sibyle-veil-la-pdg-de-radio-france_8307705.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/audiovisuel-public-un-projet-de-privatisation-c-est-un-projet-de-privations-alerte-sibyle-veil-la-pdg-de-radio-france_8307705.html",
+      "publication": "Tue, 15 Dec 2026 19:11:36 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10679,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "depense",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "euros",
+            "zucman"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "c18dacf95d6162f3370894fd",
+      "titre": "Audiovisuel public : \"Un projet de privatisation, c'est un projet de privations\", alerte Sibyle Veil, la PDG de Radio France",
+      "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/audiovisuel-public-un-projet-de-privatisation-c-est-un-projet-de-privations-alerte-sibyle-veil-la-pdg-de-radio-france_8307705.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "urlEffective": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/audiovisuel-public-un-projet-de-privatisation-c-est-un-projet-de-privations-alerte-sibyle-veil-la-pdg-de-radio-france_8307705.html",
+      "publication": "Tue, 15 Dec 2026 19:11:36 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 10679,
+      "tentatives": 1,
+      "passages": [
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "depense-publique",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "depense",
+            "reduire"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        },
+        {
+          "personnalitesMentionnees": [
+            "david-lisnard"
+          ],
+          "questionId": "taxe-zucman",
+          "theme": "fiscalite",
+          "passageSource": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+          "motsCommuns": [
+            "euros",
+            "zucman"
+          ],
+          "risques": [
+            "Citation ou propos rapporté possibles",
+            "Sens, négation et attribution non établis"
+          ],
+          "valeurProposee": null,
+          "validation": "requise",
+          "publicationAutomatique": false,
+          "qualification": "passage candidat, pas preuve de position politique"
+        }
+      ],
+      "modificationPositions": false
+    },
+    {
+      "id": "d1be12d847e07053b6f7880b",
+      "titre": "Hommage à Ginette Kolinka : quelles sont les règles d'invitation à un hommage national ?",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html#xtor=RSS-3-%5Bpolitique%5D",
+      "urlEffective": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html",
+      "publication": "Tue, 15 Dec 2026 18:24:59 +0100",
+      "analyseLe": "2026-12-16T02:57:03.135884+00:00",
+      "lecture": "html",
+      "formatDetecte": "html",
+      "motif": null,
+      "versionDiagnostic": 23,
+      "nombreCaracteres": 9843,
       "tentatives": 1,
       "passages": [],
       "modificationPositions": false
@@ -23759,10 +24129,10 @@
     }
   ],
   "statistiques": {
-    "documents": 1070,
-    "textesLus": 1064,
+    "documents": 1088,
+    "textesLus": 1082,
     "pdfLus": 0,
-    "passagesCandidats": 320,
+    "passagesCandidats": 324,
     "nouveauxExamines": 18,
     "echecsParCause": {
       "document_trop_volumineux": 1,
