@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-16T17:58:38+00:00",
+  "generatedAt": "2026-12-17T14:23:02+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "adf9018ff84d86b2a94f1807fdae3a9f0949da6fd282f09a83400d1d17c9bb22",
+  "votesArchiveSha256": "21f33acbbbead285c43f50d74d88c40b38ceb3a7d668cda8f5871e6e13d4881f",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -17,11 +17,18 @@
       "decompte": {
         "pour": 9,
         "contre": 1,
-        "abstention": 0,
+        "abstention": 1,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10502",
+          "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA720614"
+        },
         {
           "date": "2026-12-15",
           "numero": "10429",
@@ -130,13 +137,20 @@
         "PA722190"
       ],
       "decompte": {
-        "pour": 17,
+        "pour": 18,
         "contre": 10,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10502",
+          "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722190"
+        },
         {
           "date": "2026-12-15",
           "numero": "10429",
@@ -422,13 +436,41 @@
         "PA722142"
       ],
       "decompte": {
-        "pour": 13,
+        "pour": 17,
         "contre": 20,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10487",
+          "titre": "l'amendement n° 124 de M. Piquemal et l'amendement identique suivant de suppression de l'article 6 bis B du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10463",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10462",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10461",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA722142"
+        },
         {
           "date": "2026-12-16",
           "numero": "10460",
@@ -813,13 +855,41 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 110,
+        "pour": 114,
         "contre": 78,
         "abstention": 14,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10464",
+          "titre": "l'amendement n° 180 de M. Peu et les amendements identiques suivants de suppression de l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10463",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10462",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10461",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-16",
           "numero": "10460",
@@ -2286,13 +2356,97 @@
         "PA1567"
       ],
       "decompte": {
-        "pour": 310,
-        "contre": 289,
-        "abstention": 61,
+        "pour": 317,
+        "contre": 292,
+        "abstention": 63,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10502",
+          "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10501",
+          "titre": "le sous-amendement n° 302 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10500",
+          "titre": "le sous-amendement n° 303 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10499",
+          "titre": "le sous-amendement n° 301 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "abstention",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10498",
+          "titre": "le sous-amendement n° 300 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10497",
+          "titre": "l'amendement n° 273 de Mme Le Meur à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10496",
+          "titre": "l'amendement n° 181 de M. Peu et les amendements identiques suivants à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10495",
+          "titre": "l'amendement n° 112 de Mme Le Meur à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10494",
+          "titre": "le sous-amendement n° 313 de Mme Carteron à l'amendement n° 112 de Mme Le Meur à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10467",
+          "titre": "l'amendement n° 295 (rect.) de Mme Le Meur à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10466",
+          "titre": "l'amendement n° 30 de M. Falcon à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10465",
+          "titre": "l'amendement n° 280 (rect.) de M. Michou à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA1567"
+        },
         {
           "date": "2026-12-15",
           "numero": "10429",
@@ -6965,13 +7119,69 @@
         "PA642935"
       ],
       "decompte": {
-        "pour": 5,
-        "contre": 0,
+        "pour": 8,
+        "contre": 5,
         "abstention": 0,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10502",
+          "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10501",
+          "titre": "le sous-amendement n° 302 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10500",
+          "titre": "le sous-amendement n° 303 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10499",
+          "titre": "le sous-amendement n° 301 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10498",
+          "titre": "le sous-amendement n° 300 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10497",
+          "titre": "l'amendement n° 273 de Mme Le Meur à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10496",
+          "titre": "l'amendement n° 181 de M. Peu et les amendements identiques suivants à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "contre",
+          "acteurRef": "PA642935"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10495",
+          "titre": "l'amendement n° 112 de Mme Le Meur à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA642935"
+        },
         {
           "date": "2026-12-09",
           "numero": "10383",
@@ -7017,13 +7227,34 @@
         "PA609332"
       ],
       "decompte": {
-        "pour": 41,
+        "pour": 44,
         "contre": 27,
         "abstention": 5,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-16",
+          "numero": "10502",
+          "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10463",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
+        {
+          "date": "2026-12-16",
+          "numero": "10461",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
         {
           "date": "2026-12-16",
           "numero": "10460",
@@ -7552,5 +7783,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "b497136cd37221019bc2aaefb29c1b968726b9fe09adc5d92290da58912eecd6"
+  "actorsArchiveSha256": "57cb5ca198efa39a3d9d2466f5868ca44f8706ca373beaf4ff386d60de04f00f"
 }
