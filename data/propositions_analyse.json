@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T14:22:37.761427+00:00",
-  "total": 2163,
+  "generatedAt": "2026-12-18T13:53:47.897099+00:00",
+  "total": 2196,
   "statistiques": {
     "a_examiner_en_priorite": 68,
-    "a_qualifier": 844,
-    "signal_non_qualifie": 1251
+    "a_qualifier": 859,
+    "signal_non_qualifie": 1269
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -18741,6 +18741,238 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "edeb9a49a1e968a49f7df392",
+      "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 23:58:45 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "A l'attention des usagers exaspérés par ce nouvel incident, le PDG de la SNCF s'est dit \"extrêmement désolé de tout ce qui se passe sur cette ligne qui cumule les problèmes depuis des années\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "fa7555c2fecd43be50fdb298",
+      "title": "Le documentariste Serge Moati est mort à 80 ans",
+      "url": "https://www.franceinfo.fr/culture/tv/le-documentariste-serge-moati-est-mort-a-80-ans_8334162.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 23:54:40 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Serge Moati est décédé à 80 ans.",
+        "Grande figure du journalisme politique, il avait notamment animé \"Ripostes\" sur France 5 et signé de nombreux documentaires sur les coulisses de la vie politique française.",
+        "Retour sur sa carrière."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "644978fd902c1531274e95ed",
+      "title": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
+      "url": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 22:56:24 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invitée sur le plateau de franceinfo ce jeudi 17 décembre, la journaliste et essayiste Natacha Polony, candidate à la présidentielle, a expliqué pourquoi elle voulait supprimer le bac.",
+        "Elle souhaite remplacer ce diplôme par des certifications par matières.",
+        "La candidate était interrogée par des Français à travers la plateforme."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ddfeec5f73f8458332e2fbda",
+      "title": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+      "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 22:22:12 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La candidate à la présidentielle a affirmé jeudi soir avoir réuni à ce stade \"320 parrainages\" sur les 500 nécessaires pour pouvoir se présenter à l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "696ddafce8d4ffbd8dd5e63e",
+      "title": "Qu'est-ce que \"le répertoire de l'influence étrangère\", cette liste qui vaut à la Russe Xenia Fedorova d'être visée par une enquête pour ne pas s'y être inscrite ?",
+      "url": "https://www.franceinfo.fr/monde/russie/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-cette-liste-qui-vaut-a-la-russe-xenia-fedorova-d-etre-visee-par-une-enquete-pour-ne-pas-s-y-etre-inscrite_8334042.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 21:34:24 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Créé en 2024, il ne compte que 15 noms pour l'instant.",
+        "Publié sur Internet, il peut être consulté par tout le monde et rassemble des personnes ou des entreprises qui essaient d'influencer la vie publique en France dans l'intérêt d'un pays ou d'une entreprise étrangère."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "acc93678c5a05e8996f785cc",
+      "title": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 20:55:32 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Étienne Blanc, le porte-parole de David Lisnard, est accusé par Renaissance, le parti de Gabriel Attal, d'avoir tenu des propos révisionnistes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ca90425cc38adadd5b5cb099",
+      "title": "Le jeune Hamza \"La Douane\" affirme avoir obtenu un rendez-vous pour un stage à l'Elysée en croisant le président de la République et son épouse sur les Champs-Elysées",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-jeune-hamza-la-douane-affirme-avoir-obtenu-un-rendez-vous-pour-un-stage-a-l-elysee-en-croisant-le-president-de-la-republique-et-son-epouse-sur-les-champs-elysees_8334057.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 20:44:48 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "vie-republique",
+          "theme": "institutions",
+          "keywords": [
+            "passer",
+            "republique"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "L'adolescent de 14 ans, qui s'est fait connaître cet été dans des vidéos provocatrices sur le canal Saint-Martin, souhaite passer un CAP cuisine.",
+        "Il a rendez-vous mardi au palais présidentiel pour tenter d'obtenir un stage dans ses cuisines."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5b02563fe7698ad666f37bd8",
+      "title": "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\"",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/olivier-becht-candidat-a-la-presidentielle-appelle-a-de-ne-jamais-laisser-s-eteindre-la-flamme-du-combat-contre-l-antisemitisme_8334066.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 20:27:51 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "olivier-becht"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Alexis Corbière, député Écologiste et Social de Seine-Saint-Denis, et Olivier Becht, député apparenté EPR du Haut-Rhin et candidat \"sans étiquette\" à l’élection présidentielle, sont les invités du \"Duel\" d’\"Avant le 20 Heures\", jeudi 17 décembre.",
+        "Ils réagissent notamment à la présence du RN à l’hommage national à Ginette Kolinka dans la matinée, contre la volonté de la famille."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8a32f8080572c1f4f5442b48",
+      "title": "Un Français sur quatre se dit sceptique sur le changement climatique, selon une étude",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/un-francais-sur-quatre-se-dit-sceptique-sur-le-changement-climatique-selon-une-etude_8334045.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 19:43:33 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-immigration-07",
+          "theme": "immigration",
+          "keywords": [
+            "changement",
+            "climatique",
+            "personnes"
+          ],
+          "keywordCount": 3
+        }
+      ],
+      "extraitsRSS": [
+        "Sur les 5 000 personnes interrogées, 26,5% se disent sceptiques, d'après une étude du think tank Terra Nova publiée jeudi et consultée par France Inter.",
+        "Ces climatosceptiques contestent la nécessité d'agir et sont très marqués à droite et à l'extrême droite"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3c01d049be3abdb322a5f28f",
+      "title": "Hommage national à Ginette Kolinka : le RN rattrapé par son passé",
+      "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 17:42:30 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En 2018, le Front national devient le Rassemblement National.",
+        "Mais malgré sa stratégie de dédiabolisation, le parti reste poursuivi par son héritage antisémite.",
+        "Dernière illustration en date : lors de l'hommage national à Ginette Kolinka, l'une des dernières rescapée d'Auschwitz, sa famille s'est opposée à la présence du RN, invité au titre de sa représentation nationale."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "07d0c31e52a5d5ba38274748",
+      "title": "\"Emily in Paris\" : quel impact économique et culturel pour la France ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261217-emily-in-paris-quel-impact-%C3%A9conomique-et-culturel-pour-la-france",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 16:01:43 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Emily, la plus américaine des Parisiennes, est de retour pour une sixième et dernière saison.",
+        "Depuis ses débuts en 2020, la série est devenue un succès mondial.",
+        "Avec ses clichés et ses tenues colorées, Emily a transformé le Ve arrondissement de Paris et boosté le commerce local."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6e9a68bcc82cfd9f49998920",
+      "title": "Présidentielle française 2027 : quel temps de parole pour les candidats sur France 24 ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/pourquoi-france-24-dit-%C3%A7a/20261217-pr%C3%A9sidentielle-fran%C3%A7aise-2027-quel-temps-de-parole-pour-les-candidats-sur-france-24",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 15:35:40 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans ce premier numéro de \"Pourquoi France 24 dit ça ?\", Christophe Champin, nouveau médiateur de France Médias Monde, détaille quelle est sa mission, avec Elisabeth Allain.",
+        "Il répond également aux questions de deux auditeurs qui s'interrogent sur la place des petits candidats à l'élection présidentielle française de 2027 sur l'antenne de France 24, avec comme invité Yves Bellanger, rédacteur en chef à France 24.",
+        "Ce dernier explique comment va se répartir le temps d'antenne entre l'ensemble des candidats d'ici l'élection."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "c880ed483760db29c2145ddb",
       "title": "REPLAY. \"Une voix contre l'oubli et le silence\" : revivez l'hommage national à Ginette Kolinka, présidé par Emmanuel Macron",
       "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -18769,6 +19001,43 @@
       "extraitsRSS": [
         "La Cour de cassation a rejeté, dans la soirée du mercredi 16 décembre, la demande de QPC de Marine Le Pen.",
         "L'audience dans l'affaire des assistants d'eurodéputés du Front National se tiendra donc le 4 mars prochain, soit un peu plus d'un mois avant le premier tour de l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0629226ab1fa906bbcc413a3",
+      "title": "Mobilisation du 19 décembre : Nuñez évoque des appels à \"tonalité insurrectionnelle\"",
+      "url": "https://www.france24.com/fr/france/20261217-70-000-policiers-gendarmes-mobilis%C3%A9s-manifestations-france-19-d%C3%A9cembre-annonce-laurent-nu%C3%B1ez",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 14:59:37 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-securite-06",
+          "theme": "securite",
+          "keywords": [
+            "interieur",
+            "police"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "legitime-defense",
+          "theme": "securite",
+          "keywords": [
+            "gendarmes",
+            "policiers"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le ministre de l'Intérieur Laurent Nuñez a dévoilé jeudi le dispositif de sécurité qui sera déployé samedi 19 décembre dans l'ensemble du pays.",
+        "Quelque 70 000 policiers et gendarmes seront mobilisés et les manifestations en centre-ville interdites.",
+        "À Paris, la préfecture de police propose un rassemblement statique."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -36653,6 +36922,55 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "13516f8fa122f6e6daf303f9",
+      "title": "Urgence : sauver la présence postale dans les territoires !",
+      "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/18-12-2026/urgence-sauver-la-presence-postale-dans-les-territoires-1.html",
+      "sourcePublishedAt": "Fri,18 Dec 2026 08:12:49 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Communiqué de presse du 18/12/2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a93a8baa0f53169b457adec8",
+      "title": "Simplifier et sécuriser le droit immobilier français - texte N° 260",
+      "url": "http://www.senat.fr/leg/ppl26-260.html",
+      "sourcePublishedAt": "Fri,18 Dec 2026 02:03:34 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à créer un bail constitutif de droit réel unique afin de lever les freins juridiques, financiers et opérationnels qui ralentissent les projets immobiliers et l'aménagement du territoire : texte N° 260 de M.",
+        "Jean-Baptiste BLANC, déposé au Sénat le 9 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1c68d9c71c65eb710c68d668",
+      "title": "Protection des dirigeants d'entreprise confrontés à la maladie - texte N° 269",
+      "url": "http://www.senat.fr/leg/ppl26-269.html",
+      "sourcePublishedAt": "Fri,18 Dec 2026 02:03:34 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie : texte N° 269 transmis au Sénat le 11 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "7b3f2697f988b8dc3f6d446c",
       "title": "Avis sur le projet de décret d'avance notifié le 5 octobre 2026 - rapport d'information n° 77",
       "url": "http://www.senat.fr/notice-rapport/2026/r26-077-notice.html",
@@ -40829,6 +41147,346 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Le candidat de Renaissance à la présidentielle était l'invité de l'émission politique de France 2 jeudi soir."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7afabbd30cb6bc5f09e06c8b",
+      "title": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 14:32:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat issu de la primaire socialiste a assuré, vendredi, de sa volonté de \"rassembler le plus largement possible\", à gauche et avec \"des personnalités centristes évidemment\".",
+        "\"C'est l'enjeu des semaines et des mois qui viennent\", a-t-il affirmé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0d88fc9624f64faa0a2fe915",
+      "title": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 14:32:53 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat issu de la primaire socialiste a assuré, vendredi, de sa volonté de \"rassembler le plus largement possible\", à gauche et avec \"des personnalités centristes évidemment\".",
+        "\"C'est l'enjeu des semaines et des mois qui viennent\", a-t-il affirmé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6a3d859aa2236e8167165e57",
+      "title": "Cahier de Noël, jeu de sept familles, application IA… Les initiatives des candidats à l'élection présidentielle pour s'inviter à la table des fêtes de fin d'année",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/cahier-de-noel-jeu-de-sept-familles-application-ia-les-initiatives-des-candidats-a-l-election-presidentielle-pour-s-inviter-a-la-table-des-fetes-de-fin-d-annee_8333688.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 13:26:29 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les différentes écuries qui espèrent accéder à l'Elysée en mai misent sur leurs sympathisants pour convaincre leurs familles pendant les fêtes, à grand renfort de produits dérivés."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "75e7c03ce250056145286af5",
+      "title": "Élèves exclus en marge du mouvement lycéen : \"Je n'ai décidé à titre personnel de rien du tout, je ne connais même pas leurs noms\", assure Édouard Geffray",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-18-decembre-2026_8304051.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 12:42:51 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invité du \"7.40\" ce 18 décembre, le ministre de l'Éducation nationale revient notamment sur l'exclusion de 1 000 élèves de leur lycée, qui auraient participé aux violences en marge du mouvement lycéen.",
+        "\"Il ne s'agit pas de mettre de l'huile sur le feu\", assure-t-il."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b9683b9bf2165695bfab540c",
+      "title": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 11:46:52 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En Guadeloupe, 40% des usagers ont été soumis à des coupures tournantes en 2026, notamment en raison d'un réseau défaillant marqué par 10 000 fuites par an."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "92babf8fb1840d0a2aa1fb1e",
+      "title": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 11:46:52 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En Guadeloupe, 40% des usagers ont été soumis à des coupures tournantes en 2026, notamment en raison d'un réseau défaillant marqué par 10 000 fuites par an."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1582ee61b52d364a63f39d1a",
+      "title": "Mobilisation du 19 décembre : Nuñez évoque des appels à \"tonalité insurrectionnelle\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-mobilisation-du-19-d%C3%A9cembre-un-syst%C3%A8me-de-s%C3%A9curit%C3%A9-massif-incompris-des-syndicats",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 11:42:07 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-securite-06",
+          "theme": "securite",
+          "keywords": [
+            "interieur",
+            "police"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "legitime-defense",
+          "theme": "securite",
+          "keywords": [
+            "gendarmes",
+            "policiers"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le ministre de l'Intérieur Laurent Nuñez a dévoilé jeudi le dispositif de sécurité qui sera déployé samedi 19 décembre dans l'ensemble du pays.",
+        "Quelque 70 000 policiers et gendarmes seront mobilisés et les manifestations en centre-ville interdites.",
+        "À Paris, la préfecture de police propose un rassemblement statique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "af03a7b7769bc72ce59d7b67",
+      "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 11:38:15 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "565352ca5db30df24953debe",
+      "title": "Le musée d'Oli : \"je voulais rendre hommage à mes débuts, à l'ordinaire, à la famille\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-le-mus%C3%A9e-d-oli-je-voulais-rendre-hommage-%C3%A0-mes-d%C3%A9buts-%C3%A0-l-ordinaire-%C3%A0-la-famille",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 11:34:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Grand Palais accueille \"Le Musée Imaginaire d’Oli\", conçu par l'artiste et musicien, de son vrai nom Olivio Laurentino Ordoñez, avec la complicité de Jérôme Sans.",
+        "L'idée du rappeur est avant tout de traverser les salles en explorant les états d'âme qui inspirent une œuvre.",
+        "Il faudra tout de même compter entre 17 € (tarif réduit) et 22 € pour le prix d'une entrée."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "99256a8b4d66bafb39212d72",
+      "title": "\"Cent euros pour quatre heures, c'est énorme\" : le Conseil de Paris vote de nouveaux tarifs de stationnement pour les visiteurs ce vendredi",
+      "url": "https://www.franceinfo.fr/economie/transports/cent-euros-pour-quatre-heures-c-est-enorme-le-conseil-de-paris-vote-de-nouveaux-tarifs-de-stationnement-pour-les-visiteurs-ce-vendredi_8334744.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 10:28:50 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-travail-07",
+          "theme": "travail",
+          "keywords": [
+            "adopter",
+            "quatre"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "keywords": [
+            "heures",
+            "quatre"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Se garer à Paris va-t-il bientôt devenir un luxe ?",
+        "Le Conseil de Paris doit adopter une refonte des tarifs de stationnement pour les visiteurs, ce vendredi 18 décembre.",
+        "Une hausse spectaculaire est prévue dès le mois d'avril."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d684fbf7416872d3116db2c8",
+      "title": "Audience de Le Pen devant la Cour de cassation : \"C'est une ingérence sur la vie démocratique\", dénonce le député RN Thomas Ménagé",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 09:52:36 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le porte-parole du groupe RN à l'Assemblée nationale regrette vendredi sur France Inter que l'audience de Marine Le Pen, prévue le 4 mars 2027, se tienne \"quelques jours\" avant le premier tour de la présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0b21bf6b2afc53ddff77ae29",
+      "title": "Budget, Arcom, présidentielle... Le \"8h30 franceinfo\" de Charles Alloncle",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-arcom-presidentielle-le-8h30-franceinfo-de-charles-alloncle_8313513.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 09:43:16 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Charles Alloncle, député UDR de l’Hérault, porte-parole de Marine Le Pen, est l'invité du \"8h30 franceinfo\" le 18 décembre 2026."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "edc7a2d7ed5f4692c4fc9c6a",
+      "title": "Taxe sur les indemnités de licenciement au-delà de 48 060 euros : \"Beaucoup de gens se sentent concernés, en réalité, 95% ne le sont pas\", assure David Amiel, ministre des Comptes publics",
+      "url": "https://www.franceinfo.fr/politique/taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-beaucoup-de-gens-se-sentent-concernes-en-realite-95-ne-le-sont-pas-assure-david-amiel-ministre-des-comptes-publics_8334678.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 09:07:16 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans les \"4V\" du 18 décembre, le ministre, en première ligne des débats sur le budget 2027, revient sur une mesure critiquée du texte : l'imposition des indemnités de licenciement supérieures à 48 060 euros, rétroactive pour celles perçues depuis janvier 2026."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0cdc18d82945ceb30b7b7dde",
+      "title": "VRAI OU FAUX. Accusations d'antisémitisme envers LFI : que disent les décisions de justice ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-accusations-d-antisemitisme-envers-lfi-que-disent-les-decisions-de-justice_8313528.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 08:51:10 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le parti de Jean-Luc Mélenchon est de plus en plus ciblé par des accusations d'antisémitisme.",
+        "Les décisions de justice traduisent une position d'entre deux où aucun élu LFI n'a été condamné mais il est légal de parler de leur antisémitisme présumé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b90fe2d5e924c2c79a03d49e",
+      "title": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
+      "url": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 07:03:04 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans une salle bondée, jeudi à Capesterre-Belle-Eau, le candidat insoumis a multiplié les attaques contre Marine Le Pen.",
+        "Il a présenté l'élection présidentielle de 2027 comme un affrontement entre deux visions opposées de la société."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "42bec80da2e306fbee3e7cf7",
+      "title": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
+      "url": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 07:03:04 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Dans une salle bondée, jeudi à Capesterre-Belle-Eau, le candidat insoumis a multiplié les attaques contre Marine Le Pen.",
+        "Il a présenté l'élection présidentielle de 2027 comme un affrontement entre deux visions opposées de la société."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4727e22e86896509ada04b98",
+      "title": "A quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 05:49:28 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le candidat Nouvelle Energie propose de mettre fin à ces administrations chargées de déployer la politique de santé dans les territoires pour transférer leurs missions aux préfets et aux élus locaux."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
