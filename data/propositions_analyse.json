@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:53:47.897099+00:00",
-  "total": 2196,
+  "generatedAt": "2026-12-19T13:15:07.566029+00:00",
+  "total": 2225,
   "statistiques": {
     "a_examiner_en_priorite": 68,
-    "a_qualifier": 859,
-    "signal_non_qualifie": 1269
+    "a_qualifier": 868,
+    "signal_non_qualifie": 1289
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -18775,6 +18775,23 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "a9d953fa454effcdd210913e",
+      "title": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
+      "url": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+      "sourcePublishedAt": "Thu, 17 Dec 2026 23:27:46 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Fin de partie favorable pour le Premier ministre Sébastien Lecornu, qui a fait adopter vendredi de façon définitive les budgets de l'État et de la Sécurité sociale pour 2027.",
+        "Pour cela, il a pu compter sur la décision du RN de ne pas voter les motions de censure déposées par la gauche, à la suite de son usage répété de l'article 49.3."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "644978fd902c1531274e95ed",
       "title": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
       "url": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -28246,6 +28263,139 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "a7f35e935fd1cd241db27429",
+      "title": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 19 Dec 2026 09:36:04 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, candidat à l'élection présidentielle de 2027, était l'invitée politique de franceinfo ce samedi 19 décembre 2026 à 7h40.",
+        "Interrogée sur les ambitions présidentielles de David Lisnard, elle a vivement critiqué ses propositions et dénoncé un positionnement qu'elle juge \"extrêmement ambigu\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7d5960d326a2b3ae93698339",
+      "title": "VIDÉO. Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+      "url": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 19 Dec 2026 09:27:42 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le ministre de l'Economie qualifie le budget adopté \"d'ambitieux\" et \"équilibré\", et affirme que \"tout le monde contribue à l'effort\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6d916a90db191b04780d9663",
+      "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 19 Dec 2026 09:00:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'essentiel de ses revenus provient de ses indemnités présidentielles."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a2c65cea1164703eb031d2da",
+      "title": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 19 Dec 2026 08:39:55 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Près de 2 000 participants étaient réunis vendredi soir, autour de longues tablées.",
+        "Certains, déjà familiers des banquets du Canon français, retrouvent dans ce rendez-vous l'occasion de célébrer les traditions françaises."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "10f531023ba43e8d933dc1aa",
+      "title": "Comment les candidats à l'Élysée espèrent profiter des fêtes de Noël pour convaincre des électeurs",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/comment-les-candidats-a-l-elysee-esperent-profiter-des-fetes-de-noel-pour-convaincre-des-electeurs_8315559.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 19 Dec 2026 08:02:41 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les fêtes approchent, l'occasion de se retrouver en famille et peut-être de parler politique pendant les longues heures passées à table.",
+        "Les candidats misent sur \"la théorie de la dinde\" selon laquelle les votes à la présidentielle pourraient se cristalliser à Noël.",
+        "Beaucoup proposent des jeux"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "229e0dfb29b7aa3989a82b0e",
+      "title": "En direct : la France face à de nouvelles manifestations et la crainte d'un nouveau 17 octobre",
+      "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+      "sourcePublishedAt": "Sat, 19 Dec 2026 06:57:53 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-securite-02",
+          "theme": "securite",
+          "keywords": [
+            "forces",
+            "ordre"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Les manifestations débutent partout en France samedi en début d'après midi dans un climat d'extrême vigilance pour les forces de l'ordre.",
+        "Quelques rassemblements spontanés, rapidement dispersés, ont eut lieu à Paris et Marseille.",
+        "Dans la capitale, les Gilets jaunes et la CGT ont fait savoir qu'elles \"n'appelaient pas\" a rejoindre le rassemblement statique Cours de Vincennes, le seul autorisé par la préfecture de police de Paris."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c3e918e2bfc8c266e925a900",
+      "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
+      "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 19 Dec 2026 00:04:54 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les budgets de l'Etat et de la Sécurité sociale pour 2027, adoptés vendredi soir, comportent près de 60 milliards d'euros d'économies pour ramener le déficit à 5% en 2027."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "9a925b8fa9906423a4e7d25f",
       "title": "Acte V du mouvement social : des revendications variées, une affluence en baisse",
       "url": "https://www.france24.com/fr/france/20261114-acte-v-du-mouvement-social-des-revendications-vari%C3%A9es-une-affluence-en-baisse",
@@ -36922,6 +37072,75 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "0b5a1c0b6c795cc94bf27091",
+      "title": "Adaptation et modernisation des dispositions du CGCT en Polynésie française - rapport n° 276",
+      "url": "http://www.senat.fr/rap/l26-276/l26-276.html",
+      "sourcePublishedAt": "Fri,18 Dec 2026 17:48:32 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Rapport n° 276 de Mme Agnès CANAYER, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi ratifiant l'ordonnance n° 2026-438 du 3 juin 2026 portant adaptation et modernisation des dispositions du code général des collectivités territoriales applicables en Polynésie française (16 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e15e1dc2ec3819ab4aa4ea8f",
+      "title": "Révision post-2030 du marché carbone européen : Les propositions de règlements et de directive relatives à la révision du marché carbone - rapport d'information n° 265",
+      "url": "http://www.senat.fr/notice-rapport/2026/r26-265-notice.html",
+      "sourcePublishedAt": "Fri,18 Dec 2026 15:55:24 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-europe-02",
+          "theme": "europe",
+          "keywords": [
+            "conseil",
+            "europeennes"
+          ],
+          "keywordCount": 2
+        },
+        {
+          "questionId": "primaute-ue",
+          "theme": "europe",
+          "keywords": [
+            "europeen",
+            "europeennes"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Rapport d'information n° 265 de Mme Brigitte DEVÉSA et M.",
+        "Michaël WEBER, fait au nom de la commission des affaires européennes, sur la proposition de résolution sur la proposition de directive du Parlement européen et du Conseil modifiant les directives 2003/87/CE, 2003/87/CE, la décision (UE) 2015/1814 et les règlements (UE) 2015/757 et (UE) 2023/1805 : Les propositions de règlements et de directive relatives à la révision du marché carbone (10 décembre 2026)"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e135e5e6025dc4e9756b9340",
+      "title": "Étourdissement réversible et non létal avant l'abattage rituel des animaux - texte N° 285",
+      "url": "http://www.senat.fr/leg/ppl26-285.html",
+      "sourcePublishedAt": "Fri,18 Dec 2026 15:06:34 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Proposition de loi visant à imposer systématiquement l'étourdissement réversible et non létal avant l'abattage rituel des animaux : texte N° 285 de M.",
+        "Vincent LOUAULT et plusieurs de ses collègues, déposé au Sénat le 16 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "13516f8fa122f6e6daf303f9",
       "title": "Urgence : sauver la présence postale dans les territoires !",
       "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/18-12-2026/urgence-sauver-la-presence-postale-dans-les-territoires-1.html",
@@ -41147,6 +41366,344 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Le candidat de Renaissance à la présidentielle était l'invité de l'émission politique de France 2 jeudi soir."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "53549cdb1763d239b3141c98",
+      "title": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
+      "url": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 23:27:44 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le collégien a raconté avoir obtenu un rendez-vous à l'Elysée le 22 décembre après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées.",
+        "Il a affirmé que le président lui avait proposé un stage dans les cuisines du palais."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "16e4061caebd7e344c2e45db",
+      "title": "Le Rassemblement national déclenche une deuxième polémique après une chanson de Noël d'Aldebert diffusée dans une école en Sarthe",
+      "url": "https://www.franceinfo.fr/decouverte/noel/le-rassemblement-national-declenche-une-deuxieme-polemique-apres-une-chanson-de-noel-d-aldebert-diffusee-dans-une-ecole-en-sarthe_8335788.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 21:42:43 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Ce sont les paroles de la musique qui posent problème à Romain Lemoigne, maire RN de La Flèche.",
+        "Il a écrit au ministre de l'Éducation nationale pour \"faire la lumière sur les circonstances dans lesquelles cette chanson aurait été diffusée aux élèves\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9d09ba56f673cdcc746ea4e4",
+      "title": "REPLAY. \"Sébastien Lecornu, moine-soldat ou tonton flingueur ?\" : regardez le documentaire de franceinfo consacré à la stratégie de communication du Premier ministre",
+      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/direct-sebastien-lecornu-moine-soldat-ou-tonton-flingueur-regardez-le-documentaire-de-franceinfo-consacre-a-la-strategie-de-communication-du-premier-ministre_8333634.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 21:14:40 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Un documentaire de Franceinfo canal 16, diffusé ce vendredi à 20h30, dresse le portrait d'un Premier ministre discret, mais déterminé."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c492af4d0598886a59912cc2",
+      "title": "\"David Lisnard veut sauver la Sécurité sociale\", défend Vincent Delahaye, sénateur UDI de l’Essonne",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-veut-sauver-la-securite-sociale-defend-vincent-delahaye-senateur-udi-de-l-essonne_8335725.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 21:10:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Vincent Delahaye, sénateur UDI de l’Essonne et soutien de David Lisnard, et Marc Ferracci, député EPR des Français établis hors de France et ancien ministre de l’Industrie, étaient les invités du Duel de franceinfo, vendredi 18 décembre.",
+        "Ils sont notamment revenus sur le projet de réforme de la Sécurité sociale défendu par le candidat à l’élection présidentielle de 2027."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4a8b8eec4221b6305cd09f48",
+      "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
+      "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 20:32:07 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le recours des organisateurs contre l’interdiction du parcours République-Nation, prévu samedi 19 décembre dans le cadre de la mobilisation contre la vie chère a été rejeté.",
+        "La préfecture a proposé un rassemblement statique au cours de Vincennes, une alternative vivement contestée par les Gilets jaunes qui dénoncent \"une nasse étatique\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8f388d6d361fddf76159a6c0",
+      "title": "Elle supprime le bac si elle est présidente",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 18:00:04 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Cette candidate propose de supprimer le #bac.",
+        "Natacha Polony aimerait le remplacer par des certifications sur toute la scolarité.",
+        "Mais est-ce que c’est possible ?"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "08406f3641ae9f3525053863",
+      "title": "Hôpitaux publics : le Sénat vote la gratuité des parkings, mais pas pour tous les usagers",
+      "url": "https://www.franceinfo.fr/sante/hopitaux-publics-le-senat-vote-la-gratuite-des-parkings-mais-pas-pour-tous-les-usagers_8335149.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 17:46:59 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le Sénat a adopté jeudi une proposition de loi visant à rendre gratuits les parkings des hôpitaux publics pour certains patients et leurs accompagnants.",
+        "Les sénateurs ont toutefois écarté la gratuité de deux heures pour les visiteurs, privilégiant un plafonnement des tarifs."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "cb6897c075f713878e42dd8e",
+      "title": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation dans l'affaire des assistants d'eurodéputés du FN",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 17:20:46 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La candidate du RN à la présidentielle a fait savoir vendredi que ses avocats allaient demander à la plus haute juridiction de l'ordre judiciaire de clarifier \"les conséquences\" d'une éventuelle cassation de sa condamnation en appel."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "017e287ce439d399b0878d04",
+      "title": "Des faux portraits des suspects du meurtre de Valentin Rey relayés en masse par l’extrême droite",
+      "url": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 17:16:04 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "reseaux-15-ans",
+          "theme": "societe",
+          "keywords": [
+            "reseaux",
+            "sociaux"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Depuis le 12 décembre, un visuel généré par l’intelligence artificielle censé représenter les visages et indiquer les noms des deux suspects du meurtre de Valentin Rey à Nîmes, une semaine plus tôt, circule sur les réseaux sociaux et des sites d’extrême droite.",
+        "Mais hormis les prénoms, aucun élément n'est factuel."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a2e7a1310fa56454031157d0",
+      "title": "France : dans l'attente de l'adoption définitive du budget de l'État",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 16:49:25 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À l'heure de l'adoption définitive du budget 2027, attendue vendredi 18 décembre dans la soirée, les députés examineront à partir de 16 h 00 quatre ultimes motions de censure, déposées par les socialistes d'un côté, les Insoumis, Les Écologistes et les communistes de l'autre.",
+        "Leur rejet, attendu en soirée, mettra un terme à un marathon parlementaire marqué par sept recours au 49.3 en moins de deux semaines.",
+        "Les explications de Thierry Amouroux, porte-parole du syndicat infirmier SNPI."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e599b7f003c22e6e0292a051",
+      "title": "Présidentielle 2027 : Marine Le Pen fixée avant le scrutin, Cazeneuve rejoint Glucksmann, le récap hebdo",
+      "url": "https://www.france24.com/fr/france/20261218-france-presidentielle-2027-marine-le-pen-fixee-avant-scrutin-cazeneuve-rejoint-glucksmann-recap-hebdo",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 16:45:30 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "gabriel-attal",
+        "marine-tondelier",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le pourvoi en cassation de Marine Le Pen sera bien étudié avant le premier tour de l'élection présidentielle de 2027, après le rejet de la question prioritaire de constitutionnalité déposée par la candidate d'extrême droite.",
+        "Au menu également cette semaine : le phénomène David Lisnard, Marine Tondelier qui participe à son premier meeting commun avec La France insoumise, Gabriel Attal qui souhaite relancer sa candidature, et le risque d'ingérences étrangères dans la campagne."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "da98e1861f377ed6bb8a969b",
+      "title": "Journée internationale pour la dignité des personnes migrantes : \"Si on s'arrête, tout s'arrête\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-journ%C3%A9e-internationale-pour-la-dignit%C3%A9-des-personnes-migrantes-si-on-s-arr%C3%AAte-tout-s-arr%C3%AAte",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 16:45:26 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-immigration-07",
+          "theme": "immigration",
+          "keywords": [
+            "immigration",
+            "personnes"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "En cette Journée internationale des migrants, plusieurs organisations et collectifs appelaient vendredi 18 décembre à manifester, dimanche, dans une cinquantaine de villes de France.",
+        "À Paris, ils étaient des milliers réunis porte de la Chapelle pour une marche des solidarités avec les migrants et pour protester contre le nouveau projet de loi immigration porté par le gouvernement.",
+        "Les précisions de Rachel Keke, ancienne députée française."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0ea5e484b3f1ab68d82cfeab",
+      "title": "France : le moment du vote final sur le budget, après sept recours à l'article 49.3",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-france-le-moment-du-vote-final-sur-le-budget-apr%C3%A8s-sept-recours-%C3%A0-l-article-49-3",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 16:38:13 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Sébastien Lecornu s'apprête à sortir vendredi du tunnel budgétaire avec l'adoption définitive des budgets de l'État et de la Sécurité sociale pour 2027, à la faveur de la non-censure du Rassemblement national, mais au prix de tensions avec la droite sénatoriale.",
+        "Le Premier ministre de France a défendu vendredi 18 décembre au matin sur X ses prévisions économiques, notamment sa cible de déficit public à 5 % du PIB en 2027.",
+        "Les précisions de James André, grand reporter à France 24."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f76a7eae5b0a87ab696805a6",
+      "title": "La saison des croisières s'annonce prometteuse aux Antilles",
+      "url": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261218-la-saison-des-croisi%C3%A8res-s-annonce-prometteuse-aux-antilles",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 16:34:11 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En Martinique, la saison des croisières s'annonce prometteuse.",
+        "Des paquebots de plus en plus grands accostent à Fort-de-France.",
+        "Mais leur impact environnemental inquiète."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "b6a374d6319b6894089db69f",
+      "title": "Liquidation judiciaire du BHV : \"un immense gâchis\", déplore la direction du magasin",
+      "url": "https://www.france24.com/fr/france/20261218-liquidation-judiciaire-du-bhv-un-immense-g%C3%A2chis-d%C3%A9plore-la-direction-du-magasin",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 16:21:53 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le BHV se dirige vers une liquidation judiciaire, à défaut d'un accord entre les derniers repreneurs potentiels et le propriétaire des murs.",
+        "Malgré un projet de relance, l’enseigne historique parisienne, fragilisée par des difficultés financières et des impayés, risque de laisser plusieurs centaines de salariés sur le tapis."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "ce0ef1410ad3ec81caddad56",
+      "title": "Détournement de fonds publics : 15 mois de prison avec sursis et trois ans de peine d'inéligibilité requis contre l'ancien maire de Toulon, Hubert Falco",
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/detournement-de-fonds-publics-15-mois-de-prison-avec-sursis-et-trois-ans-de-peine-d-ineligibilite-requis-contre-l-ancien-maire-de-toulon-hubert-falco_8335212.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 15:50:13 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Il comparaît vendredi devant le tribunal correctionnel de Toulon pour \"prise illégale d'intérêts\" et \"détournement de fonds publics\" aux côtés de son beau-fils et de la compagne de celui-ci."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4b4da7ff7b39ad37a7582044",
+      "title": "\"Ne pas censurer le gouvernement nous permet de revoir le budget une fois élus\", justifie Charles Alloncle",
+      "url": "https://www.franceinfo.fr/politique/ne-pas-censurer-le-gouvernement-nous-permet-de-revoir-le-budget-une-fois-elus-justifie-charles-alloncle_8335260.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 15:42:51 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Il n'y a eu aucun pacte\" entre le gouvernement et le groupe RN-UDR à l'assemblée, affirme Charles Alloncle alors que le budget doit être adopté ce vendredi.",
+        "Les députés d'extrême droite n'ont voté aucune des motions de censure déposées par la gauche, mais souhaitent faire adopter un budget rectificatif s'ils gagnent la présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6f0a0d4fe529e138e8110230",
+      "title": "Hamza la Douane à l'Elysée ?",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/hamza-la-douane-a-l-elysee_8335191.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 18 Dec 2026 15:09:40 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Vous voulez un stage ?",
+        "Suffit de croiser Emmanuel Macron dans la rue.",
+        "Hamza la douane, connu pour avoir arrosé les passants cet été pourrait bien avoir un stage à l’Élysée..."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",

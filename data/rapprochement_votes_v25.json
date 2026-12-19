@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-18T13:54:22+00:00",
+  "generatedAt": "2026-12-19T13:15:34+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "c9a4e1f296e838d795b45c018015d23d7d1bd4e5819601fa13826df22ae5e5ca",
+  "votesArchiveSha256": "517ba1ea455139ebcb8672a833a886c41664dad2bf42ce21f58a08154b163bf9",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -855,13 +855,41 @@
         "PA842271"
       ],
       "decompte": {
-        "pour": 114,
+        "pour": 118,
         "contre": 78,
         "abstention": 14,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-18",
+          "numero": "10506",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-18",
+          "numero": "10505",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-18",
+          "numero": "10504",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
+        {
+          "date": "2026-12-18",
+          "numero": "10503",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 114 députés.",
+          "vote": "pour",
+          "acteurRef": "PA842271"
+        },
         {
           "date": "2026-12-16",
           "numero": "10464",
@@ -7227,13 +7255,34 @@
         "PA609332"
       ],
       "decompte": {
-        "pour": 44,
+        "pour": 47,
         "contre": 27,
         "abstention": 5,
         "non-votant": 0,
         "conflit": 0
       },
       "scrutins": [
+        {
+          "date": "2026-12-18",
+          "numero": "10506",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
+        {
+          "date": "2026-12-18",
+          "numero": "10505",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
+        {
+          "date": "2026-12-18",
+          "numero": "10504",
+          "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+          "vote": "pour",
+          "acteurRef": "PA609332"
+        },
         {
           "date": "2026-12-16",
           "numero": "10502",
@@ -7783,5 +7832,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "af516c751f45179da5aa8b4bc015a75dfb951ad135e64ac4a73dd2c5533e218c"
+  "actorsArchiveSha256": "2d48678ea440bfd8009e5de09cbb25157892ecb8839bd8d0452c14972fa33ca2"
 }
