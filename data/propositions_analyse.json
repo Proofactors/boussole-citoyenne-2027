@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T13:21:20.999578+00:00",
-  "total": 2238,
+  "generatedAt": "2026-12-21T16:53:42.973754+00:00",
+  "total": 2262,
   "statistiques": {
     "a_examiner_en_priorite": 68,
-    "a_qualifier": 873,
-    "signal_non_qualifie": 1297
+    "a_qualifier": 880,
+    "signal_non_qualifie": 1314
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -23906,6 +23906,23 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "de195a4ba3ee4a4c70719ba7",
+      "title": "Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+      "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+      "sourcePublishedAt": "Sun, 20 Dec 2026 13:27:12 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste, a indiqué dimanche le Pnat.",
+        "Suspectés d'avoir préparé des actions violentes visant notamment des médias et des personnalités politiques, dont La France insoumise, ils appartiendraient à la mouvance du \"nihilisme violent\", selon Laurent Nuñez."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "ec4c726d1fd1952cb1e0fd30",
       "title": "TÉMOIGNAGES. \"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
       "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -32977,6 +32994,424 @@
       "extraitsRSS": [
         "Ce sommet dédié aux entreprises françaises se tient dans un contexte économique empreint d'incertitudes.",
         "Il sera aussi la dernière occasion pour Emmanuel Macron de vanter son bilan en matière de réindustrialisation, de croissance et d'emploi."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "9ffd922c81e7a8fc46eaff2d",
+      "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 17:44:09 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI.",
+        "Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant antinarcotrafic."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "6755ef62634f1b3032c73498",
+      "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 17:44:09 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI.",
+        "Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant antinarcotrafic."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3ab89a5bcf02c5a2161e2a21",
+      "title": "Les Casques bleus français se préparent à quitter le sud du Liban",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 17:00:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Emmanuel Macron se rend une dernière fois aux côtés des Casques Bleus au Liban, ce lundi 21 décembre, pour célébrer les fêtes de fin d'année.",
+        "Environ 700 militaires français sont déployés dans le sud du pays et seront amenés à se retirer prochainement."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "75a2b542fb5be675522273e2",
+      "title": "DIRECT. Emmanuel Macron visite la base militaire de Deir Kifa, au Liban, pour fêter Noël avec les Casques bleus français de la Finul",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 16:07:13 +0000",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0fc596561af98c0f7c662f70",
+      "title": "Allemagne : en Saxe-Anhalt, l’AfD veut soutenir un art \"patriote\"",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-en-saxe-anhalt-l-afd-veut-soutenir-un-art-patriote_8338709.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 16:00:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "🇩🇪En Saxe-Anhalt, ce Land d’Allemagne de l'Est désormais dirigé par l'extrême-droite, l'AfD entend faire signer aux institutions culturelles un engagement à produire des œuvres qui renforcent l'identité nationale allemande.",
+        "À défaut, elles seront privées des subventions publiques de la région.",
+        "Une mesure contre laquelle se mobilisent les acteurs culturels, qui dénoncent une mesure anticonstitutionnelle et une attaque contre la liberté de création."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "916af8857cc23b9fb2d396c5",
+      "title": "Présidentielle 2027 : le point sur les sondages à quatre mois du premier tour des élections",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-pr%C3%A9sidentielle-2027-le-point-sur-les-sondages-%C3%A0-quatre-mois-du-premier-tour-des-%C3%A9lections",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 15:49:20 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À quatre mois du premier tour de l'élection présidentielle, Flore Simon, journaliste politique, fait le point sur les sondages."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1cb24477aa1b91b9af933bd6",
+      "title": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-que-sait-on-du-projet-d-attentat-d%C3%A9jou%C3%A9-et-des-deux-adolescents-mis-en-examen",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 15:45:44 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La France insoumise a déploré lundi 21 septembre ne pas avoir été prévenue d'un projet d'attentat contre son siège et accusé le ministre de l'Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1d85c131899d10215f5b7ee7",
+      "title": "VIDEO. Projet d'attaque terroriste déjoué visant notamment LFI : le passage à l'acte n'était pas \"imminent\" mais \"était envisageable à relativement court terme\", dit le procureur national antiterroriste",
+      "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 14:34:23 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Olivier Christen précise sur franceinfo lundi que le projet d'attaque terroriste déjoué visant LFI, et des personnalités d'autres bords politiques, était envisageable à court terme, avec des \"éléments de préparation qui pouvaient laisser penser\" à un \"passage à l'acte\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "60c4f5fdc9b3fac08985460e",
+      "title": "France : Deux adolescents écroués pour un projet \"terroriste\" visant notamment le siège de LFI",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-deux-adolescents-%C3%A9crou%C3%A9s-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 14:02:45 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Ils sont soupçonnés d'avoir visé le siège parisien de La France insoumise, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste.",
+        "L'enquête préliminaire a été ouverte par le Parquet national antiterroriste (Pnat) le 17 septembre, et les deux hommes interpellés, puis placés en garde à vue par la Direction générale de la sécurité intérieure (DGSI) le 18 novembre, avant leur mise en examen."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "549ff18763915137bb5fd718",
+      "title": "Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ?",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 13:43:08 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le président de la République est attendu lundi pour célébrer les fêtes de fin d'année auprès des Casques bleus français déployés dans le sud du Liban, près de la frontière avec Israël, alors qu'ils préparent leur départ et que le contexte libanais est tendu."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e714b8790104475e088a32a9",
+      "title": "\"David Lisnard, c’est bizarre qu’il ait pas été élu Miss France\" s'interroge Julien Odoul",
+      "url": "https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 12:32:52 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le RN, par la voix de son porte-parole Julien Odoul dénonce le double-jeu de David Lisnard.",
+        "Qui, selon lui, pour être élu, ne pourra pas se passer des voix macronistes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a2eaecb57a67dea80c3a6241",
+      "title": "Prix de l'énergie : \"Je pense qu'on a atteint le pic, mais le gouvernement doit regarder comment faire baisser la facture des Français\", estime Thierry Bros, spécialiste des questions énergétiques",
+      "url": "https://www.franceinfo.fr/environnement/energie/prix-de-l-energie-je-pense-qu-on-a-atteint-le-pic-mais-le-gouvernement-doit-regarder-comment-faire-baisser-la-facture-des-francais-estime-thierry-bros-specialiste-des-questions-energetiques_8338475.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 12:16:20 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "tva-energie",
+          "theme": "travail",
+          "keywords": [
+            "baisser",
+            "energie"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Alors que Sébastien Lecornu réunit ses ministres à Matignon ce lundi 21 décembre pour discuter des perspectives énergétiques pour l'hiver 2026-2027, Thierry Bros, professeur à Sciences Po Paris, apporte son éclairage sur les enjeux de ce rendez-vous.",
+        "\"En France, l'énergie est la mère de toutes les souverainetés, mais c'est aussi essentiel pour être réélu\", souligne-t-il."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "318fa52a3f2dfb630068c3d9",
+      "title": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 11:57:27 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Après le rejet de ses questions prioritaires de constitutionnalité la semaine dernière, la candidate du RN veut maintenant que la Cour de cassation dévoile son jeu."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "50f9136d7e5e43033c75bc5f",
+      "title": "Un attentat déjoué, des politiques visés",
+      "url": "https://www.franceinfo.fr/politique/un-attentat-dejoue-des-politiques-vises_8338353.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 11:00:01 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Que sait-on du projet d'attentat de 2 jeunes hommes qui visaient des politiques et des médias ?",
+        "Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour \"association de malfaiteurs terroriste criminelle\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "297d90d6257b153a0e64b2ec",
+      "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 10:49:48 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent.",
+        "Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extrémiste qui recrute des jeunes en ligne et prône l'ultraviolence."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "81f4e43d54bf1f145d338351",
+      "title": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul",
+      "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 10:42:46 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Selon le député du parti d'extrême droite, invité sur franceinfo lundi, la France insoumise \"fait de la violence son carburant\", alors que le parti de Jean-Luc Mélenchon a été la cible d'un projet d'attaque terroriste."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "020e8a29da2f78c2063003e6",
+      "title": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 10:22:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Interrogée ce lundi 21 décembre sur les révélations concernant un attentat déjoué contre des cibles politiques, dont le siège de LFI, la ministre déléguée auprès du ministre de l'Europe et des Affaires étrangères déplore \"un climat délétère\", et une \"violence verbale qui va inéluctablement à des formes de violence physique.\""
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "643de4d95535767ffe1bca24",
+      "title": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 10:13:24 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Julien Odoul, député RN de l'Yonne, porte-parole du RN, est l'invité du \"8h30 franceinfo\", le 21 décembre 2026."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2909fa85f241f23473d1273e",
+      "title": "Deux jeunes mis en examen pour un projet d'attentat visant notamment des personnalités de LFI",
+      "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 09:39:34 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "service-national",
+          "theme": "europe",
+          "keywords": [
+            "jeunes",
+            "national"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Deux adolescents ont été mis en examen en novembre, soupçonnés d'avoir élaboré un projet d’attaque terroriste visant notamment LFI, Leur passage à l'acte n'était \"pas imminent\" mais \"était envisageable à relativement court terme\", assure Olivier Christen, procureur national antiterroriste, sur franceinfo lundi 21 décembre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1d2d60381e9612b7e8e51cb5",
+      "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 09:19:48 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la guerre."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "19ff0057893085e0e85f5eb8",
+      "title": "Projet d'attentat contre des cibles politiques : \"Je demande l'accès au dossier judiciaire\", réagit l'eurodéputée LFI Manon Aubry",
+      "url": "https://www.franceinfo.fr/politique/projet-d-attentat-contre-des-cibles-politiques-je-demande-l-acces-au-dossier-judiciaire-reagit-l-eurodeputee-lfi-manon-aubry_8338278.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 09:08:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-immigration-02",
+          "theme": "immigration",
+          "keywords": [
+            "acces",
+            "demande"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Invitée des \"4 Vérités\" ce lundi 21 décembre, Manon Aubry souhaite accéder aux informations du dossier sur le projet d'attentat déjoué de deux adolescents, qui comptaient viser des cibles politiques, dont le siège de La France insoumise.",
+        "Il faut \"que nous puissions prendre connaissance des menaces qui pèsent à notre encontre\", souligne-t-elle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "16ddc10832c79d4a4e0799e8",
+      "title": "EDITO. Le nouveau coup de pression de Marine Le Pen sur la justice",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 09:02:48 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Après le rejet de ses questions prioritaires de constitutionnalité la semaine dernière, la candidate du RN veut maintenant que la Cour de cassation dévoile son jeu."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bb10bc55ca2f44c1eb1443c1",
+      "title": "Projet d'attaque terroriste déjoué visant notamment LFI : \"Il y a eu un manque dans cette affaire\", estime l'insoumis Eric Coquerel",
+      "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-il-y-a-eu-un-manque-dans-cette-affaire-estime-l-insoumis-eric-coquerel_8338251.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 21 Dec 2026 08:17:31 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le député insoumis dit sur France Inter lundi \"avoir été prévenu par la presse\", du projet d'attaque terroriste déjoué ayant notamment visé la France insoumise."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
