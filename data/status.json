@@ -1,20 +1,7 @@
 {
-  "lastScan": "2026-12-21T16:53:39.239294+00:00",
-  "newArticles": 24,
-  "pendingReview": 2262,
-  "errors": [
-    {
-      "feed": "senat-textes",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "feed": "senat-presse",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "feed": "senat-rapports",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    }
-  ],
+  "lastScan": "2026-12-22T14:59:51.970626+00:00",
+  "newArticles": 27,
+  "pendingReview": 2289,
+  "errors": [],
   "warning": "La collecte ne modifie pas les positions politiques."
 }
