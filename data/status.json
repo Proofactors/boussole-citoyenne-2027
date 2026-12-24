@@ -1,12 +1,7 @@
 {
-  "lastScan": "2026-12-23T14:54:04.611397+00:00",
-  "newArticles": 28,
-  "pendingReview": 2317,
-  "errors": [
-    {
-      "feed": "france24-france",
-      "error": "HTTP Error 403: Forbidden"
-    }
-  ],
+  "lastScan": "2026-12-24T14:51:28.270974+00:00",
+  "newArticles": 31,
+  "pendingReview": 2348,
+  "errors": [],
   "warning": "La collecte ne modifie pas les positions politiques."
 }

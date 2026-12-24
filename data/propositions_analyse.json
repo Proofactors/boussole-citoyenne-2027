@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:54:10.158740+00:00",
-  "total": 2317,
+  "generatedAt": "2026-12-24T14:51:31.539657+00:00",
+  "total": 2348,
   "statistiques": {
     "a_examiner_en_priorite": 68,
-    "a_qualifier": 906,
-    "signal_non_qualifie": 1343
+    "a_qualifier": 914,
+    "signal_non_qualifie": 1366
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -3687,6 +3687,221 @@
       "extraitsRSS": [
         "Les candidats à l'élection présidentielle se bousculent au Salon des maires, à Paris.",
         "L'événement est un passage obligé pour tous les prétendants à l'Elysée en quête de parrainages, même si ce n'est pas forcément le lieu idéal pour trouver une oreille attentive."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bdbb12350f21bb7272c57925",
+      "title": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
+      "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 21:03:18 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les dates de l'élection présidentielle 2027 vont être finalement avancées aux 11 et 25 avril.",
+        "Une option choisie par le président de la République Emmanuel Macron, après avoir demandé au ministre de l'Intérieur Laurent Nunez de recevoir er les formations politiques pour discuter du calendrier de l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "e55a48803f4dbeb514c32c91",
+      "title": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 20:31:33 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les dates de l'élection présidentielle 2 027 viennent d'être avancées d'une semaine par Emmanuel Macron, ce mercredi 23 décembre.",
+        "Le scrutin aura lieu les 11 et 25 avril prochains, comme le demandaient plusieurs candidats qui souhaitaient éviter un second tour au lendemain des manifestations du 1er-Mai."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c6d3f39013562069212cf22f",
+      "title": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
+      "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 17:47:46 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "gabriel-attal"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de \"très mauvais\" : indemnités de licenciement taxées, contrats photovoltaïques stoppés, retraites indexées.",
+        "Cette dernière mesure prouvant que le gouvernement a cédé au Rassemblement national.",
+        "Elle a co-participé au programme du candidat Gabriel Attal."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4048bc64b88010584ef143b0",
+      "title": "La Russie consacre 7 milliards d’euros pour des opérations de propagande et de désinformation",
+      "url": "https://www.franceinfo.fr/monde/russie/la-russie-consacre-7-milliards-d-euros-pour-des-operations-de-propagande-et-de-desinformation_8341805.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 17:35:55 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La Russie a dépensé environ 7 milliards d’euros en 2026 pour des opérations de propagande et de désinformation, selon un rapport du Centre européen d’excellence pour la lutte contre les menaces hybrides."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "197aed0d497f160789c07473",
+      "title": "Serez-vous en vacances au moment du premier et du second tour de l'élection présidentielle, avancés d'une semaine ?",
+      "url": "https://www.franceinfo.fr/elections/serez-vous-en-vacances-au-moment-du-premier-et-du-second-tour-de-l-election-presidentielle-avances-d-une-semaine_8341673.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 17:35:28 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les dates des 11 et 25 avril ont finalement été choisies par l'Elysée à l'issue de consultations politiques, au lieu des 18 avril et 2 mai."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bd10481b00fafa5a5c162b65",
+      "title": "Polynésie : les habitants du nord des Tuamotu confinés face à la dépression Zita",
+      "url": "https://www.france24.com/fr/france/20261223-polyn%C3%A9sie-les-habitants-du-nord-des-tuamotu-confin%C3%A9s-face-%C3%A0-la-d%C3%A9pression-zita",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 16:33:46 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-travail-07",
+          "theme": "travail",
+          "keywords": [
+            "doivent",
+            "quatre"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "\"Le vent est fort\" et \"l'eau peut venir sur l'atoll\" : les habitants de Mataiva, au nord des Tuamotu, doivent rester confinés dans la nuit de mercredi à jeudi face à la dépression tropicale forte Zita, alors que quatre îles de l'archipel sont en vigilance rouge."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c722f93d16730715ccd8675e",
+      "title": "Election présidentielle 2027 : les dates avancées par l'Élysée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 16:24:36 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé l'Elysée.",
+        "Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
+        "Pour en parler, Jean Garrigues, historien, était l'invité de FRANCE 24."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "82526c22c4a28584ab86a349",
+      "title": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 16:17:57 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La présidentielle pourrait vous donner des idées de cadeaux : mugs, tee-shirts, peluches… Tous les candidats ont leurs produits fétiches.",
+        "Toutefois, le made in France n'est pas toujours d'actualité."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "d85672b66b5ebee39423d0f0",
+      "title": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
+      "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 16:10:13 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "A l'exception de Jean-Luc Mélenchon, les candidats à la présidentielle plaidaient pour un changement des dates afin d'éviter que le second tour n'intervienne au lendemain du 1er-Mai et des manifestations.",
+        "Après plusieurs semaines de tergiversations, l'exécutif a finalement fait droit à leur demande."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "83f1a6e126b9568f56b16d86",
+      "title": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
+      "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 16:10:13 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "A l'exception de Jean-Luc Mélenchon, les candidats à la présidentielle plaidaient pour un changement des dates afin d'éviter que le second tour n'intervienne au lendemain du 1er-Mai et des manifestations.",
+        "Après plusieurs semaines de tergiversations, l'exécutif a finalement fait droit à leur demande."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "83d438a8971c70cf13b49c1b",
+      "title": "Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour au 25 avril",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 16:00:14 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'Elysée a annoncé mercredi 23 décembre que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
+        "Pour en parler Bruno Cautres, enseignant à Sciences Po, était l'invité de FRANCE 24."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "16085eb815534786c21cefd9",
+      "title": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
+      "url": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+      "sourcePublishedAt": "Wed, 23 Dec 2026 15:07:33 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'Élysée a annoncé mercredi que le premier tour de l'élection présidentielle se tiendra finalement le 11 avril et le second tour le 25 avril, une semaine avant les dates initialement prévues.",
+        "Les ​dates ‌des 18 avril et 2 mai étaient contestées par plusieurs responsables politiques, notamment ‌en raison de la tenue ⁠du second tour au lendemain des traditionnelles manifestations du 1er-Mai."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -10632,6 +10847,22 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "62f5f6f7379a2ed4ca4b12a5",
+      "title": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+      "url": "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
+      "sourcePublishedAt": "Tue, 22 Dec 2026 19:21:50 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Ce n'est pas une augmentation, c'est une crise\", a résumé mardi le chef de l'Office anti-stupéfiants (Ofast) Dimitri Zoulas : les saisies de stupéfiants en France en 2025 \"ont surpassé les records\" de 2024 avec notamment 84 tonnes de cocaïne importées par moins de dix réseaux de narcotrafiquants."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "d4dc424dfc47c6c84c1ff53b",
       "title": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
       "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -10643,6 +10874,24 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Le militant anti-narcotrafic marseillais a annoncé mardi 22 décembre son soutien à Raphaël Glucksmann, candidat à la présidentielle pour le PS et Place publique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "0f1f70bd70eac05eeeda3ea4",
+      "title": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
+      "sourcePublishedAt": "Tue, 22 Dec 2026 17:13:58 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Ils sont soupçonnés d'avoir visé le siège parisien de LFI, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste.",
+        "Qu'est-ce que le nihilisme violent ?",
+        "Pour en parler, Laurence Bindner, cofondatrice de JOS project, une plateforme d'analyse de la stratégie de communication des groupes extrémistes violents, était l'invité de FRANCE 24."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -10731,6 +10980,26 @@
       "questionsPotentielles": [],
       "extraitsRSS": [
         "Le candidat Horizons à l'élection présidentielle a profité de sa visite dans le vignoble alsacien pour formuler quelques propositions à l'attention du secteur."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5bb238c48d3059a2bbc8a9e5",
+      "title": "Opposé à l'accord des Écologistes avec LFI, le militant Amine Kessaci rallie Raphaël Glucksmann",
+      "url": "https://www.france24.com/fr/france/20261222-oppos%C3%A9-au-ralliement-des-%C3%A9cologistes-%C3%A0-lfi-le-militant-amine-kessaci-rallie-rapha%C3%ABl-glucksmann",
+      "sourcePublishedAt": "Tue, 22 Dec 2026 15:17:44 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann",
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Amine Kessaci, militant contre le trafic de drogue à Marseille, a annoncé mardi rejoindre la campagne de Raphaël Glucksmann lors d'un déplacement du candidat de centre-gauche dans les quartiers Nord.",
+        "Opposé à l'accord conclu par Marine Tondelier avec La France insoumise, il avait annoncé claquer la porte des Écologistes, plus tôt dans la journée."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -15880,6 +16149,32 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "7c8b961840e8ca9603e40de6",
+      "title": "Indemnités de rupture du contrat de travail et de cessation de fonctions - texte N° 289",
+      "url": "http://www.senat.fr/leg/ppl26-289.html",
+      "sourcePublishedAt": "Thu,24 Dec 2026 02:08:04 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "temps-travail",
+          "theme": "travail",
+          "keywords": [
+            "temps",
+            "travail"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Proposition de loi visant à sécuriser l'application dans le temps du régime fiscal des indemnités de rupture du contrat de travail et de cessation de fonctions : texte N° 289 de Mme Marie-Claire CARRÈRE-GÉE, déposé au Sénat le 18 décembre 2026"
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "def6d40e8694dd2c7442dcb5",
       "title": "Quatre délégations du Sénat ont désigné leurs bureaux",
       "url": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/salle-de-presse/communiques-de-presse/presse/22-10-2026/quatre-delegations-du-senat-ont-designe-leurs-bureauxhtml.html",
@@ -18650,6 +18945,270 @@
       "extraitsRSS": [
         "L'ex-figure française de l'organisation jihadiste État islamique, Émilie König, va comparaître, à partir de jeudi et pendant quatre jours, devant la cour d'assises spéciale de Paris pour association de malfaiteurs terroriste criminelle.",
         "L'ONU l'avait également placée sur sa liste des combattants les plus dangereux."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c2492f13f21fc5f049eba2c7",
+      "title": "Election présidentielle avancée d'une semaine : \"Quelle plaisanterie\", réagit Marine Tondelier",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 15:49:33 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-tondelier"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les dates de l'élection présidentielle 2027 vont être finalement avancées aux 11 et 25 avril, au lieu du 18 avril et du 2 mai."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "3c8dcee1c6a56998ad226e7b",
+      "title": "\"Ça peut créer un désaccord\" : allez-vous parler de politique au réveillon de Noël ?",
+      "url": "https://www.franceinfo.fr/politique/ca-peut-creer-un-desaccord-allez-vous-parler-de-politique-au-reveillon-de-noel_8342972.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 15:20:05 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "À quelques heures du réveillon de Noël, la politique est un sujet qui continue de diviser les familles.",
+        "Pour éviter les tensions, certains ont décidé de ne pas aborder l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a05a9f95fa89b5beb79d3f9f",
+      "title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+      "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 14:59:59 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2ba05e0b15832c9d02a927ab",
+      "title": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 14:32:03 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jean Petaux, politologue et membre du Think Tank \"Spirales Institut\" à Bordeaux, est notre invité."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "f02eee109e258f59f68f1ae1",
+      "title": "Présidentielle française avancée d'une semaine, des réactions mitigées",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 14:10:16 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L'élection présidentielle ⁠de 2027 en France ​a été avancée d'une semaine et se déroulera désormais les 11 et 25 avril, a annoncé mercredi l'Elysée ​après plusieurs semaines de controverses sur le calendrier initial."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1a74d09dfdffbb1d8129716b",
+      "title": "\"Ce serait beaucoup mieux avec 50 000 euros de budget en plus pour la commune\" : des maires refusent la prime que leur verse l'État",
+      "url": "https://www.franceinfo.fr/politique/ce-serait-beaucoup-mieux-avec-50-000-euros-de-budget-en-plus-pour-la-commune-des-maires-refusent-la-prime-que-leur-verse-l-etat_8342783.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 13:05:55 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les maires viennent de recevoir une prime 554 euros brut versée par l'État, pour payer certaines missions régaliennes, notamment l'état-civil.",
+        "Une générosité qui ne fait pas l'unanimité parmi les élus, au point que certains ont fait le choix d'y renoncer."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "84ded7dbe4720125ef20c416",
+      "title": "ÉDITO. Dates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?",
+      "url": "https://www.franceinfo.fr/elections/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8342813.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 12:23:29 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Devant l'échec d'un consensus des forces politiques, Emmanuel Macron a tranché l'impossible équation du calendrier électoral.",
+        "Il a choisi finalement d'avancer d'une semaine les dates de l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a6152165c1674496b86a8ee0",
+      "title": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 12:12:49 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Accueillons l'enfant du pays\", peut-on lire sur une affiche partagée par le quintuple champion olympique de judo."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7e1e1bde5abfe75bc0fad028",
+      "title": "Le dernier Noël d'Emmanuel Macron au fort de Brégançon",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-dernier-noel-d-emmanuel-macron-au-fort-de-bregancon_8342606.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 10:22:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Après dix ans à la tête de l'Etat, Emmanuel Macron passe son dernier réveillon dans la résidence des présidents, où il prépare aussi ses vœux."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "7ac340efe88d96a53788cf00",
+      "title": "Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 09:41:40 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Invité des \"4 Vérités\" jeudi 24 décembre, Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, est revenu sur la possibilité pour la candidate du RN de renoncer à son pourvoi en cassation à l'approche de l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2f817ea1bdeb32aa57a47168",
+      "title": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 09:24:58 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé mercredi l'Elysée.",
+        "Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai mais qui suscite les critiques de Jean-Luc Mélenchon."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "352d813b65b4e4f8d415c76d",
+      "title": "ÉDITO. Dates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8314692.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 09:02:19 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Devant l'échec d'un consensus des forces politiques, Emmanuel Macron a tranché l'impossible équation du calendrier électoral.",
+        "Il a choisi finalement d'avancer d'une semaine les dates de l'élection présidentielle."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "5de892ca85ddbe783032cd43",
+      "title": "Les adhésions à la Ligue des droits de l'homme explosent depuis qu'elle a été critiquée par Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/les-adhesions-a-la-ligue-des-droits-de-l-homme-explosent-depuis-qu-elle-a-ete-critiquee-par-marine-le-pen_8342513.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 08:31:57 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Depuis l'annonce de Marine Le Pen de vouloir couper les subventions des \"associations politisées\", la Ligue des droits de l'homme a obtenu un peu plus de 1 500 nouvelles adhésions, apprend France Culture jeudi."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1602f1162e4f7b1571090e45",
+      "title": "De l'Argentine au Brésil, l'Amérique latine à l'heure de la rigueur budgétaire",
+      "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/de-l-argentine-au-bresil-l-amerique-latine-a-l-heure-de-la-rigueur-budgetaire_8314614.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 08:24:51 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-societe-03",
+          "theme": "societe",
+          "keywords": [
+            "pouvoir",
+            "publiques"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Trois ans après l'arrivée au pouvoir du président ultralibéral argentin, la réduction des dépenses publiques s'impose dans les débats économiques en Amérique latine.",
+        "De l'Équateur à la Colombie, et jusqu'au Brésil de Lula, les gouvernements cherchent à assainir leurs finances publiques, avec des méthodes toutefois bien différentes."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "2d30b100481634a99bb85e22",
+      "title": "Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël",
+      "url": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi",
+      "sourcePublishedAt": "Thu, 24 Dec 2026 06:38:42 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Jeux des 7 familles, intelligence artificielle ou bingo politique...",
+        "À l'approche de Noël, les candidats à l'élection présidentielle multiplient les initiatives pour alimenter les discussions pendant les fêtes de fin d'année.",
+        "Leur objectif : faire de leurs sympathisants des relais de campagne, capables de convaincre leurs proches."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
