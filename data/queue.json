@@ -38407,5 +38407,257 @@
     "review": null,
     "detectedAt": "2026-12-24T14:51:28.239896+00:00",
     "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a3508c3edf472b656af80397": {
+    "id": "a3508c3edf472b656af80397",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+    "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 15:15:38 +0100",
+    "excerpt": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.208589+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "02ed7e5719894287c6d7acf0": {
+    "id": "02ed7e5719894287c6d7acf0",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
+    "url": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 09:43:52 +0100",
+    "excerpt": "À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de nombreux élus à travers la France.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.210926+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "4ef58ae28c38d81e9e9902e8": {
+    "id": "4ef58ae28c38d81e9e9902e8",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
+    "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 20:41:16 +0100",
+    "excerpt": "Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le \"20 Heures\", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce jeudi 24 décembre qu'un accord a été trouvé avec le laboratoire qui commercialise le traitement.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "troupes-ukraine",
+      "heures-sup",
+      "accord-1968"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.213771+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "23622945b6be8ed0b0282e83": {
+    "id": "23622945b6be8ed0b0282e83",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 18:21:45 +0100",
+    "excerpt": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "taxe-zucman"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.215954+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "584e6c9ccba2b26b253b36eb": {
+    "id": "584e6c9ccba2b26b253b36eb",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Les nouveaux chiffres du complotisme en France",
+    "url": "https://www.franceinfo.fr/politique/les-nouveaux-chiffres-du-complotisme-en-france_8342966.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 16:00:01 +0100",
+    "excerpt": "Dans ce 119e numéro de Complorama, Tristan Mendès France et Rudy Reichstadt décryptent les enseignements du baromètre réalisé par l’Ifop pour Conspiracy Watch et la Fondation Jean-Jaurès. Ils s'interrogent sur les conséquences du complotisme à l'approche de la présidentielle. Ils proposent également quelques conseils pour préserver le dialogue et l'esprit critique lors des repas de famille",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "nucleaire"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.218581+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "f1c86ca21f771741850a9b3b": {
+    "id": "f1c86ca21f771741850a9b3b",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+    "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 15:15:38 +0100",
+    "excerpt": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.251544+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "f312c8d8684551bfdc1dd82f": {
+    "id": "f312c8d8684551bfdc1dd82f",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 18:21:45 +0100",
+    "excerpt": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "taxe-zucman"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.253812+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "d34fe795411e46c2020e0299": {
+    "id": "d34fe795411e46c2020e0299",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
+    "url": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 14:24:54 GMT",
+    "excerpt": "À l'approche des fêtes de Noël, la campagne présidentielle ne prend pas de vacances. Cette semaine, l'Élysée a avancé les dates du scrutin aux 11 et 25 avril 2027 et fait grincer des dents, tandis que LFI a déploré un manque de communication du gouvernement après la révélation d'un projet d'attentat visant son siège. Au menu également cette semaine : le départ d'Amine Kessaci des Écologistes et son ralliement à Raphaël Glucksmann .",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "retraite-65"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.340876+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "62cabc1be8172f83fd613d10": {
+    "id": "62cabc1be8172f83fd613d10",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "France : Près de 3 millions de contraventions piratée sur la plateforme de paiement",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-france-pr%C3%A8s-de-3-millions-de-contraventions-pirat%C3%A9e-sur-la-plateforme-de-paiement",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 13:34:32 GMT",
+    "excerpt": "Les cyberattaques sont désormais quotidiennes en France. Un nouveau piratage a ciblé un service de l'État ce vendredi : celui du paiement des amendes. Les données de près de 3 millions de contraventions françaises auraient été dérobées. Et avec elle, les informations bancaires des utilisateurs.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.343114+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a719c1a632ba69e49e7beee9": {
+    "id": "a719c1a632ba69e49e7beee9",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 10:33:58 GMT",
+    "excerpt": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, un nouveau traitement révolutionnaire contre le cancer du pancréas fera son entrée sur le marché \"dès janvier\", a annoncé Emmanuel Macron. Plus de précisions avec Fabrice Barlesi, directeur général de l'Institut Gustave Roussy.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "renouvelables",
+      "extension-societe-03"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.346213+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "f2bd9c3dd366b08b6a3db638": {
+    "id": "f2bd9c3dd366b08b6a3db638",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 10:32:13 GMT",
+    "excerpt": "Atteinte d’un cancer du pancréas, Valérie Paecht lançait un appel lundi dans le 20h pour avoir accès à un traitement révolutionnaire, et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce soir qu’un accord vient d'être trouvé avec le laboratoire.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.348710+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "1a7b9988dc3c7f8f522d1d0c": {
+    "id": "1a7b9988dc3c7f8f522d1d0c",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 10:17:27 GMT",
+    "excerpt": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de cyberattaques d'ampleur en octobre contre des réfrigérateurs connectés, ce que Téhéran a de nouveau démenti. Analyse d'Anne Corpet, chorniqueuse international France 24.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.351250+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "5217533ee29c35f58af730e1": {
+    "id": "5217533ee29c35f58af730e1",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+    "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 17:19:51 GMT",
+    "excerpt": "Le gouvernement français, qui a accentué jeudi sa pression sur le laboratoire américain à l'origine du Rasonque a obtenu gain de cause. \"L’engagement du laboratoire vient d’être obtenu pour un accès accéléré en France\" à ce traitement innovant contre le cancer du pancréas, s'est félicité Emmanuel Macron. \"Tout est réuni pour que cet espoir devienne une réalité dès janvier.\"",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "troupes-ukraine",
+      "extension-immigration-05",
+      "asile-hors-france"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.354106+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "5990854ac0f1c2db299aee2f": {
+    "id": "5990854ac0f1c2db299aee2f",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
+    "url": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 15:44:23 GMT",
+    "excerpt": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "reseaux-15-ans"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.356403+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "284a327f1592479223f887ab": {
+    "id": "284a327f1592479223f887ab",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
+    "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 14:19:50 GMT",
+    "excerpt": "Le président français s'est entretenu par téléphone, jeudi, avec son homologue iranien, Massoud Pezeshkian. Emmanuel Macron a condamné \"des actions hostiles de l'Iran à l'encontre de la France\" qui \"doivent impérativement cesser\". Le président iranien rejette, lui, \"fermement\" les accusations françaises de cyberattaque.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "asile-hors-france",
+      "vote-etrangers",
+      "troupes-ukraine",
+      "priorite-nationale",
+      "extension-fiscalite-07"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-25T14:47:27.358860+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
   }
 }
