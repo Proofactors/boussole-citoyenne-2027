@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T14:47:33.131384+00:00",
-  "total": 2363,
+  "generatedAt": "2026-12-26T14:11:30.511277+00:00",
+  "total": 2369,
   "statistiques": {
     "a_examiner_en_priorite": 68,
-    "a_qualifier": 921,
-    "signal_non_qualifie": 1374
+    "a_qualifier": 924,
+    "signal_non_qualifie": 1377
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -29385,6 +29385,88 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "6ce47bb07eba43e060d5846b",
+      "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+      "url": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 26 Dec 2026 10:00:02 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "C'est Benjamin, de franceinfo !",
+        "Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle.",
+        "Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bc1a2ebf090a6a2d62e12312",
+      "title": "Santé mentale noire : briser les tabous",
+      "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
+      "sourcePublishedAt": "Sat, 26 Dec 2026 08:00:01 GMT",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-immigration-07",
+          "theme": "immigration",
+          "keywords": [
+            "certaines",
+            "personnes"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Pourquoi certaines blessures familiales se transmettent-elles de génération en génération ?",
+        "Comment le racisme et l'héritage colonial affectent-ils la santé mentale des personnes afrodescendantes ?",
+        "Dans cet épisode de Pas 2 Quartier \"Au micro\", Ségolène Malterre reçoit Madou Soumare, infirmier en psychiatrie et auteur de \"Santé mentale noire, discussions autour d'un verre de bissap\"."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "bdd272d12663005a25282a5b",
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sat, 26 Dec 2026 07:00:36 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "34c8b5dca4f0e6a589b58b89",
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Sat, 26 Dec 2026 07:00:36 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "david-lisnard"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "841834f6f8b3af5a424816cd",
       "title": "\"C'est important qu'on montre qu'il y a encore des gens qui s'opposent\" : une manifestation à Orléans contre le congrès du RN",
       "url": "https://www.franceinfo.fr/politique/front-national/c-est-important-qu-on-montre-qu-il-y-a-encore-des-gens-qui-s-opposent-une-manifestation-a-orleans-contre-le-congres-du-rn_8252512.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -42277,6 +42359,40 @@
       "extraitsRSS": [
         "Jeudi, plusieurs supporters bulgares du Levski Sofia ont été blessés à Marseille, lors d’affrontements avec des supporters de l’Olympique de Marseille (OM), avant un match au Stade Vélodrome entre les deux équipes.",
         "Les réactions politiques sont nombreuses et l’UEFA a annoncé l’ouverture d’une enquête disciplinaire."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4b04a373bd5b1c1554c17b4f",
+      "title": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 25 Dec 2026 17:20:14 +0100",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales.",
+        "Cette affirmation est vraie."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "a4045d339cd33293d15f93c6",
+      "title": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
+      "sourcePublishedAt": "Fri, 25 Dec 2026 15:35:06 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier.",
+        "Retour sur les images impressionnantes de ce sauvetage en temps réel."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",

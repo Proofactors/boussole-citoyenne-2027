@@ -38659,5 +38659,101 @@
     "review": null,
     "detectedAt": "2026-12-25T14:47:27.358860+00:00",
     "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "6ce47bb07eba43e060d5846b": {
+    "id": "6ce47bb07eba43e060d5846b",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+    "url": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 26 Dec 2026 10:00:02 +0100",
+    "excerpt": "C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-26T14:11:24.625751+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "bdd272d12663005a25282a5b": {
+    "id": "bdd272d12663005a25282a5b",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+    "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sat, 26 Dec 2026 07:00:36 +0100",
+    "excerpt": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-26T14:11:24.628222+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "4b04a373bd5b1c1554c17b4f": {
+    "id": "4b04a373bd5b1c1554c17b4f",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
+    "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 17:20:14 +0100",
+    "excerpt": "Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales. Cette affirmation est vraie.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-26T14:11:24.630188+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "34c8b5dca4f0e6a589b58b89": {
+    "id": "34c8b5dca4f0e6a589b58b89",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+    "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sat, 26 Dec 2026 07:00:36 +0100",
+    "excerpt": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
+    "personalitiesSuggested": [
+      "david-lisnard"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-26T14:11:24.691247+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "bc1a2ebf090a6a2d62e12312": {
+    "id": "bc1a2ebf090a6a2d62e12312",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Santé mentale noire : briser les tabous",
+    "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
+    "sourcePublishedAt": "Sat, 26 Dec 2026 08:00:01 GMT",
+    "excerpt": "Pourquoi certaines blessures familiales se transmettent-elles de génération en génération ? Comment le racisme et l'héritage colonial affectent-ils la santé mentale des personnes afrodescendantes ? Dans cet épisode de Pas 2 Quartier \"Au micro\", Ségolène Malterre reçoit Madou Soumare, infirmier en psychiatrie et auteur de \"Santé mentale noire, discussions autour d'un verre de bissap\".",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-immigration-07"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-26T14:11:24.771936+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "a4045d339cd33293d15f93c6": {
+    "id": "a4045d339cd33293d15f93c6",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 15:35:06 GMT",
+    "excerpt": "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-26T14:11:24.773828+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
   }
 }
