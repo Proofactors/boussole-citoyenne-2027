@@ -38755,5 +38755,86 @@
     "review": null,
     "detectedAt": "2026-12-26T14:11:24.773828+00:00",
     "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "2bbd305e277f66fc5ddd5f40": {
+    "id": "2bbd305e277f66fc5ddd5f40",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+    "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 08:11:09 +0100",
+    "excerpt": "Le champion olympique de judo s'est exprimé samedi devant plus de 400 personnes à Bouliqui, aux Abymes.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-immigration-07"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-27T14:36:20.415171+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "538732a8a924c18ea56d82b2": {
+    "id": "538732a8a924c18ea56d82b2",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+    "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 08:11:09 +0100",
+    "excerpt": "Le champion olympique de judo s'est exprimé samedi devant plus de 400 personnes à Bouliqui, aux Abymes.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-immigration-07"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-27T14:36:20.552401+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "435380cbd3a1f7ded0fdde7d": {
+    "id": "435380cbd3a1f7ded0fdde7d",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+    "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 11:17:54 GMT",
+    "excerpt": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, fermera ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui vient clore plusieurs années d'errance financière et de gestion décriée.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-27T14:36:20.617475+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "beed93d64e9900b0dd7439ca": {
+    "id": "beed93d64e9900b0dd7439ca",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+    "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 10:30:57 GMT",
+    "excerpt": "Teddy Riner a tenu samedi son premier meeting de campagne devant plus de 400 personnes, aux Abymes, en Guadeloupe, son île natale. Le candidat à la présidentielle, à la peine dans les sondages, a dénoncé les critiques à son égard et défendu ses propos sur un monde \"méchant\", sans avancer beaucoup d'éléments de son programme.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-27T14:36:20.619955+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "1fda2f567dc2dcac4e1cf9f4": {
+    "id": "1fda2f567dc2dcac4e1cf9f4",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "Dix bonnes nouvelles qui nous ont apporté de la joie en 2026",
+    "url": "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 08:37:50 GMT",
+    "excerpt": "Au milieu de l'actualité souvent maussade, quelques nouvelles nous ont donné le sourire en 2026. Avancées médicales, espèces qui se portent mieux, le ciel qui offre de beaux spectacles… France 24 vous livre sa sélection, pour finir l'année sur une note positive !",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-immigration-01"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-27T14:36:20.622189+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
   }
 }
