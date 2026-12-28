@@ -38836,5 +38836,169 @@
     "review": null,
     "detectedAt": "2026-12-27T14:36:20.622189+00:00",
     "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "87d2bc821956012e963a7390": {
+    "id": "87d2bc821956012e963a7390",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "La course à la présidentielle des petits candidats",
+    "url": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Mon, 28 Dec 2026 17:41:51 +0100",
+    "excerpt": "L’élection présidentielle approche à grands pas, et avec elle la course aux parrainages des petits candidats. Teddy Riner, Bruno Retailleau, Natacha Polony… Pour chacun d’entre eux, il faut être crédible, installer sa candidature dans le paysage avant qu’il ne soit trop tard.",
+    "personalitiesSuggested": [
+      "bruno-retailleau"
+    ],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:10.174249+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "39a3b83310bf20a565640dbd": {
+    "id": "39a3b83310bf20a565640dbd",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Mon, 28 Dec 2026 10:31:45 +0100",
+    "excerpt": "Si Marine Le Pen est élue présidente, la France soutiendra Kiev \"par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique\", assure le député RN des Vosges, lundi sur France Inter.",
+    "personalitiesSuggested": [
+      "marine-le-pen"
+    ],
+    "questionsSuggested": [
+      "ukraine",
+      "troupes-ukraine"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:10.176042+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "7ad009197fead3e299b2de7b": {
+    "id": "7ad009197fead3e299b2de7b",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
+    "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 17:59:02 +0100",
+    "excerpt": "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:10.177590+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "207553d6d44c40833a838f0d": {
+    "id": "207553d6d44c40833a838f0d",
+    "status": "a_examiner",
+    "feed": "franceinfo-politique",
+    "title": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+    "url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html#xtor=RSS-3-%5Bpolitique%5D",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 11:54:16 +0100",
+    "excerpt": "Le bouleversement d'un calendrier électoral entraîne des changements comme de nouvelles dates limites pour les inscriptions sur les listes électorales ou les effets sur une potentielle dissolution.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-institutions-08"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:10.179187+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "1e161eba6ad6c0a6f69f9628": {
+    "id": "1e161eba6ad6c0a6f69f9628",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+    "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Mon, 28 Dec 2026 18:27:19 +0100",
+    "excerpt": "Les prétendants à l'Elysée qui se sont exprimés lundi dénoncent les frappes américaines sur l'île caribéenne et appellent la France à condamner également cette attaque.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "vote-etrangers",
+      "dissuasion-europeenne"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:11.298502+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "1c1b9fa59a56fe2548cafe4f": {
+    "id": "1c1b9fa59a56fe2548cafe4f",
+    "status": "a_examiner",
+    "feed": "franceinfo-presidentielle",
+    "title": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+    "url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 11:54:16 +0100",
+    "excerpt": "Le bouleversement d'un calendrier électoral entraîne des changements comme de nouvelles dates limites pour les inscriptions sur les listes électorales ou les effets sur une potentielle dissolution.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [
+      "extension-institutions-08"
+    ],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:11.300066+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "c475955ef5a56a4dee5d1625": {
+    "id": "c475955ef5a56a4dee5d1625",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
+    "url": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire",
+    "sourcePublishedAt": "Mon, 28 Dec 2026 11:14:11 GMT",
+    "excerpt": "En Nouvelle-Calédonie, près de 300 convives ont participé au réveillon solidaire de Noël. Depuis huit ans, le \"bougna du cœur\" rassemble des familles de toute l'agglomération de la Vallée-du-Tir. Au menu : des dizaines de bougnas, l'emblématique plat kanak cuit à l'étouffée dans des feuilles de bananier.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:11.352825+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "8d77436f2ced991bacdcf8e4": {
+    "id": "8d77436f2ced991bacdcf8e4",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
+    "url": "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
+    "sourcePublishedAt": "Mon, 28 Dec 2026 07:59:36 GMT",
+    "excerpt": "Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille. Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:11.354706+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "4ab9934fb9dd4c525c9958c4": {
+    "id": "4ab9934fb9dd4c525c9958c4",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 15:29:20 GMT",
+    "excerpt": "La marche Marseille-Trappes contre le racisme et en hommage à Pengo Bossio Wangi contre le racisme touche à sa fin.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:11.355872+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
+  },
+  "eed060ae2ad8452250bedcc2": {
+    "id": "eed060ae2ad8452250bedcc2",
+    "status": "a_examiner",
+    "feed": "france24-france",
+    "title": "La maison de De Gaulle à Colombey classée monument historique avec l'accord des héritiers",
+    "url": "https://www.france24.com/fr/france/20261227-la-maison-de-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique-avec-l-accord-des-h%C3%A9ritiers",
+    "sourcePublishedAt": "Sun, 27 Dec 2026 11:03:50 GMT",
+    "excerpt": "Le domaine de la Boisserie, l'ancienne demeure du général de Gaulle à Colombey-les-Deux-Églises en Haute-Marne, a été classé monument historique avec l'accord de sa famille et doit rester dans son giron.",
+    "personalitiesSuggested": [],
+    "questionsSuggested": [],
+    "candidateStance": null,
+    "review": null,
+    "detectedAt": "2026-12-28T17:51:11.357277+00:00",
+    "warning": "Correspondances indicatives; titre et résumé RSS ne constituent pas une preuve suffisante."
   }
 }

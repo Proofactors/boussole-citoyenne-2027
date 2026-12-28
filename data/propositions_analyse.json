@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:36:26.414275+00:00",
-  "total": 2374,
+  "generatedAt": "2026-12-28T17:51:15.274199+00:00",
+  "total": 2384,
   "statistiques": {
-    "a_examiner_en_priorite": 68,
-    "a_qualifier": 924,
-    "signal_non_qualifie": 1382
+    "a_examiner_en_priorite": 69,
+    "a_qualifier": 929,
+    "signal_non_qualifie": 1386
   },
   "publicationAutomatiquePositions": false,
   "propositions": [
@@ -24691,6 +24691,40 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "7ad009197fead3e299b2de7b",
+      "title": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
+      "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Sun, 27 Dec 2026 17:59:02 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "raphael-glucksmann"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "4ab9934fb9dd4c525c9958c4",
+      "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
+      "sourcePublishedAt": "Sun, 27 Dec 2026 15:29:20 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "La marche Marseille-Trappes contre le racisme et en hommage à Pengo Bossio Wangi contre le racisme touche à sa fin."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "435380cbd3a1f7ded0fdde7d",
       "title": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
       "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
@@ -24701,6 +24735,22 @@
       "extraitsRSS": [
         "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, fermera ses portes dimanche à 19 h après 170 ans d'existence.",
         "Une décision définitive qui vient clore plusieurs années d'errance financière et de gestion décriée."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "eed060ae2ad8452250bedcc2",
+      "title": "La maison de De Gaulle à Colombey classée monument historique avec l'accord des héritiers",
+      "url": "https://www.france24.com/fr/france/20261227-la-maison-de-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique-avec-l-accord-des-h%C3%A9ritiers",
+      "sourcePublishedAt": "Sun, 27 Dec 2026 11:03:50 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Le domaine de la Boisserie, l'ancienne demeure du général de Gaulle à Colombey-les-Deux-Églises en Haute-Marne, a été classé monument historique avec l'accord de sa famille et doit rester dans son giron."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
@@ -33793,6 +33843,115 @@
       "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
     },
     {
+      "id": "1e161eba6ad6c0a6f69f9628",
+      "title": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+      "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Mon, 28 Dec 2026 18:27:19 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "dissuasion-europeenne",
+          "theme": "europe",
+          "keywords": [
+            "allies",
+            "europeens"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Les prétendants à l'Elysée qui se sont exprimés lundi dénoncent les frappes américaines sur l'île caribéenne et appellent la France à condamner également cette attaque."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "87d2bc821956012e963a7390",
+      "title": "La course à la présidentielle des petits candidats",
+      "url": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 28 Dec 2026 17:41:51 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [
+        "bruno-retailleau"
+      ],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "L’élection présidentielle approche à grands pas, et avec elle la course aux parrainages des petits candidats.",
+        "Teddy Riner, Bruno Retailleau, Natacha Polony… Pour chacun d’entre eux, il faut être crédible, installer sa candidature dans le paysage avant qu’il ne soit trop tard."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "c475955ef5a56a4dee5d1625",
+      "title": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
+      "url": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire",
+      "sourcePublishedAt": "Mon, 28 Dec 2026 11:14:11 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "En Nouvelle-Calédonie, près de 300 convives ont participé au réveillon solidaire de Noël.",
+        "Depuis huit ans, le \"bougna du cœur\" rassemble des familles de toute l'agglomération de la Vallée-du-Tir.",
+        "Au menu : des dizaines de bougnas, l'emblématique plat kanak cuit à l'étouffée dans des feuilles de bananier."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "39a3b83310bf20a565640dbd",
+      "title": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Mon, 28 Dec 2026 10:31:45 +0100",
+      "priorite": "a_examiner_en_priorite",
+      "personnalitesMentionnees": [
+        "marine-le-pen"
+      ],
+      "questionsPotentielles": [
+        {
+          "questionId": "ukraine",
+          "theme": "europe",
+          "keywords": [
+            "maintenir",
+            "militaire",
+            "ukraine"
+          ],
+          "keywordCount": 3
+        }
+      ],
+      "extraitsRSS": [
+        "Si Marine Le Pen est élue présidente, la France soutiendra Kiev \"par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique\", assure le député RN des Vosges, lundi sur France Inter."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "8d77436f2ced991bacdcf8e4",
+      "title": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
+      "url": "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
+      "sourcePublishedAt": "Mon, 28 Dec 2026 07:59:36 GMT",
+      "priorite": "signal_non_qualifie",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [],
+      "extraitsRSS": [
+        "Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille.",
+        "Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
       "id": "bedea2755cdc281569d73d45",
       "title": "Emmanuel Macron à Marseille : \"Ce n'est pas normal qu'à six mois d'une élection présidentielle, le pays soit dans cet état d'ébullition\", tance le président",
       "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/direct-emmanuel-macron-a-marseille-le-president-est-arrive-a-la-mairie-degradee-le-17-octobre-accueilli-par-benoit-payan_8254135.html#xtor=RSS-3-%5Bgeneral%5D",
@@ -42546,6 +42705,58 @@
         "Les cyberattaques sont désormais quotidiennes en France.",
         "Un nouveau piratage a ciblé un service de l'État ce vendredi : celui du paiement des amendes.",
         "Les données de près de 3 millions de contraventions françaises auraient été dérobées."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "207553d6d44c40833a838f0d",
+      "title": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html#xtor=RSS-3-%5Bpolitique%5D",
+      "sourcePublishedAt": "Fri, 25 Dec 2026 11:54:16 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-institutions-08",
+          "theme": "institutions",
+          "keywords": [
+            "depenses",
+            "electorales"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le bouleversement d'un calendrier électoral entraîne des changements comme de nouvelles dates limites pour les inscriptions sur les listes électorales ou les effets sur une potentielle dissolution."
+      ],
+      "positionProposee": null,
+      "statutPreuve": "non_verifiee",
+      "eligiblePublicationAutomatique": false,
+      "avertissement": "Correspondances automatiques sur titre/résumé RSS; aucune citation attribuée à une personnalité et aucun positionnement déduit."
+    },
+    {
+      "id": "1c1b9fa59a56fe2548cafe4f",
+      "title": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html#xtor=RSS-3-%5Belections%2Fpresidentielle%5D",
+      "sourcePublishedAt": "Fri, 25 Dec 2026 11:54:16 +0100",
+      "priorite": "a_qualifier",
+      "personnalitesMentionnees": [],
+      "questionsPotentielles": [
+        {
+          "questionId": "extension-institutions-08",
+          "theme": "institutions",
+          "keywords": [
+            "depenses",
+            "electorales"
+          ],
+          "keywordCount": 2
+        }
+      ],
+      "extraitsRSS": [
+        "Le bouleversement d'un calendrier électoral entraîne des changements comme de nouvelles dates limites pour les inscriptions sur les listes électorales ou les effets sur une potentielle dissolution."
       ],
       "positionProposee": null,
       "statutPreuve": "non_verifiee",
