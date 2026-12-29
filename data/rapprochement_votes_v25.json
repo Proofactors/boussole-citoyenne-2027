@@ -1,9 +1,9 @@
 {
   "version": "25.0",
-  "generatedAt": "2026-12-28T17:52:57+00:00",
+  "generatedAt": "2026-12-29T15:47:26+00:00",
   "actorsSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_senateurs_ministres_legislature/AMO20_dep_sen_min_tous_mandats_et_organes.json.zip",
   "votesSource": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-  "votesArchiveSha256": "c0f90b041579843d09d04ba13f36d0b80d2ae7ecb1462fd5926b5e68230b4f29",
+  "votesArchiveSha256": "f0bea5ba3536e504626916370c5369bac6ee2d8dd1eb4fe40affbbbbc6780593",
   "coverageNote": "Scrutins récents seulement (au plus 1 200). Absence dans le tableau ≠ absence de vote.",
   "editorialStatus": "Preuves de votes bruts; aucune inférence de position et aucune modification de la Boussole.",
   "personnalites": [
@@ -7832,5 +7832,5 @@
       "scrutins": []
     }
   ],
-  "actorsArchiveSha256": "02a13ee69dd722b6842629dd977c2a6664f6ac53df7efeb44b04b7d720e18e5f"
+  "actorsArchiveSha256": "aabd5e0409def52de7ac02df65b50e9a0eedf7e6a1eeccc29819bf2c95157995"
 }
